@@ -1,0 +1,115 @@
+seed: 0
+results_subdir: step2_2_transfer
+clips_dir: data/raw/stage2/clips
+out_dir: /tmp/claude-1001/-home-ubuntu-github-robotics-project/40000a3b-ab65-4abe-8777-b551796e9e8d/scratchpad/transfer_D25
+checkpoint_dir: data/raw/stage2/cosmos3_nano
+server:
+  base_url: http://localhost:8000
+  timeout_s: 3600
+  guardrails: false
+controls:
+  depth:
+    enabled: true
+    file: depth.mp4
+    control_weight: 0.4
+  seg:
+    enabled: false
+    file: segmentation.mp4
+    control_weight: 0.3
+  edge:
+    enabled: false
+    file: edge.mp4
+    control_weight: 0.3
+    preset_edge_threshold: medium
+sampling:
+  resolution: '480'
+  num_inference_steps: 25
+  guidance_scale: 3.0
+  flow_shift: 10.0
+  control_guidance: 1.5
+  num_video_frames_per_chunk: 121
+  num_conditional_frames: 1
+  num_first_chunk_conditional_frames: 0
+  share_vision_temporal_positions: true
+  use_resolution_template: false
+  use_duration_template: false
+  emphasize_control_in_prompt: false
+  min_frames: 48
+  max_frames: 121
+prompt:
+  negative_prompt_file: third_party/stage2/cosmos3/cookbooks/cosmos3/generator/transfer/assets/negative_prompt.json
+  template:
+    subjects:
+    - description: The interior of an office as seen from the head camera of a walking
+        humanoid robot
+      appearance_details: Desks, chairs, partitions, shelves and doorways; {materials}
+      relationship: The camera wearer moves through the room; nothing else moves
+      location: Whole frame
+      relative_size: Fills the frame
+      action: Static furniture while the viewpoint walks and turns
+    background_setting: 'An indoor office floor with walls, doors and furniture. Surfaces:
+      {materials}.'
+    lighting:
+      conditions: '{lighting_conditions}'
+      direction: '{lighting_direction}'
+      shadows: '{shadows}'
+      illumination_effect: '{illumination_effect}'
+    aesthetics:
+      composition: First-person egocentric view from a humanoid robot head camera,
+        level horizon
+      mood_atmosphere: '{mood}'
+    cinematography:
+      camera_motion: Smooth forward walking motion with gentle turns, slight gait
+        bob
+      framing: Wide first-person view
+      camera_angle: Eye level, looking straight ahead
+      depth_of_field: Deep
+      focus: Sharp throughout
+      lens_focal_length: Wide-angle, about 79 degrees horizontal field of view
+    style_medium: Live-action video
+    artistic_style: Photorealistic, documentary realism
+    context: 'Egocentric robot navigation footage. Task: {instruction}'
+    temporal_caption: Over {duration_s} seconds the camera walks through the office
+      following a route ({instruction}), passing furniture and doorways; geometry
+      stays rigid and consistent while the viewpoint moves.
+    resolution:
+      W: '{width}'
+      H: '{height}'
+    aspect_ratio: '{aspect_ratio}'
+    duration: '{duration_s}s'
+    fps: '{fps}'
+  variants_per_clip: 1
+  variants:
+  - name: daylight_carpet
+    lighting_conditions: Bright overcast daylight through large windows
+    lighting_direction: Side light from windows, soft ambient fill
+    shadows: Soft, low-contrast shadows
+    illumination_effect: Even, natural daylight with neutral white balance
+    materials: grey carpet tiles, white painted walls, light oak desks, black mesh
+      chairs
+    mood: Calm, ordinary workday
+  - name: warm_evening_wood
+    lighting_conditions: Warm evening interior lighting from ceiling downlights and
+      desk lamps
+    lighting_direction: Top-down pools of light with darker gaps between fixtures
+    shadows: Defined shadows under desks and chairs
+    illumination_effect: Warm 3000K tone with visible light falloff
+    materials: dark walnut wood flooring, beige walls, walnut desks, leather chairs
+    mood: Quiet after-hours office
+  - name: cool_fluorescent_vinyl
+    lighting_conditions: Cool fluorescent ceiling panels
+    lighting_direction: Uniform overhead
+    shadows: Faint, diffuse shadows
+    illumination_effect: Slightly blue-green cast, flat illumination
+    materials: speckled grey vinyl floor, pale green walls, laminate desks, plastic
+      chairs
+    mood: Institutional, utilitarian
+  - name: sunlit_concrete
+    lighting_conditions: Strong low-angle sunlight through windows
+    lighting_direction: Hard directional light from one side
+    shadows: Long, sharp shadows across the floor
+    illumination_effect: High contrast with bright sun patches and darker corners
+    materials: polished concrete floor, exposed white brick walls, steel-frame desks,
+      fabric chairs
+    mood: Modern loft office, bright afternoon
+variants_per_clip: 1

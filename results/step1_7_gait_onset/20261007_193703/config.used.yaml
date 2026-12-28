@@ -1,0 +1,27 @@
+# Diagnostic: what forward speed makes a STANDING G1 start walking?
+# Each phase starts from the stand that the previous zero-command phase left,
+# so this measures gait onset from rest, not steady-state tracking.
+seed: 0
+task_id: Mjlab-Velocity-Flat-Unitree-G1
+device: cuda:0
+log_root: results/locomotion
+results_subdir: step1_7_gait_onset
+video: {width: 640, height: 360, render_every: 8, filename: gait_onset.mp4}
+sequence:
+  - {name: settle,      duration_s: 2.0, vx: 0.00, vy: 0.0, wz: 0.0}
+  - {name: vx0.20_turn, duration_s: 5.0, vx: 0.20, vy: 0.0, wz: -0.4}
+  - {name: rest1,       duration_s: 2.0, vx: 0.00, vy: 0.0, wz: 0.0}
+  - {name: vx0.30_turn, duration_s: 5.0, vx: 0.30, vy: 0.0, wz: -0.4}
+  - {name: rest2,       duration_s: 2.0, vx: 0.00, vy: 0.0, wz: 0.0}
+  - {name: vx0.40_turn, duration_s: 5.0, vx: 0.40, vy: 0.0, wz: -0.4}
+  - {name: rest3,       duration_s: 2.0, vx: 0.00, vy: 0.0, wz: 0.0}
+  - {name: vx0.50_turn, duration_s: 5.0, vx: 0.50, vy: 0.0, wz: -0.4}
+  - {name: rest4,       duration_s: 2.0, vx: 0.00, vy: 0.0, wz: 0.0}
+  - {name: vx0.60_turn, duration_s: 5.0, vx: 0.60, vy: 0.0, wz: -0.4}
+gate:
+  max_tilt_deg: 70.0
+  min_root_height_m: 0.45
+  allow_early_termination: false
+  max_mean_abs_err_vx: 10.0
+  max_mean_abs_err_wz: 10.0
+  min_path_length_m: 0.0

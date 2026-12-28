@@ -1,0 +1,23 @@
+# Step 1.0 gate: does this Blackwell GPU run PyTorch?
+# Every value the check depends on lives here; scripts/check_gpu.py hard-codes none of them.
+
+seed: 0
+device: cuda
+
+matmul:
+  size: 4096          # square operands, 4096 x 4096 as specified by the step
+  dtype: bfloat16
+  warmup_iters: 5     # excluded from timing: first kernels pay autotune/alloc cost
+  timed_iters: 20
+
+# bf16 has ~8 mantissa bits, so the product is compared against an fp32 reference
+# with a tolerance, not for equality. 2% relative error is loose for a 4096-deep
+# reduction and still catches a silently wrong kernel.
+tolerance:
+  max_relative_error: 0.02
+
+# The gate the step asks for.
+expect:
+  compute_capability: [12, 0]
+
+results_subdir: step1_0_gpu_check

@@ -1,0 +1,145 @@
+# Step 1.7: VLN model -> G1 velocity command.
+# One section per model; `common` is shared and may be overridden per model.
+
+common:
+  device: cuda:0
+  # The walking policy runs at 50 Hz (mjlab velocity task: timestep 0.005 x
+  # decimation 4).
+  control_dt: 0.02
+
+# Camera settings the adapters require, overriding Step 1.3's provisional ones.
+# Both InternVLA-N1 and StreamVLN were trained on VLN-CE, whose camera is
+# 640x480 at 79 deg HORIZONTAL fov, 1.25 m above the floor. MuJoCo takes the
+# VERTICAL fov, so 79 deg horizontal on 4:3 is 2*atan(tan(39.5 deg)*480/640)
+# = 63.4 deg vertical. TIC-VLA publishes no camera spec, so it gets the same
+# one -- three models on different cameras would not be comparable anyway.
+camera:
+  name: head_rgbd
+  mount_body: torso_link
+  pos: [0.10, 0.0, 0.44]      # raised from Step 1.3's 0.33 to reach 1.25 m
+  pitch_deg: 0.0
+  fov_deg: 79.0
+  fov_axis: horizontal
+  width: 640
+  height: 480
+  # InternVLA-N1 can ask to look down; its evaluator tilts 2 x 15 deg. A second
+  # fixed camera is cheaper and more reproducible than tilting the first.
+  look_down:
+    name: head_rgbd_down
+    pitch_deg: 30.0
+
+control:
+  forward_speed: 0.5          # m/s while executing a FORWARD token
+  forward_step_m: 0.25        # both models state 25 cm in their own prompt
+  turn_angle_deg: 15.0        # both models state 15 degrees
+  turn_yaw_rate: 0.6
+  # The retrained policy (spin task, NOTES Step 1.10) turns on the spot, so the
+  # arc is no longer needed and the floor is gone. Measured drift per 15 deg of
+  # rotation at vx = 0: 0.006-0.015 m, against 0.157 m for the arc the old
+  # policy forced. The rate is slower (about 0.18 rad/s against 0.5 commanded)
+  # but the adapter closes the loop on measured yaw, so a turn simply takes
+  # longer and carries the robot almost nowhere.
+  # Two different jobs, two different numbers.
+  #
+  # Executing a model's discrete "turn 15 degrees": the model believes the robot
+  # rotated on the spot, so every metre travelled during the turn is error it
+  # cannot see. The retrained policy turns at vx = 0 with 0.006-0.015 m of drift
+  # per 15 deg, against 0.157 m for the arc the old policy forced.
+  turn_vx_discrete: 0.0
+  # Floor for the pursuit controller while following a path. Measured: at 0.00
+  # and 0.15 the oracle reaches 0.9 m from the goal and then rotates on the spot
+  # without converging until the stuck detector fires; at 0.30 it arrives.
+  # Drift does not matter here -- the follower is closing on a world point and
+  # sees where the robot actually is.
+  turn_min_vx: 0.30
+  turn_min_vx_moving: 0.30
+  moving_speed_threshold: 0.20
+  max_vx: 0.6
+  max_yaw_rate: 0.6
+  pursuit_k_yaw: 1.5
+  pursuit_face_rad: 0.35
+  pursuit_tol_m: 0.30
+  pursuit_slow_m: 0.8
+  # Pure pursuit. The lookahead MUST exceed the minimum turning radius
+  # turn_min_vx / max_yaw_rate = 0.3 / 0.6 = 0.5 m, or the robot circles its own
+  # target instead of converging.
+  # turn_min_vx / max_yaw_rate = 0.45 / 0.6 = 0.75 m turning radius, so the
+  # lookahead has to clear that with room to spare.
+  lookahead_m: 0.8
+  goal_tol_m: 0.8
+
+models:
+  internvla:
+    port: 8801
+    python: stage1/envs/internnav-vln/bin/python
+    model_path: data/raw/stage1/internvla_n1_dualvln
+    attention: flash_attention_2
+    depth_clip_m: 5.0
+    # Upstream ships NO default for this (docs/internvla_io.md, P-1.5-d). 4 is
+    # chosen to match StreamVLN's cadence so the two are compared on equal
+    # replanning frequency, not because upstream recommends it.
+    # S2 + S1 cost about 0.5 s and the plan is ~2.5 m, i.e. 5 s of walking.
+    # Replanning every 20 ms would spend the episode in inference.
+    # 50 control steps = 1 s.
+    plan_step_gap: 50
+    call_every: 50
+    look_down_deg: 30.0
+    needs_depth: true
+    needs_look_down: true
+
+  streamvln:
+    port: 8802
+    python: stage1/envs/streamvln-blackwell/bin/python
+    model_path: data/raw/stage1/streamvln
+    repo_dir: third_party/stage1/StreamVLN
+    attention: flash_attention_2   # SDPA does not implement its sliding window
+    num_frames: 32
+    num_history: 8
+    num_future_steps: 4
+    # StreamVLN emits only discrete actions, and upstream advances its step
+    # counter once per ACTION. Asking once per control step reset its memory
+    # every 32 control steps (0.64 s) instead of every 32 actions, and
+    # interrupted every turn before it finished.
+    call_when_idle: true
+    call_every: 1
+    needs_depth: false
+    needs_look_down: false
+
+  ticvla:
+    port: 8803
+    python: /home/ubuntu/miniforge3/envs/tic-vla/bin/python
+    repo_dir: third_party/stage1/TIC-VLA
+    package_subdir: DynaNav
+    base_model: data/raw/stage1/internvl3_1b
+    checkpoint: data/raw/stage1/tic_vla_release/TIC-VLA-model.ckpt
+    # Upstream's own legged-robot driver (DynaNav/behavior/spot_test_ticvla.py,
+    # l. 1053) passes "legged robot". The G1 is legged.
+    robot_type: legged robot
+    # Replan once per simulated second. The history the model is given is one
+    # displacement per second, and the action-expert plan covers 3 s, so 1 s
+    # keeps the robot inside the plan. Inference (~2 s) blocks the sim, so this
+    # costs wall time, not simulated time.
+    replan_every: 50
+    call_every: 50
+    max_waypoints: 30
+    history_period_s: 1.0
+    image_spacing_s: 3.0
+    num_images: 4
+    # A stop is a plan that goes nowhere, sustained. Keying off the word "stop"
+    # in the reasoning fires on the instruction itself.
+    stop_radius_m: 0.25
+    stop_confirmations: 3
+    # The VLM answers (-100, -100, -100) x 3 when it was trained to have under
+    # 9 s of route left -- metres away at its training speed, so not arrival by
+    # itself. Arrived = sentinel AND the action-expert plan reaching under
+    # sentinel_expert_reach_m, twice in a row. Sentinel alone stopped the G1
+    # 3-5 m short (NOTES P-1.11-b).
+    sentinel_confirmations: 2
+    sentinel_expert_reach_m: 0.30
+    needs_depth: false
+    needs_look_down: false
+
+client:
+  host: 127.0.0.1
+  timeout_s: 120.0
+  startup_timeout_s: 600.0

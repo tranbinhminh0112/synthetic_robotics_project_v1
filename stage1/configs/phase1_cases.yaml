@@ -1,0 +1,21 @@
+# Phase 1 single-step cases: one rendered viewpoint (stage1/scripts/phase1_render_frames.py)
+# plus one instruction. Instructions were written by looking at each forward view, so
+# every target is visible in (or just beside) the first frame.
+frames_dir: data/processed/stage1/phase1_frames
+cases:
+  - {frame: apartment_1_00, id: a00_table, instruction: "Walk forward past the white sofa and stop next to the coffee table."}
+  - {frame: apartment_1_00, id: a00_plant, instruction: "Go to the far wall with the abstract painting and stop near the potted plant."}
+  - {frame: apartment_1_01, id: a01_painting, instruction: "Walk along the white sofa toward the far end of the room and stop near the painting on the wall."}
+  - {frame: apartment_1_01, id: a01_tv, instruction: "Turn left and go to the television on the left wall."}
+  - {frame: apartment_1_02, id: a02_table, instruction: "Walk to the coffee table in front of the sofa and stop."}
+  - {frame: apartment_1_02, id: a02_lamp, instruction: "Go past the black lamp and stop next to the white sofa."}
+  - {frame: apartment_1_03, id: a03_window, instruction: "Walk toward the window with the blinds at the end of the room and stop there."}
+  - {frame: apartment_1_03, id: a03_around, instruction: "Go around the sofa and stop at the coffee table."}
+  - {frame: skokloster-castle_00, id: s00_table, instruction: "Walk straight to the small table in the middle of the hall and stop."}
+  - {frame: skokloster-castle_00, id: s00_window, instruction: "Cross the hall toward the windows and stop in front of the middle window."}
+  - {frame: skokloster-castle_01, id: s01_dining, instruction: "Walk to the dining table with chairs and stop beside it."}
+  - {frame: skokloster-castle_01, id: s01_cabinet, instruction: "Go to the wooden cabinet on the left wall and stop."}
+  - {frame: van-gogh-room_00, id: v00_table, instruction: "Walk to the small table under the window and stop."}
+  - {frame: van-gogh-room_00, id: v00_bed, instruction: "Go to the foot of the red bed and stop."}
+  - {frame: van-gogh-room_01, id: v01_bed, instruction: "Walk to the bed and stop at its foot."}
+  - {frame: van-gogh-room_01, id: v01_door, instruction: "Turn left and walk to the door."}

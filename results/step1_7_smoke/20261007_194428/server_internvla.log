@@ -1,0 +1,614 @@
+[internvla] loading...
+/home/ubuntu/github/robotics project/third_party/stage1/InternNav/internnav/model/basemodel/LongCLIP/model/longclip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging
+xFormers not available
+xFormers not available
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.cls_token: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.pos_embed: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.mask_token: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.patch_embed.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.patch_embed.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.0.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.1.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.2.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.3.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.4.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.5.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.6.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.7.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.8.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.9.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.10.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.norm1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.norm1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.attn.qkv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.attn.qkv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.attn.proj.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.attn.proj.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.ls1.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.norm2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.norm2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.mlp.fc1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.mlp.fc1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.mlp.fc2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.mlp.fc2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.blocks.11.ls2.gamma: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.norm.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for pretrained.norm.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.projects.0.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.projects.0.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.projects.1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.projects.1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.projects.2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.projects.2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.projects.3.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.projects.3.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.resize_layers.0.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.resize_layers.0.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.resize_layers.1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.resize_layers.1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.resize_layers.3.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.resize_layers.3.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.layer1_rn.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.layer2_rn.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.layer3_rn.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.layer4_rn.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.out_conv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.out_conv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.resConfUnit1.conv1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.resConfUnit1.conv1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.resConfUnit1.conv2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.resConfUnit1.conv2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.resConfUnit2.conv1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.resConfUnit2.conv1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.resConfUnit2.conv2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet1.resConfUnit2.conv2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.out_conv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.out_conv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.resConfUnit1.conv1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.resConfUnit1.conv1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.resConfUnit1.conv2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.resConfUnit1.conv2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.resConfUnit2.conv1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.resConfUnit2.conv1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.resConfUnit2.conv2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet2.resConfUnit2.conv2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.out_conv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.out_conv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.resConfUnit1.conv1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.resConfUnit1.conv1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.resConfUnit1.conv2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.resConfUnit1.conv2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.resConfUnit2.conv1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.resConfUnit2.conv1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.resConfUnit2.conv2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet3.resConfUnit2.conv2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.out_conv.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.out_conv.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.resConfUnit1.conv1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.resConfUnit1.conv1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.resConfUnit1.conv2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.resConfUnit1.conv2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.resConfUnit2.conv1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.resConfUnit2.conv1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.resConfUnit2.conv2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.refinenet4.resConfUnit2.conv2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.output_conv1.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.output_conv1.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.output_conv2.0.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.output_conv2.0.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.output_conv2.2.weight: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/torch/nn/modules/module.py:2409: UserWarning: for depth_head.scratch.output_conv2.2.bias: copying from a non-meta parameter in the checkpoint to a meta parameter in the current model, which is a no-op. (Did you mean to pass `assign=True` to assign items in the state dictionary to their corresponding key in the module instead of copying them in place?)
+  warnings.warn(
+PROJECT_ROOT_PATH:/home/ubuntu/github/robotics project/third_party/stage1/InternNav
+args.model_path/home/ubuntu/github/robotics project/data/raw/stage1/internvla_n1_dualvln
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.26it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.59it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.75it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.95it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.79it/s]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+[internvla] ready: {'model': 'internvla_n1_dualvln', 'plan_step_gap': 4, 'depth_clip_m': 5.0, 'look_down_deg': 30.0}
+[internvla] listening on 127.0.0.1:8801
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+output 1  →→→→ cost: 0.8144669532775879s
+output 2  ↓ cost: 0.10946154594421387s
+output 2  356 182 cost: 0.24245309829711914s
+output 3  ↓ cost: 0.12180352210998535s
+output 3  460 218 cost: 0.2787916660308838s
+output 4  →→→→ cost: 0.1957111358642578s
+output 5  →→→→ cost: 0.23118853569030762s
+output 6  →→→→ cost: 0.23563909530639648s
+output 7  →→→→ cost: 0.27350592613220215s
+output 8  →→→ cost: 0.28528332710266113s
+output 9  →→→ cost: 0.2950425148010254s
+output 10  →→→ cost: 0.30172276496887207s
+output 11  →→→ cost: 0.28455567359924316s
+output 12  →→→→ cost: 0.31755995750427246s
+output 13  →→ cost: 0.28548526763916016s
+output 14  →→→→ cost: 0.2964448928833008s
+output 15  →→→→ cost: 0.32585978507995605s
+output 16  →→→→ cost: 0.3195784091949463s
+output 17  →→→→ cost: 0.3171195983886719s
+output 18  ←←←← cost: 0.31946277618408203s
+output 19  ←←←← cost: 0.3172752857208252s
+output 20  →→→→ cost: 0.3178257942199707s
+output 21  →→→→ cost: 0.31855130195617676s
+output 22  →→→ cost: 0.30310988426208496s
+output 23  →→ cost: 0.28399205207824707s
+output 24  ↓ cost: 0.2684330940246582s
+output 24  528 186 cost: 0.4134175777435303s
+output 25  ↓ cost: 0.2664494514465332s
+output 25  418 172 cost: 0.41874074935913086s
+output 26  ↓ cost: 0.26070523262023926s
+output 26  475 180 cost: 0.43935561180114746s
+output 27  ↓ cost: 0.2687957286834717s
+output 27  395 170 cost: 0.42400479316711426s
+output 28  ↓ cost: 0.2888166904449463s
+output 28  285 191 cost: 0.42805051803588867s
+output 29  →→→→ cost: 0.32022666931152344s
+output 30  →→→→ cost: 0.3186306953430176s
+output 31  →→→→ cost: 0.320587158203125s
+output 32  →→→→ cost: 0.3196399211883545s
+output 33  →→→→ cost: 0.3206648826599121s
+output 34  →→→→ cost: 0.31990933418273926s
+output 35  →→→→ cost: 0.3229858875274658s
+output 36  →→→→ cost: 0.3287069797515869s
+output 37  →→→→ cost: 0.31944823265075684s
+output 38  →→→→ cost: 0.32051515579223633s
+output 39  →→→→ cost: 0.3213217258453369s
+output 40  →→→→ cost: 0.3214762210845947s
+output 41  →→→→ cost: 0.3301858901977539s
+output 42  →→→→ cost: 0.3188650608062744s
+output 43  ←←←← cost: 0.31842613220214844s
+output 44  ←←←← cost: 0.32300591468811035s
+output 45  →→→→ cost: 0.33127927780151367s
+output 46  →→→→ cost: 0.32091546058654785s
+output 47  ↓ cost: 0.26326823234558105s
+output 47  563 237 cost: 0.4011232852935791s
+output 48  →→→→ cost: 0.31911802291870117s
+output 49  ↓ cost: 0.2690427303314209s
+output 49  536 190 cost: 0.42317938804626465s
+output 50  ↓ cost: 0.26747655868530273s
+output 50  431 180 cost: 0.43264198303222656s
+output 51  →→→→ cost: 0.31952428817749023s
+output 52  →→→→ cost: 0.3186609745025635s
+output 53  →→→→ cost: 0.32105255126953125s
+output 54  ←←←← cost: 0.32108354568481445s
+output 55  →→→→ cost: 0.32028675079345703s
+output 56  →→→→ cost: 0.30632591247558594s
+output 57  →→→→ cost: 0.32174253463745117s
+output 58  →→→→ cost: 0.32302069664001465s
+output 59  →→→→ cost: 0.33981990814208984s
+output 60  ←←←← cost: 0.3203582763671875s
+output 61  ↓ cost: 0.268665075302124s
+output 61  193 352 cost: 0.41979050636291504s
+output 62  ↓ cost: 0.2909433841705322s
+output 62  395 347 cost: 0.4312744140625s
+output 63  ↓ cost: 0.2697632312774658s
+output 63  501 432 cost: 0.42005419731140137s
+output 64  ↓ cost: 0.2718331813812256s
+output 64  278 178 cost: 0.4257998466491699s
+output 65  →→→→ cost: 0.3226511478424072s
+output 66  →→→→ cost: 0.3459482192993164s
+output 67  ↓ cost: 0.24837779998779297s
+output 67  410 227 cost: 0.4250302314758301s
+output 68  ↓ cost: 0.26917076110839844s
+output 68  583 246 cost: 0.4240107536315918s
+output 69  ↓ cost: 0.26218438148498535s
+output 69  318 436 cost: 0.42277073860168457s
+output 70  →→→→ cost: 0.3187592029571533s
+output 71  →→→→ cost: 0.32230234146118164s
+output 72  →→→→ cost: 0.3417322635650635s
+output 73  →→→→ cost: 0.3221592903137207s
+output 74  →→→→ cost: 0.32091760635375977s
+output 75  →→→→ cost: 0.331204891204834s
+output 76  →→→→ cost: 0.32037949562072754s
+output 77  →→→→ cost: 0.32114171981811523s
+output 78  →→→→ cost: 0.32036542892456055s
+output 79  →→→→ cost: 0.3201258182525635s
+output 80  →→→→ cost: 0.3204221725463867s
+output 81  ←←←← cost: 0.32028698921203613s
+output 82  ←←←← cost: 0.32010316848754883s
+output 83  ←←←← cost: 0.29529857635498047s
+output 84  ←←←← cost: 0.3171384334564209s
+output 85  →→→→ cost: 0.3299553394317627s
+output 86  →→→→ cost: 0.32125306129455566s
+output 87  ↓ cost: 0.2696843147277832s
+output 87  298 170 cost: 0.41710996627807617s
+output 88  ↓ cost: 0.26880836486816406s
+output 88  128 190 cost: 0.4243123531341553s
+output 89  →→→→ cost: 0.31926941871643066s
+output 90  →→→→ cost: 0.3224906921386719s
+output 91  →→→→ cost: 0.31838512420654297s
+output 92  →→→→ cost: 0.33010029792785645s
+output 93  →→→→ cost: 0.3075106143951416s
+output 94  →→→→ cost: 0.29555726051330566s

@@ -1,0 +1,48 @@
+# Format study, Stage 2b: Qwen instructions for the shared routes.
+routes_dir: data/fmt_study/routes
+results_subdir: fmt_study/instructions
+style_examples_from: data/raw/stage1/eval/datasets/r2r/train/train.json.gz   # other houses only
+base_url: http://127.0.0.1:8001/v1
+vlm_env_file: /home/ubuntu/github/vlm_inference_qwen3.8/.env
+model: Qwen3.8-27B-FP8
+temperature: 0.7
+per_route: 4
+max_attempts: 12
+min_words: 8
+max_words: 60
+turn_threshold_deg: 35
+# Categories that are structure or noise, not landmarks to name.
+structural_categories: [wall, floor, ceiling, void, misc, objects, beam, ""]
+# Every MP3D region name; one absent from this house is a hallucination.
+all_room_names: [bathroom, bedroom, closet, dining room, entryway, family room, garage, hallway,
+  library, laundry room, kitchen, living room, meeting room, lounge, office, porch, game room,
+  stairs, toilet, utility room, tv room, gym, balcony, bar, classroom, spa]
+room_aliases:
+  hallway: [hall, corridor]
+  living room: [lounge area]
+  family room: [den]
+  entryway: [entrance, foyer]
+  toilet: [restroom, washroom]
+  dining room: [dining area]
+# Surface words that count as present when the house has the category.
+aliases:
+  sofa: [sofa, couch]
+  chest_of_drawers: [chest of drawers, dresser, drawers]
+  tv_monitor: [tv, television, monitor]
+  picture: [picture, painting, artwork, frame]
+  lighting: [lamp, light, chandelier, lights]
+  plant: [plant, plants]
+  table: [table, desk, coffee table]
+  chair: [chair, armchair]
+  seating: [bench, seat]
+  shelving: [shelf, shelves, bookshelf]
+  appliances: [fridge, refrigerator, oven, stove, microwave, appliance]
+  counter: [counter, countertop, island]
+  bed: [bed]
+  door: [door, doorway]
+  window: [window, windows]
+# Objects that, when the house lacks them, are hallucinations.
+forbidden_objects: [piano, fridge, refrigerator, oven, stove, microwave, bookshelf, desk,
+  sofa, couch, bed, bathtub, shower, toilet, sink, fireplace, television, tv, plant, rug, carpet,
+  stairs, staircase, railing, column, pillar, statue, aquarium, piano, treadmill, washer, dryer,
+  table, chair, armchair, bench, lamp, mirror, dresser, wardrobe, cabinet, counter]

@@ -1,0 +1,67 @@
+# Stage 2 step 0: routes for synthetic-data recording.
+# Same generator as Step 1.4 (episodes/generate_episodes.py), TRAIN layouts
+# only -- the benchmark test layouts 2-7 never appear here.
+# Was: Step 1.4 header.
+# Ground truth comes from the geometry and A*, never from a model.
+
+seed: 0
+results_subdir: step2_0_routes
+
+layouts_dir: layouts/generated
+out_dir: episodes/stage2
+
+# Split by layout, so a test layout is never seen during training.
+# Validation layouts are deliberately left for later.
+split:
+  train: [office_seed0, office_seed1, office_seed8, office_seed9, office_seed10,
+          office_seed11, office_seed12, office_seed13, office_seed14, office_seed15]
+  test: []
+  validation: []
+
+episodes_per_layout:
+  # ~400 routes x ~25 s = ~2.8 h raw video before Cosmos/ViPE filtering.
+  train: 40
+  test: 0
+
+occupancy:
+  # 0.10 here (0.05 for the benchmark): A* in pure Python is the cost, and
+  # a 1 m door is still 3 free cells after inflation.
+  resolution_m: 0.10
+  # The G1 is about 0.30 m across the torso and swings its arms, so obstacles
+  # are inflated by a little more than its half width. A path through an
+  # inflated grid is one the robot can actually walk.
+  robot_radius_m: 0.35
+  # Boxes are read from the compiled MuJoCo model, not from the XML text, so
+  # the grid matches exactly what the simulator loads.
+  margin_m: 1.0
+  # Inflation for SPL's shortest path only. Equal to the collision-proxy
+  # clearance (benchmark.yaml), so l is the shortest path that triggers no
+  # collision -- the oracle's walked length + NE lands within 2 % of it.
+  geodesic_inflation_m: 0.25
+
+sampling:
+  # Path length measured along the A* route, not straight-line.
+  min_path_length_m: 5.0
+  max_path_length_m: 15.0
+  # A pair whose route is nearly the straight line between them tests nothing
+  # about navigation, so require some detour.
+  min_tortuosity: 1.15
+  # Goals sit inside rooms or beside furniture so they can be named.
+  goal_kinds: [room, object]
+  unique_object_type_in_room: true
+  max_episodes_per_goal: 6
+  # Recorded in the manifest. MUST equal benchmark.yaml metrics.success_radius_m,
+  # which is what scoring uses; the old 0.6 here contradicted it.
+  goal_radius_m: 2.0
+  # Object goals only when the type is unique in its room (see generator).
+  # Keep starts and goals apart in identity, not just distance.
+  min_start_goal_room_difference: true
+  attempts: 6000
+
+plot:
+  dpi: 150
+  figsize: [12.0, 7.0]
+
+gate:
+  test_episode_count: 0
+  require_instructions: false

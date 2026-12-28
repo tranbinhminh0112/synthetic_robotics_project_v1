@@ -1,0 +1,63 @@
+# Step 1.4: navigation episodes with simulator ground truth.
+# Ground truth comes from the geometry and A*, never from a model.
+
+seed: 0
+results_subdir: step1_4_episodes
+
+layouts_dir: layouts/generated
+out_dir: episodes
+
+# Split by layout, so a test layout is never seen during training.
+# Validation layouts are deliberately left for later.
+split:
+  train: [office_seed0, office_seed1]
+  # Six held-out layouts. Two gave 10 episodes, which cannot separate the models
+  # (NOTES P-1.11-d); 6 x 7 = 42 is inside the plan's 30-50.
+  test:  [office_seed2, office_seed3, office_seed4, office_seed5, office_seed6, office_seed7]
+  validation: []
+
+episodes_per_layout:
+  train: 10
+  test: 7
+
+occupancy:
+  resolution_m: 0.05
+  # The G1 is about 0.30 m across the torso and swings its arms, so obstacles
+  # are inflated by a little more than its half width. A path through an
+  # inflated grid is one the robot can actually walk.
+  robot_radius_m: 0.35
+  # Boxes are read from the compiled MuJoCo model, not from the XML text, so
+  # the grid matches exactly what the simulator loads.
+  margin_m: 1.0
+  # Inflation for SPL's shortest path only. Equal to the collision-proxy
+  # clearance (benchmark.yaml), so l is the shortest path that triggers no
+  # collision -- the oracle's walked length + NE lands within 2 % of it.
+  geodesic_inflation_m: 0.25
+
+sampling:
+  # Path length measured along the A* route, not straight-line.
+  min_path_length_m: 5.0
+  max_path_length_m: 15.0
+  # A pair whose route is nearly the straight line between them tests nothing
+  # about navigation, so require some detour.
+  min_tortuosity: 1.15
+  # Goals sit inside rooms or beside furniture so they can be named.
+  goal_kinds: [room, object]
+  unique_object_type_in_room: true
+  max_episodes_per_goal: 2
+  # Recorded in the manifest. MUST equal benchmark.yaml metrics.success_radius_m,
+  # which is what scoring uses; the old 0.6 here contradicted it.
+  goal_radius_m: 2.0
+  # Object goals only when the type is unique in its room (see generator).
+  # Keep starts and goals apart in identity, not just distance.
+  min_start_goal_room_difference: true
+  attempts: 4000
+
+plot:
+  dpi: 150
+  figsize: [12.0, 7.0]
+
+gate:
+  # 6 layouts x 7, but office_seed4 yields only 6 valid pairs -> 41.
+  test_episode_count: 41
+  require_instructions: true

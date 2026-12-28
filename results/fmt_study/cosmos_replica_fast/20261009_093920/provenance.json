@@ -1,0 +1,181 @@
+{
+  "run_id": "20261009_093920",
+  "run_dir": "/home/ubuntu/github/robotics project/results/fmt_study/cosmos_replica_fast/20261009_093920",
+  "started_at": "2026-10-09T09:39:20+07:00",
+  "seed": 0,
+  "config_path": "configs/fmt_study/cosmos_replica_fast.yaml",
+  "config": {
+    "seed": 0,
+    "results_subdir": "fmt_study/cosmos_replica_fast",
+    "clips_dir": "data/fmt_study/R2_clips_raw",
+    "out_dir": "data/fmt_study/R3_cosmos",
+    "checkpoint_dir": "data/raw/stage2/cosmos3_nano",
+    "server": {
+      "base_url": "http://localhost:8000",
+      "timeout_s": 3600,
+      "guardrails": false
+    },
+    "controls": {
+      "depth": {
+        "enabled": true,
+        "file": "depth.mp4",
+        "control_weight": 1.0
+      }
+    },
+    "sampling": {
+      "resolution": "256",
+      "num_inference_steps": 25,
+      "guidance_scale": 3.0,
+      "flow_shift": 10.0,
+      "control_guidance": 1.5,
+      "num_video_frames_per_chunk": 121,
+      "num_conditional_frames": 1,
+      "num_first_chunk_conditional_frames": 0,
+      "share_vision_temporal_positions": true,
+      "use_resolution_template": false,
+      "use_duration_template": false,
+      "emphasize_control_in_prompt": false,
+      "min_frames": 48,
+      "max_frames": 121
+    },
+    "prompt": {
+      "negative_prompt_file": "third_party/stage2/cosmos3/cookbooks/cosmos3/generator/transfer/assets/negative_prompt.json",
+      "template": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; {materials}",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: {materials}.",
+        "lighting": {
+          "conditions": "{lighting_conditions}",
+          "direction": "{lighting_direction}",
+          "shadows": "{shadows}",
+          "illumination_effect": "{illumination_effect}"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "{mood}"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: {instruction}",
+        "temporal_caption": "Over {duration_s} seconds the camera walks through the house following a route ({instruction}), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": "{width}",
+          "H": "{height}"
+        },
+        "aspect_ratio": "{aspect_ratio}",
+        "duration": "{duration_s}s",
+        "fps": "{fps}"
+      },
+      "variants_per_clip": 1,
+      "variants": [
+        {
+          "name": "home_daylight",
+          "lighting_conditions": "Soft daylight through windows plus warm ceiling lights",
+          "lighting_direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance",
+          "materials": "light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+          "mood": "Calm, lived-in family home"
+        }
+      ]
+    }
+  },
+  "git": {
+    "available": true,
+    "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+    "commit_short": "7509c0379f91",
+    "branch": "main",
+    "dirty": true,
+    "dirty_files": [
+      "ocs/NOTES.md",
+      "fmt_study/manifest.json",
+      "fmt_study/train_lora.sh",
+      "scripts/run_streamvln_eval_mp3d.sh",
+      "stage2/qc_pose.py",
+      "stage2/record_clips.py",
+      "configs/fmt_study/cosmos_replica.yaml",
+      "configs/fmt_study/cosmos_replica_fast.yaml",
+      "configs/fmt_study/cosmos_replica_smoke.yaml",
+      "configs/fmt_study/g1_to_streamvln.yaml",
+      "configs/fmt_study/instructions.yaml",
+      "configs/fmt_study/qc_pose.yaml",
+      "configs/fmt_study/record_replica.yaml",
+      "configs/fmt_study/replica.yaml",
+      "configs/fmt_study/routes.yaml",
+      "configs/fmt_study/routes_dense.yaml",
+      "fmt_study/build_replica.py",
+      "fmt_study/common_routes.py",
+      "fmt_study/eval/",
+      "fmt_study/eval_lora.py",
+      "fmt_study/freeze_eval.py",
+      "fmt_study/g1_to_streamvln.py",
+      "fmt_study/make_routes.py",
+      "fmt_study/merge_lora.py",
+      "fmt_study/routes_to_g1.py",
+      "fmt_study/run_full.sh",
+      "fmt_study/run_vipe.sh",
+      "fmt_study/shuffle_instructions.py",
+      "fmt_study/summarize.py",
+      "fmt_study/write_instructions.py",
+      "logs/",
+      "results/fmt_study/cosmos_replica/",
+      "results/fmt_study/g1_to_streamvln/",
+      "results/fmt_study/instructions/",
+      "results/fmt_study/qc_pose/",
+      "results/fmt_study/record_replica/",
+      "results/fmt_study/render_habitat/20261008_192509/",
+      "results/fmt_study/render_habitat/20261008_194330/",
+      "results/fmt_study/render_habitat/20261008_201834/",
+      "results/fmt_study/render_habitat/20261008_230940/",
+      "results/fmt_study/render_habitat/20261008_231921/",
+      "results/fmt_study/render_habitat/20261008_231923/",
+      "results/fmt_study/render_habitat/20261009_093444/",
+      "results/fmt_study/replica/",
+      "results/fmt_study/routes/"
+    ],
+    "note": null
+  },
+  "env": {
+    "python_version": "3.13.16",
+    "python_executable": "/home/ubuntu/github/robotics project/envs/cosmos3/bin/python",
+    "env_prefix": "/home/ubuntu/github/robotics project/envs/cosmos3",
+    "env_name": "cosmos3",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+    "hostname": "workstation-gpu-0002",
+    "cpu_count": 24
+  },
+  "argv": [
+    "stage2/transfer_clips.py",
+    "--config",
+    "configs/fmt_study/cosmos_replica_fast.yaml",
+    "--seed",
+    "0",
+    "--clips-dir",
+    "data/fmt_study/runs/uplift3/R2_clips_raw",
+    "--out-dir",
+    "data/fmt_study/runs/uplift3/R3_cosmos"
+  ],
+  "extra": {
+    "clips_dir": "data/fmt_study/runs/uplift3/R2_clips_raw",
+    "out_dir": "data/fmt_study/runs/uplift3/R3_cosmos",
+    "server": "http://localhost:8000",
+    "dry_run": false,
+    "bucket_table_source": "/home/ubuntu/github/robotics project/envs/cosmos3/lib/python3.13/site-packages/vllm_omni/diffusion/models/cosmos3/utils.py"
+  }
+}

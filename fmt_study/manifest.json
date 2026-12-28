@@ -1,0 +1,74 @@
+{
+  "repo_commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+  "repo_dirty": true,
+  "streamvln": {
+    "commit": "e48f6ff7e9201d93aae003e8f64b04c00cec13bc",
+    "checkpoint": "data/raw/stage1/streamvln (StreamVLN_Video_qwen_1_5_r2r_rxr_envdrop_scalevln_v1_3)",
+    "env": "stage1/envs/streamvln-blackwell",
+    "torch": "2.7.1+cu128",
+    "bitsandbytes": "0.45.5"
+  },
+  "habitat": {
+    "habitat_sim": "0.2.4",
+    "habitat_lab": "0.2.4",
+    "r2r_episodes": "data/raw/stage1/eval/datasets/r2r (VLN-CE R2R, dated 2020-04, matches the v1-3 checkpoint)"
+  },
+  "cosmos": {
+    "vllm_omni_commit": "9cc105d1dc7ea06f71fc17bbaeb9747b77a2b3c1",
+    "weights": "data/raw/stage2/cosmos3_nano",
+    "env": "envs/cosmos3"
+  },
+  "vipe": {
+    "commit": "8c9f36144e08d8f8c8cf60d20ad70c100d9cff07",
+    "env": "envs/vipe -> ~/.local/share/vln_g1_envs/vipe (CUDA 12.8)"
+  },
+  "qwen": {
+    "model": "/home/ubuntu/models/Qwen3.8-27B-FP8",
+    "server": "vLLM via vlm_inference_qwen3.8"
+  },
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "hfov_deg": 79,
+    "height_m": 1.25,
+    "note": "G1 head camera == VLN-CE default sensor; one camera for every group"
+  },
+  "actions": {
+    "forward_m": 0.25,
+    "turn_deg": 15,
+    "codes": {
+      "0": "STOP",
+      "1": "forward",
+      "2": "left",
+      "3": "right"
+    }
+  },
+  "seed": 0,
+  "stage0": {
+    "habitat_render": "ok",
+    "eval_check10": {
+      "scene": "Z6MFQCViBuw",
+      "SR": 0.8,
+      "SPL": 0.745,
+      "NE": 4.94
+    },
+    "train_smoke": {
+      "steps": 20,
+      "lr": 1e-05,
+      "ok": true
+    },
+    "overfit_test": {
+      "steps": 40,
+      "lr": 0.0001,
+      "loss_first10": 0.222,
+      "loss_last10": 0.002
+    }
+  },
+  "scene": "zsNo4HB9uLZ",
+  "eval_set": {
+    "episodes": 300,
+    "trajectories": 100,
+    "thin_episodes": 10,
+    "frozen": "fmt_study/eval/frozen.json"
+  }
+}

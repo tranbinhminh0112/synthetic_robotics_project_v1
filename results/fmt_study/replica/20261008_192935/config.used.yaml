@@ -1,0 +1,32 @@
+# Format study, Stage 4a: MuJoCo replica of the study house from occupancy + boxes.
+scene: zsNo4HB9uLZ
+scene_root: data/mp3d/scene_datasets
+out_dir: data/fmt_study/replica/zsNo4HB9uLZ
+results_subdir: fmt_study/replica
+floor_height_habitat: 0.17      # all start/goal points of this house sit at y = 0.17
+resolution_m: 0.05
+agent_radius_m: 0.10            # margin the navmesh keeps from geometry
+shell_m: 0.40                   # wall thickness kept around the navigable area
+wall_height_m: 2.6
+max_object_base_m: 1.0          # objects starting higher are hanging (lamps, pictures)
+floor_standing_base_m: 0.3      # base below this = stands on the floor and shapes occupancy
+light_spacing_m: 3.0
+min_iou: 0.8
+furniture_categories: [bed, table, chair, sofa, cabinet, counter, chest_of_drawers, shelving,
+  appliances, toilet, sink, bathtub, plant, seating, stool, fireplace, tv_monitor, shower]
+category_colors:
+  wall: "0.86 0.86 0.84 1"
+  default: "0.55 0.55 0.55 1"
+  bed: "0.80 0.75 0.65 1"
+  table: "0.55 0.40 0.25 1"
+  chair: "0.35 0.30 0.25 1"
+  sofa: "0.45 0.50 0.60 1"
+  cabinet: "0.50 0.45 0.40 1"
+  counter: "0.75 0.75 0.72 1"
+  chest_of_drawers: "0.50 0.38 0.28 1"
+  shelving: "0.45 0.35 0.25 1"
+  appliances: "0.85 0.85 0.88 1"
+  toilet: "0.95 0.95 0.95 1"
+  sink: "0.92 0.92 0.92 1"
+  bathtub: "0.95 0.95 0.95 1"
+  plant: "0.25 0.50 0.25 1"

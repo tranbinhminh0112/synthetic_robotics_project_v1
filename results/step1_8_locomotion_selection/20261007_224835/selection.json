@@ -1,0 +1,427 @@
+{
+  "table": [
+    {
+      "iteration": 1000,
+      "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_1000.pt",
+      "sr": 0.0,
+      "spl": 0.0,
+      "ne": 2.651119452318781,
+      "collisions": 0.0,
+      "fall_rate": 0.0,
+      "episodes": [
+        {
+          "episode_id": "office_seed0_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 1.0658770023973436
+        },
+        {
+          "episode_id": "office_seed1_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.6332125891100415
+        },
+        {
+          "episode_id": "office_seed0_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.7131505144498558
+        },
+        {
+          "episode_id": "office_seed1_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.637153483475774
+        },
+        {
+          "episode_id": "office_seed0_ep2",
+          "success": false,
+          "termination": "stuck",
+          "ne": 3.971737461156294
+        },
+        {
+          "episode_id": "office_seed1_ep2",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.8855856633233765
+        }
+      ]
+    },
+    {
+      "iteration": 2000,
+      "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_2000.pt",
+      "sr": 0.0,
+      "spl": 0.0,
+      "ne": 2.3808487946874455,
+      "collisions": 0.0,
+      "fall_rate": 0.0,
+      "episodes": [
+        {
+          "episode_id": "office_seed0_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 1.0338378677194886
+        },
+        {
+          "episode_id": "office_seed1_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.4996800407504254
+        },
+        {
+          "episode_id": "office_seed0_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.5097080633871687
+        },
+        {
+          "episode_id": "office_seed1_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.4882394703922315
+        },
+        {
+          "episode_id": "office_seed0_ep2",
+          "success": false,
+          "termination": "stuck",
+          "ne": 3.912521825486322
+        },
+        {
+          "episode_id": "office_seed1_ep2",
+          "success": false,
+          "termination": "stuck",
+          "ne": 1.841105500389037
+        }
+      ]
+    },
+    {
+      "iteration": 3000,
+      "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_3000.pt",
+      "sr": 0.8333333333333334,
+      "spl": 0.8333333333333334,
+      "ne": 0.9354026961427085,
+      "collisions": 0.5,
+      "fall_rate": 0.0,
+      "episodes": [
+        {
+          "episode_id": "office_seed0_ep0",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.581916968442049
+        },
+        {
+          "episode_id": "office_seed1_ep0",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5806691015066852
+        },
+        {
+          "episode_id": "office_seed0_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.3483219438788816
+        },
+        {
+          "episode_id": "office_seed1_ep1",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.7860397960549015
+        },
+        {
+          "episode_id": "office_seed0_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5693288162907473
+        },
+        {
+          "episode_id": "office_seed1_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.7461395506829869
+        }
+      ]
+    },
+    {
+      "iteration": 4000,
+      "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_4000.pt",
+      "sr": 0.6666666666666666,
+      "spl": 0.6666666666666666,
+      "ne": 0.8596663002315138,
+      "collisions": 1.8333333333333333,
+      "fall_rate": 0.0,
+      "episodes": [
+        {
+          "episode_id": "office_seed0_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 0.6297301191501234
+        },
+        {
+          "episode_id": "office_seed1_ep0",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5759561846421183
+        },
+        {
+          "episode_id": "office_seed0_ep1",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.7954123972080027
+        },
+        {
+          "episode_id": "office_seed1_ep1",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.7715792660960348
+        },
+        {
+          "episode_id": "office_seed0_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5688188454266713
+        },
+        {
+          "episode_id": "office_seed1_ep2",
+          "success": false,
+          "termination": "stuck",
+          "ne": 1.8165009888661328
+        }
+      ]
+    },
+    {
+      "iteration": 5000,
+      "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_5000.pt",
+      "sr": 1.0,
+      "spl": 1.0,
+      "ne": 0.6785674498905178,
+      "collisions": 0.6666666666666666,
+      "fall_rate": 0.0,
+      "episodes": [
+        {
+          "episode_id": "office_seed0_ep0",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5915282068179927
+        },
+        {
+          "episode_id": "office_seed1_ep0",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5895039078208298
+        },
+        {
+          "episode_id": "office_seed0_ep1",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.7972935250051133
+        },
+        {
+          "episode_id": "office_seed1_ep1",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.7829298069563672
+        },
+        {
+          "episode_id": "office_seed0_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5599043795133661
+        },
+        {
+          "episode_id": "office_seed1_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.7502448732294369
+        }
+      ]
+    },
+    {
+      "iteration": 6000,
+      "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_6000.pt",
+      "sr": 0.3333333333333333,
+      "spl": 0.3333333333333333,
+      "ne": 1.5192518725760877,
+      "collisions": 2.0,
+      "fall_rate": 0.0,
+      "episodes": [
+        {
+          "episode_id": "office_seed0_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 0.6524650871136813
+        },
+        {
+          "episode_id": "office_seed1_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.216807856201095
+        },
+        {
+          "episode_id": "office_seed0_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.45455840340806
+        },
+        {
+          "episode_id": "office_seed1_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.490370358597664
+        },
+        {
+          "episode_id": "office_seed0_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5347633109992551
+        },
+        {
+          "episode_id": "office_seed1_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.7665462191367705
+        }
+      ]
+    },
+    {
+      "iteration": 7000,
+      "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_7000.pt",
+      "sr": 0.5,
+      "spl": 0.5,
+      "ne": 1.5818773163449438,
+      "collisions": 0.0,
+      "fall_rate": 0.0,
+      "episodes": [
+        {
+          "episode_id": "office_seed0_ep0",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5806819340482096
+        },
+        {
+          "episode_id": "office_seed1_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.5087970602354615
+        },
+        {
+          "episode_id": "office_seed0_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.642700945253426
+        },
+        {
+          "episode_id": "office_seed1_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.4562850791204736
+        },
+        {
+          "episode_id": "office_seed0_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5456508472912618
+        },
+        {
+          "episode_id": "office_seed1_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.7571480321208316
+        }
+      ]
+    },
+    {
+      "iteration": 7999,
+      "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_7999.pt",
+      "sr": 0.16666666666666666,
+      "spl": 0.16666666666666666,
+      "ne": 1.8255003415609101,
+      "collisions": 1.1666666666666667,
+      "fall_rate": 0.0,
+      "episodes": [
+        {
+          "episode_id": "office_seed0_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 0.9040658303295943
+        },
+        {
+          "episode_id": "office_seed1_ep0",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.5666938412436595
+        },
+        {
+          "episode_id": "office_seed0_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.5842954075972773
+        },
+        {
+          "episode_id": "office_seed1_ep1",
+          "success": false,
+          "termination": "stuck",
+          "ne": 2.5900458710037544
+        },
+        {
+          "episode_id": "office_seed0_ep2",
+          "success": true,
+          "termination": "stop",
+          "ne": 0.5317993393289264
+        },
+        {
+          "episode_id": "office_seed1_ep2",
+          "success": false,
+          "termination": "stuck",
+          "ne": 1.776101759862249
+        }
+      ]
+    }
+  ],
+  "best": {
+    "iteration": 5000,
+    "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_5000.pt",
+    "sr": 1.0,
+    "spl": 1.0,
+    "ne": 0.6785674498905178,
+    "collisions": 0.6666666666666666,
+    "fall_rate": 0.0,
+    "episodes": [
+      {
+        "episode_id": "office_seed0_ep0",
+        "success": true,
+        "termination": "stop",
+        "ne": 0.5915282068179927
+      },
+      {
+        "episode_id": "office_seed1_ep0",
+        "success": true,
+        "termination": "stop",
+        "ne": 0.5895039078208298
+      },
+      {
+        "episode_id": "office_seed0_ep1",
+        "success": true,
+        "termination": "stop",
+        "ne": 0.7972935250051133
+      },
+      {
+        "episode_id": "office_seed1_ep1",
+        "success": true,
+        "termination": "stop",
+        "ne": 0.7829298069563672
+      },
+      {
+        "episode_id": "office_seed0_ep2",
+        "success": true,
+        "termination": "stop",
+        "ne": 0.5599043795133661
+      },
+      {
+        "episode_id": "office_seed1_ep2",
+        "success": true,
+        "termination": "stop",
+        "ne": 0.7502448732294369
+      }
+    ]
+  }
+}

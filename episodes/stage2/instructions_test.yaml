@@ -1,0 +1,11 @@
+# Step 1.4 - instructions for the frozen test episodes.
+#
+# Generated from the layout labels as a first draft. Edit the text by hand,
+# then re-run with --freeze to rewrite the manifest and its SHA256:
+#
+#   envs/vln-base/bin/python episodes/generate_episodes.py --freeze
+#
+# This file is the source of truth for instructions: once it exists, the
+# generator reads it instead of regenerating templates, so hand edits survive.
+# Keys are episode ids; the comment above each one is context, not data.
+

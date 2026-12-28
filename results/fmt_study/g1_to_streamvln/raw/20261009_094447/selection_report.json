@@ -1,0 +1,181 @@
+{
+  "routes": [
+    {
+      "id": "zsNo4HB9uLZ_r000",
+      "frames": 60,
+      "pos_err_m_mean": 0.086,
+      "pos_err_m_max": 0.46,
+      "heading_err_deg_mean": 4.19,
+      "violations": 3,
+      "violation_fraction": 0.056,
+      "clips_used": 6,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r000b",
+      "frames": 61,
+      "pos_err_m_mean": 0.087,
+      "pos_err_m_max": 0.458,
+      "heading_err_deg_mean": 4.15,
+      "violations": 2,
+      "violation_fraction": 0.036,
+      "clips_used": 6,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r001",
+      "frames": 29,
+      "pos_err_m_mean": 0.12,
+      "pos_err_m_max": 0.849,
+      "heading_err_deg_mean": 4.24,
+      "violations": 1,
+      "violation_fraction": 0.043,
+      "clips_used": 2,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r001b",
+      "frames": 26,
+      "pos_err_m_mean": 0.105,
+      "pos_err_m_max": 0.586,
+      "heading_err_deg_mean": 3.97,
+      "violations": 0,
+      "violation_fraction": 0.0,
+      "clips_used": 2,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r002",
+      "frames": 31,
+      "pos_err_m_mean": 0.202,
+      "pos_err_m_max": 1.168,
+      "heading_err_deg_mean": 6.41,
+      "violations": 2,
+      "violation_fraction": 0.08,
+      "clips_used": 2,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r002b",
+      "frames": 30,
+      "pos_err_m_mean": 0.141,
+      "pos_err_m_max": 0.918,
+      "heading_err_deg_mean": 5.66,
+      "violations": 1,
+      "violation_fraction": 0.042,
+      "clips_used": 2,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r003",
+      "frames": 32,
+      "pos_err_m_mean": 0.111,
+      "pos_err_m_max": 0.382,
+      "heading_err_deg_mean": 3.56,
+      "violations": 0,
+      "violation_fraction": 0.0,
+      "clips_used": 3,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r003b",
+      "frames": 31,
+      "pos_err_m_mean": 0.203,
+      "pos_err_m_max": 1.243,
+      "heading_err_deg_mean": 4.52,
+      "violations": 3,
+      "violation_fraction": 0.12,
+      "clips_used": 2,
+      "kept": false
+    },
+    {
+      "id": "zsNo4HB9uLZ_r004",
+      "frames": 52,
+      "pos_err_m_mean": 3.755,
+      "pos_err_m_max": 6.238,
+      "heading_err_deg_mean": 47.26,
+      "violations": 46,
+      "violation_fraction": 1.0,
+      "clips_used": 16,
+      "kept": false
+    },
+    {
+      "id": "zsNo4HB9uLZ_r004b",
+      "frames": 54,
+      "pos_err_m_mean": 0.094,
+      "pos_err_m_max": 0.439,
+      "heading_err_deg_mean": 4.15,
+      "violations": 2,
+      "violation_fraction": 0.042,
+      "clips_used": 5,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r005",
+      "frames": 31,
+      "pos_err_m_mean": 0.072,
+      "pos_err_m_max": 0.439,
+      "heading_err_deg_mean": 6.2,
+      "violations": 2,
+      "violation_fraction": 0.08,
+      "clips_used": 3,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r005b",
+      "frames": 31,
+      "pos_err_m_mean": 0.134,
+      "pos_err_m_max": 0.632,
+      "heading_err_deg_mean": 5.15,
+      "violations": 3,
+      "violation_fraction": 0.12,
+      "clips_used": 3,
+      "kept": false
+    },
+    {
+      "id": "zsNo4HB9uLZ_r006",
+      "frames": 49,
+      "pos_err_m_mean": 0.213,
+      "pos_err_m_max": 0.873,
+      "heading_err_deg_mean": 6.09,
+      "violations": 13,
+      "violation_fraction": 0.302,
+      "clips_used": 4,
+      "kept": false
+    },
+    {
+      "id": "zsNo4HB9uLZ_r006b",
+      "frames": 47,
+      "pos_err_m_mean": 0.122,
+      "pos_err_m_max": 0.398,
+      "heading_err_deg_mean": 5.6,
+      "violations": 6,
+      "violation_fraction": 0.146,
+      "clips_used": 6,
+      "kept": false
+    },
+    {
+      "id": "zsNo4HB9uLZ_r007",
+      "frames": 30,
+      "pos_err_m_mean": 0.094,
+      "pos_err_m_max": 0.398,
+      "heading_err_deg_mean": 6.23,
+      "violations": 3,
+      "violation_fraction": 0.125,
+      "clips_used": 3,
+      "kept": false
+    },
+    {
+      "id": "zsNo4HB9uLZ_r007b",
+      "frames": 28,
+      "pos_err_m_mean": 0.054,
+      "pos_err_m_max": 0.398,
+      "heading_err_deg_mean": 3.88,
+      "violations": 0,
+      "violation_fraction": 0.0,
+      "clips_used": 3,
+      "kept": true
+    }
+  ],
+  "kept": 10
+}

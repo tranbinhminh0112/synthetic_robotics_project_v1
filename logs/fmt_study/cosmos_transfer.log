@@ -1,0 +1,60 @@
+commit: 7509c0379f91 (main, dirty)
+clips_dir: /home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw   out_dir: /home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos   dry_run: False
+
+| clip | frames | fps | src WxH | problems |
+|---|---|---|---|---|
+| zsNo4HB9uLZ_r000_c00 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r000_c01 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r000_c02 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r000_c03 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r000_c04 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r000_c05 | 88 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r001_c00 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r001_c01 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r002_c00 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r002_c01 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r002_c02 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r002_c03 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r002_c04 | 121 | 24 | 640x480 | ok |
+| zsNo4HB9uLZ_r002_c05 | 121 | 24 | 640x480 | ok |
+
+requests: 14 (14 valid clips x 1 variants); invalid clips: 0
+output bucket: 320x256 (resolution 256, aspect 4,3) from 640x480 source
+normalised control weights (server-side): depth=1.000
+server models: ['/home/ubuntu/github/robotics project/data/raw/stage2/cosmos3_nano']
+  skip zsNo4HB9uLZ_r000_c00/home_daylight (exists)
+  zsNo4HB9uLZ_r000_c01/home_daylight seed=1367864806 ...
+    121 frames 320x256 in 48s
+  zsNo4HB9uLZ_r000_c02/home_daylight seed=1097657231 ...
+    121 frames 320x256 in 49s
+  zsNo4HB9uLZ_r000_c03/home_daylight seed=579362555 ...
+    121 frames 320x256 in 50s
+  zsNo4HB9uLZ_r000_c04/home_daylight seed=661058651 ...
+    121 frames 320x256 in 50s
+  zsNo4HB9uLZ_r000_c05/home_daylight seed=87989972 ...
+    88 frames 320x256 in 50s
+  zsNo4HB9uLZ_r001_c00/home_daylight seed=161576974 ...
+    121 frames 320x256 in 54s
+  zsNo4HB9uLZ_r001_c01/home_daylight seed=35492826 ...
+    121 frames 320x256 in 53s
+  zsNo4HB9uLZ_r002_c00/home_daylight seed=376383645 ...
+    121 frames 320x256 in 54s
+  zsNo4HB9uLZ_r002_c01/home_daylight seed=1746484539 ...
+    121 frames 320x256 in 58s
+  zsNo4HB9uLZ_r002_c02/home_daylight seed=1394609702 ...
+    121 frames 320x256 in 57s
+  zsNo4HB9uLZ_r002_c03/home_daylight seed=1960127675 ...
+    121 frames 320x256 in 58s
+  zsNo4HB9uLZ_r002_c04/home_daylight seed=1081530686 ...
+    121 frames 320x256 in 58s
+  zsNo4HB9uLZ_r002_c05/home_daylight seed=1302740407 ...
+    121 frames 320x256 in 57s
+
+  [PASS] all_requests_succeeded
+  [PASS] frame_counts_match
+  [PASS] sizes_match_bucket
+  [PASS] no_invalid_clips
+
+GATE: PASSED
+results: /home/ubuntu/github/robotics project/results/fmt_study/cosmos_replica/20261008_195210
+commit: 7509c0379f91 (main, dirty)

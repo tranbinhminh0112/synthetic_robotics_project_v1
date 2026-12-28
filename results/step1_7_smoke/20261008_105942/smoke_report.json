@@ -1,0 +1,42 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "all_models_ran": true,
+    "no_adapter_errors": true,
+    "robot_moved": true,
+    "videos_written": true,
+    "latency_recorded": true
+  },
+  "episodes": [
+    {
+      "episode_id": "office_seed0_ep0",
+      "model": "ticvla",
+      "seed": 0,
+      "success": false,
+      "spl": 0.0,
+      "navigation_error_m": 2.402428300878892,
+      "collision_events": 0,
+      "fell": false,
+      "steps": 1306,
+      "duration_s": 26.12,
+      "path_length_m": 5.001621141919774,
+      "optimal_length_m": 5.4536,
+      "termination": "stuck",
+      "stop_distance_m": 2.402428300878892,
+      "min_wall_clearance_m": 0.4686716198921203,
+      "max_tilt_deg": 3.0977511588221005,
+      "latency": {
+        "model_calls": 27,
+        "latency_mean_s": 1.2685411151111128,
+        "latency_p95_s": 1.4953712151000018,
+        "latency_max_s": 1.5478588080000009,
+        "arc_turns": 0,
+        "arc_forward_cost_m_mean": null,
+        "arc_forward_cost_m_total": 0.0
+      },
+      "video": null,
+      "instruction": "Walk along the corridor, then go into the kitchen and stop next to the desk.",
+      "error": null
+    }
+  ]
+}

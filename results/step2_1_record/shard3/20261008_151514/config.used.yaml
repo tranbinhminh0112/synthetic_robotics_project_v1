@@ -1,0 +1,79 @@
+# Stage 2 step 1: record raw egocentric clips with ground truth.
+# These are the CONTROL inputs for Cosmos and the reference for the ViPE check,
+# so every modality is written from the same frames of the same run.
+
+seed: 0
+task_id: VlnG1-Velocity-Flat-Unitree-G1-Spin
+device: cuda:0
+log_root: results/locomotion
+locomotion_checkpoint: "results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_5000.pt"  # same as benchmark.yaml
+results_subdir: step2_1_record
+out_dir: data/raw/stage2/clips
+
+# Source episodes. TRAIN layouts only: Stage 2 produces training data, and
+# generating it on the test layouts would leak them into Stage 4.
+# Stage 2 routes: train layouts 0-1 and 8-15 (configs/episodes_stage2.yaml).
+manifest: episodes/stage2/manifest_train.jsonl
+layouts_dir: layouts/generated
+
+sim:
+  njmax: 3000
+  nconmax: 6000
+
+camera:
+  name: head_rgbd
+  mount_body: torso_link
+  pos: [0.10, 0.0, 0.44]
+  pitch_deg: 0.0
+  fov_deg: 79.0
+  fov_axis: horizontal
+  width: 640
+  height: 480
+
+clip:
+  # Cosmos works on short clips; 121 frames at 24 fps is about 5 s, which is
+  # also what its examples use.
+  fps: 24
+  max_frames: 121
+  # The sim runs at 50 Hz, so one recorded frame every other control step gives
+  # 25 Hz -- resampled to `fps` when the video is written.
+  record_every: 2
+  # Skip the first moments: the robot is still settling into its gait.
+  warmup_steps: 50
+  max_steps: 3000
+
+control:
+  # The oracle drives, so the camera follows a route that is correct by
+  # construction and the clip is never a recording of a failure.
+  lookahead_m: 0.8
+  goal_tol_m: 0.8
+  # Kept equal to configs/adapters.yaml (spin policy, NOTES Step 1.10).
+  turn_min_vx: 0.30
+  turn_min_vx_moving: 0.30
+  moving_speed_threshold: 0.20
+  max_vx: 0.6
+  max_yaw_rate: 0.6
+  pursuit_k_yaw: 1.5
+  pursuit_face_rad: 0.35
+  pursuit_tol_m: 0.30
+  pursuit_slow_m: 0.8
+  control_dt: 0.02
+
+modalities:
+  rgb: true
+  depth: true
+  segmentation: true
+  edge: true
+  # Canny thresholds on the 8-bit grey image.
+  canny_low: 100
+  canny_high: 200
+  # Depth is written both as float32 metres (for the geometry check) and as a
+  # normalised 8-bit video (for Cosmos, which takes a depth VIDEO).
+  depth_vis_max_m: 10.0
+
+gate:
+  min_clips: 4
+  min_frames_per_clip: 48
+  require_all_modalities: true
+  # The pose log is the whole point of the ViPE check later.
+  require_pose_log: true

@@ -1,0 +1,32 @@
+{
+  "clips": 2,
+  "judged": 2,
+  "accepted": 0,
+  "rejected": 2,
+  "rejection_rate": 1.0,
+  "by_primary_reason": {
+    "out_of_vocabulary": {
+      "count": 2,
+      "rate": 1.0
+    }
+  },
+  "by_any_reason": {
+    "out_of_vocabulary": 2
+  },
+  "oov_tokens": [
+    [
+      "positioned",
+      1
+    ],
+    [
+      "among",
+      1
+    ],
+    [
+      "checkered",
+      1
+    ]
+  ],
+  "mode": "vlm",
+  "model": "Qwen3.8-27B-FP8"
+}

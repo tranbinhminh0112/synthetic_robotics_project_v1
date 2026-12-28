@@ -1,0 +1,100 @@
+# Step 1.7: VLN model -> G1 velocity command.
+# One section per model; `common` is shared and may be overridden per model.
+
+common:
+  device: cuda:0
+  # The walking policy runs at 50 Hz (mjlab velocity task: timestep 0.005 x
+  # decimation 4).
+  control_dt: 0.02
+
+# Camera settings the adapters require, overriding Step 1.3's provisional ones.
+# Both InternVLA-N1 and StreamVLN were trained on VLN-CE, whose camera is
+# 640x480 at 79 deg HORIZONTAL fov, 1.25 m above the floor. MuJoCo takes the
+# VERTICAL fov, so 79 deg horizontal on 4:3 is 2*atan(tan(39.5 deg)*480/640)
+# = 63.4 deg vertical. TIC-VLA publishes no camera spec, so it gets the same
+# one -- three models on different cameras would not be comparable anyway.
+camera:
+  name: head_rgbd
+  mount_body: torso_link
+  pos: [0.10, 0.0, 0.44]      # raised from Step 1.3's 0.33 to reach 1.25 m
+  pitch_deg: 0.0
+  fov_deg: 79.0
+  fov_axis: horizontal
+  width: 640
+  height: 480
+  # InternVLA-N1 can ask to look down; its evaluator tilts 2 x 15 deg. A second
+  # fixed camera is cheaper and more reproducible than tilting the first.
+  look_down:
+    name: head_rgbd_down
+    pitch_deg: 30.0
+
+control:
+  forward_speed: 0.5          # m/s while executing a FORWARD token
+  forward_step_m: 0.25        # both models state 25 cm in their own prompt
+  turn_angle_deg: 15.0        # both models state 15 degrees
+  turn_yaw_rate: 0.6
+  # Measured, not guessed (NOTES P-1.7-b). Commanding a STANDING robot to walk
+  # and turn gives: 0.20 -> 0.00 m/s, 0.30 -> 0.06, 0.40 -> 0.28, 0.50 -> 0.40.
+  # The gait only starts reliably at 0.40, so anything below that is a command
+  # the robot ignores. 0.45 keeps a margin. A nominal in-place turn is executed
+  # as an arc at this speed and the adapter records what that costs in forward
+  # distance rather than hiding it.
+  turn_min_vx: 0.45
+  max_vx: 0.6
+  max_yaw_rate: 0.6
+  pursuit_k_yaw: 1.5
+  pursuit_face_rad: 0.35
+  pursuit_tol_m: 0.30
+  pursuit_slow_m: 0.8
+  # Pure pursuit. The lookahead MUST exceed the minimum turning radius
+  # turn_min_vx / max_yaw_rate = 0.3 / 0.6 = 0.5 m, or the robot circles its own
+  # target instead of converging.
+  # turn_min_vx / max_yaw_rate = 0.45 / 0.6 = 0.75 m turning radius, so the
+  # lookahead has to clear that with room to spare.
+  lookahead_m: 1.5
+  goal_tol_m: 0.8
+
+models:
+  internvla:
+    port: 8801
+    python: stage1/envs/internnav-vln/bin/python
+    model_path: data/raw/stage1/internvla_n1_dualvln
+    attention: flash_attention_2
+    depth_clip_m: 5.0
+    # Upstream ships NO default for this (docs/internvla_io.md, P-1.5-d). 4 is
+    # chosen to match StreamVLN's cadence so the two are compared on equal
+    # replanning frequency, not because upstream recommends it.
+    plan_step_gap: 4
+    look_down_deg: 30.0
+    needs_depth: true
+    needs_look_down: true
+
+  streamvln:
+    port: 8802
+    python: stage1/envs/streamvln-blackwell/bin/python
+    model_path: data/raw/stage1/streamvln
+    repo_dir: third_party/stage1/StreamVLN
+    attention: flash_attention_2   # SDPA does not implement its sliding window
+    num_frames: 32
+    num_history: 8
+    num_future_steps: 4
+    needs_depth: false
+    needs_look_down: false
+
+  ticvla:
+    port: 8803
+    python: /home/ubuntu/miniforge3/envs/tic-vla/bin/python
+    repo_dir: third_party/stage1/TIC-VLA
+    package_subdir: DynaNav
+    base_model: data/raw/stage1/internvl3_1b
+    checkpoint: data/raw/stage1/tic_vla_release/TIC-VLA-model.ckpt
+    robot_type: wheeled robot
+    replan_every: 4
+    max_waypoints: 30
+    needs_depth: false
+    needs_look_down: false
+
+client:
+  host: 127.0.0.1
+  timeout_s: 120.0
+  startup_timeout_s: 600.0

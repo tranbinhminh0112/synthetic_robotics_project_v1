@@ -1,0 +1,133 @@
+{
+  "run_id": "20261007_201310",
+  "run_dir": "/home/ubuntu/github/robotics project/results/step1_8_locomotion_selection/20261007_201310",
+  "started_at": "2026-10-07T20:13:10+07:00",
+  "seed": 0,
+  "config_path": "/home/ubuntu/github/robotics project/configs/benchmark.yaml",
+  "config": {
+    "seed": 0,
+    "task_id": "Mjlab-Velocity-Flat-Unitree-G1",
+    "device": "cuda:0",
+    "log_root": "results/locomotion",
+    "smoke_subdir": "step1_7_smoke",
+    "benchmark_subdir": "step1_8_benchmark",
+    "failures_subdir": "step1_9_failures",
+    "sim": {
+      "njmax": 3000,
+      "nconmax": 6000
+    },
+    "episode": {
+      "max_steps": 3000,
+      "stuck_window": 400,
+      "stuck_min_progress_m": 0.3
+    },
+    "metrics": {
+      "success_radius_m": 2.0,
+      "collision_clearance_m": 0.25
+    },
+    "video": {
+      "every": 4,
+      "camera": {
+        "distance": 11.0,
+        "elevation": -68.0,
+        "azimuth": 90.0
+      }
+    },
+    "bootstrap": {
+      "iterations": 10000,
+      "confidence": 0.95
+    },
+    "failures": {
+      "stuck_window": 400,
+      "stuck_min_progress_m": 0.3,
+      "high_collision_rate": 3,
+      "path_deviation_m": 2.5,
+      "stop_far_m": 2.0
+    },
+    "camera": {
+      "name": "head_rgbd",
+      "mount_body": "torso_link",
+      "pos": [
+        0.1,
+        0.0,
+        0.44
+      ],
+      "pitch_deg": 0.0,
+      "fov_deg": 79.0,
+      "fov_axis": "horizontal",
+      "width": 640,
+      "height": 480,
+      "look_down": {
+        "name": "head_rgbd_down",
+        "pitch_deg": 30.0
+      }
+    }
+  },
+  "git": {
+    "available": true,
+    "commit": "a01ef1e2cbed01ea48139dc8a944ff0b1adf63cd",
+    "commit_short": "a01ef1e2cbed",
+    "branch": "main",
+    "dirty": true,
+    "dirty_files": [
+      "esults/step1_7_smoke/20261007_200322/server_internvla.log",
+      "benchmark/select_locomotion.py",
+      "results/step1_7_smoke/20261007_200322/episode_internvla_office_seed2_ep2.json",
+      "results/step1_7_smoke/20261007_200322/episode_streamvln_office_seed2_ep0.json",
+      "results/step1_7_smoke/20261007_200322/episode_streamvln_office_seed2_ep1.json",
+      "results/step1_7_smoke/20261007_200322/episode_streamvln_office_seed2_ep2.json",
+      "results/step1_7_smoke/20261007_200322/episode_ticvla_office_seed2_ep0.json",
+      "results/step1_7_smoke/20261007_200322/episode_ticvla_office_seed2_ep1.json",
+      "results/step1_7_smoke/20261007_200322/episode_ticvla_office_seed2_ep2.json",
+      "results/step1_7_smoke/20261007_200322/report.md",
+      "results/step1_7_smoke/20261007_200322/server_streamvln.log",
+      "results/step1_7_smoke/20261007_200322/server_ticvla.log",
+      "results/step1_7_smoke/20261007_200322/smoke_report.json"
+    ],
+    "note": null
+  },
+  "env": {
+    "python_version": "3.13.16",
+    "python_executable": "/home/ubuntu/github/robotics project/envs/mjlab/bin/python",
+    "env_prefix": "/home/ubuntu/github/robotics project/envs/mjlab",
+    "env_name": "mjlab",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+    "hostname": "workstation-gpu-0002",
+    "cpu_count": 24
+  },
+  "argv": [
+    "benchmark/select_locomotion.py",
+    "--every",
+    "2500",
+    "--minimum",
+    "2500",
+    "--episodes",
+    "6",
+    "--max-steps",
+    "2000"
+  ],
+  "extra": {
+    "manifest": "/home/ubuntu/github/robotics project/episodes/manifest_train.jsonl",
+    "episodes": [
+      "office_seed0_ep0",
+      "office_seed1_ep0",
+      "office_seed0_ep1",
+      "office_seed1_ep1",
+      "office_seed0_ep2",
+      "office_seed1_ep2"
+    ],
+    "candidates": [
+      "model_2500.pt",
+      "model_5000.pt",
+      "model_7500.pt",
+      "model_10000.pt",
+      "model_12500.pt",
+      "model_15000.pt",
+      "model_17500.pt",
+      "model_20000.pt",
+      "model_22500.pt",
+      "model_23450.pt"
+    ],
+    "max_steps": 2000
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "oracle": {
+    "success": 10
+  },
+  "internvla": {
+    "stuck": 6,
+    "wrong_stop": 3,
+    "high_collision": 1
+  },
+  "streamvln": {
+    "wrong_stop": 3,
+    "stuck": 5,
+    "off_route": 1,
+    "high_collision": 1
+  },
+  "ticvla": {
+    "stuck": 10
+  }
+}

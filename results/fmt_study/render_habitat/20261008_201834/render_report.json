@@ -1,0 +1,21 @@
+{
+  "routes": [
+    {
+      "id": "zsNo4HB9uLZ_r000",
+      "frames": 60,
+      "end_error_m": 0.277
+    },
+    {
+      "id": "zsNo4HB9uLZ_r001",
+      "frames": 29,
+      "end_error_m": 0.366
+    },
+    {
+      "id": "zsNo4HB9uLZ_r002",
+      "frames": 56,
+      "end_error_m": 0.299
+    }
+  ],
+  "ok": 3,
+  "total": 3
+}

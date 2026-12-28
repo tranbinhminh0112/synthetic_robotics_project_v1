@@ -1,0 +1,15 @@
+{
+  "iou_free_space": 0.985,
+  "false_free_m2": 1.8,
+  "false_block_m2": 0.0,
+  "nav_free_m2": 118.35,
+  "min_iou": 0.8,
+  "walls": 498,
+  "furniture": 82,
+  "lights": 14,
+  "grid": [
+    266,
+    448
+  ],
+  "resolution_m": 0.05
+}

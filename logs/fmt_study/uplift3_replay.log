@@ -1,0 +1,46 @@
+nohup: ignoring input
+[10-09 14:19:09] run uplift3_replay: replay=data/fmt_study/replay/r2r_train_120 qc=0 formats=[R1 R2 R3] routes=16 reverse=0 steps=400 lr=1e-5 seeds=[0] eval=full shuffled=0 stages common..summary -> data/fmt_study/runs/uplift3_replay
+100 episodes, one per trajectory -> data/fmt_study/runs/uplift3_replay/eval_sets/episodes_traj100.json.gz
+100 episodes, instructions deranged (seed 0) -> data/fmt_study/runs/uplift3_replay/eval_sets/episodes_traj100_shuffled.json.gz
+[10-09 14:19:09] eval R0 started in the background (pid 3503078)
+[10-09 14:19:09] common
+  eval R0 original: done
+  R1: 10/16 routes, 40 instructions
+  R2: 10/10 routes, 40 instructions
+  R3: 10/10 routes, 40 instructions
+10 common routes -> data/fmt_study/runs/uplift3_replay/train
+[10-09 14:19:09] train R1_s0 (400 steps, checkpoint every 100)
+[10-09 14:19:09] eval: 3 runs queued (+R0 in the background: 3503078)
+[10-09 14:26:24] train R1_s0 done
+[10-09 14:26:24] train R2_s0 (400 steps, checkpoint every 100)
+[10-09 14:35:27] train R2_s0 done
+[10-09 14:35:27] train R3_s0 (400 steps, checkpoint every 100)
+[10-09 14:46:43] train R3_s0 done
+[10-09 15:56:26]   eval R1_s0 original: 300/300 episodes
+[10-09 16:04:54]   eval R2_s0 original: 300/300 episodes
+[10-09 16:13:14]   eval R3_s0 original: 300/300 episodes
+[10-09 16:13:40] summary
+## Every run
+
+| condition | set | n | SR | SPL | OSR | NE (m) |
+|---|---|---|---|---|---|---|
+| R0 | original | 300 | 0.583 | 0.540 | 0.673 | 4.23 |
+| R1_s0 | original | 300 | 0.513 | 0.473 | 0.593 | 5.08 |
+| R2_s0 | original | 300 | 0.547 | 0.495 | 0.617 | 4.86 |
+| R3_s0 | original | 300 | 0.500 | 0.460 | 0.587 | 5.05 |
+
+## Per format (original instructions)
+
+| format | seeds | SR mean | SR sd | SPL mean | SR - R0 (paired) | 95% CI | episodes |
+|---|---|---|---|---|---|---|---|
+| R0 | - | 0.583 | - | 0.540 | - | - | 300 |
+| R1 | 1 | 0.513 | - | 0.473 | -0.070 | [-0.123, -0.017] | 300 |
+| R2 | 1 | 0.547 | - | 0.495 | -0.037 | [-0.097, +0.020] | 300 |
+| R3 | 1 | 0.500 | - | 0.460 | -0.083 | [-0.140, -0.027] | 300 |
+
+## Language use (same episodes, own vs shuffled instructions)
+
+| condition | episodes | SR own | SR shuffled | drop |
+|---|---|---|---|---|
+train routes: 10 common to R1/R2/R3
+[10-09 16:13:40] done: data/fmt_study/runs/uplift3_replay

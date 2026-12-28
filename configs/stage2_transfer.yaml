@@ -1,0 +1,153 @@
+# Stage 2 step 2: re-render the raw MuJoCo clips photorealistically with
+# Cosmos3-Nano video transfer, conditioned on the depth / segmentation / edge
+# control videos written by stage2/record_clips.py (configs/stage2_record.yaml).
+#
+# Backend: a vLLM-Omni server (POST /v1/videos/sync), the path the Cosmos3
+# README points to for transfer. Every request field below mirrors
+#   third_party/stage2/cosmos3/cookbooks/cosmos3/generator/transfer/
+#     run_video_transfer_with_vllm_omni.ipynb  (build_transfer_request, json lines 201-233)
+#     specs/{depth,seg,edge,multi_control}.json
+# and is parsed server-side by
+#   third_party/stage2/vllm-omni/vllm_omni/diffusion/models/cosmos3/transfer.py
+# (vllm-omni pinned at 9cc105d1dc7ea06f71fc17bbaeb9747b77a2b3c1).
+
+seed: 0
+results_subdir: step2_2_transfer
+
+# Inputs: the clip directories written by record_clips.py
+# (<clips_dir>/<episode_id>_cNN/{rgb,depth,segmentation,edge}.mp4 + meta.json).
+clips_dir: data/raw/stage2/clips
+# Outputs: <out_dir>/<clip_id>/<variant>.mp4 + <variant>.json
+out_dir: data/raw/stage2/transfer
+# Weights the server must be started with (vllm serve <this path>).
+checkpoint_dir: data/raw/stage2/cosmos3_nano
+
+server:
+  base_url: http://localhost:8000
+  # Blocking request; upstream measured ~1060 s for one 480p multi-control
+  # request on an RTX PRO 6000 (inference_benchmarks/cosmos3-nano-generator.md).
+  timeout_s: 3600
+  # The SERVER also caps a sync request, at 600 s by default
+  # (vllm_omni/entrypoints/openai/video/generation/helpers.py:100). A 480p
+  # 3-control clip needs ~18 min, so start the server with
+  # VLLM_OMNI_VIDEO_SYNC_TIMEOUT=3600 or it answers 504.
+  # The guardrail weights (gated nvidia/Cosmos-1.0-Guardrail) are NOT on disk,
+  # so the server is started with --no-guardrails and requests say so too.
+  guardrails: false
+
+# Control hints. Keys are the vLLM-Omni hint names (transfer.py:30); `file` is
+# the record_clips.py filename. `control_weight` is the per-hint weight field
+# accepted by vLLM-Omni (transfer.py:31, 254) and normalised to sum 1
+# (transfer.py:128-135). Set enabled: false to drop a hint.
+controls:
+  depth:
+    enabled: true
+    file: depth.mp4
+    control_weight: 0.4
+  seg:
+    enabled: true
+    file: segmentation.mp4
+    control_weight: 0.3
+  edge:
+    enabled: true
+    file: edge.mp4
+    control_weight: 0.3
+    # Only used when the server derives edges itself; our edge.mp4 is
+    # precomputed with Canny(100, 200), which is exactly the "medium" preset
+    # (transfer.py:67), so the two agree anyway.
+    preset_edge_threshold: medium
+
+# Sampling. Values follow specs/multi_control.json (the multi-hint spec) and
+# the notebook's fixed form fields.
+sampling:
+  resolution: "480"            # bucket table: vllm_omni/.../cosmos3/utils.py:30-58
+  num_inference_steps: 50
+  guidance_scale: 3.0
+  flow_shift: 10.0
+  # With several hints the per-hint defaults (transfer.py:350-362) do NOT
+  # apply and control_guidance would fall back to 1.0, so set it explicitly.
+  control_guidance: 1.5
+  num_video_frames_per_chunk: 121
+  num_conditional_frames: 1
+  num_first_chunk_conditional_frames: 0
+  share_vision_temporal_positions: true
+  use_resolution_template: false
+  use_duration_template: false
+  # specs/*.json set this false; vLLM-Omni defaults it to true
+  # (transfer.py:47) and the notebook does not send it. Follow the spec.
+  emphasize_control_in_prompt: false
+  # Clips outside these limits are rejected before any request is sent.
+  min_frames: 48
+  max_frames: 121
+
+# Prompt: the Cosmos3 structured-JSON caption (same keys as
+# cookbooks/.../transfer/assets/*/prompt.json). Strings may use {placeholders}:
+#   from the variant: {name} {lighting_conditions} {lighting_direction}
+#                     {shadows} {illumination_effect} {materials} {mood}
+#   from the clip:    {instruction} {duration_s} {frames} {fps} {width} {height}
+prompt:
+  negative_prompt_file: third_party/stage2/cosmos3/cookbooks/cosmos3/generator/transfer/assets/negative_prompt.json
+  template:
+    subjects:
+      - description: "The interior of an office as seen from the head camera of a walking humanoid robot"
+        appearance_details: "Desks, chairs, partitions, shelves and doorways; {materials}"
+        relationship: "The camera wearer moves through the room; nothing else moves"
+        location: "Whole frame"
+        relative_size: "Fills the frame"
+        action: "Static furniture while the viewpoint walks and turns"
+    background_setting: "An indoor office floor with walls, doors and furniture. Surfaces: {materials}."
+    lighting:
+      conditions: "{lighting_conditions}"
+      direction: "{lighting_direction}"
+      shadows: "{shadows}"
+      illumination_effect: "{illumination_effect}"
+    aesthetics:
+      composition: "First-person egocentric view from a humanoid robot head camera, level horizon"
+      mood_atmosphere: "{mood}"
+    cinematography:
+      camera_motion: "Smooth forward walking motion with gentle turns, slight gait bob"
+      framing: "Wide first-person view"
+      camera_angle: "Eye level, looking straight ahead"
+      depth_of_field: "Deep"
+      focus: "Sharp throughout"
+      lens_focal_length: "Wide-angle, about 79 degrees horizontal field of view"
+    style_medium: "Live-action video"
+    artistic_style: "Photorealistic, documentary realism"
+    context: "Egocentric robot navigation footage. Task: {instruction}"
+    temporal_caption: "Over {duration_s} seconds the camera walks through the office following a route ({instruction}), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves."
+    resolution: {W: "{width}", H: "{height}"}
+    aspect_ratio: "{aspect_ratio}"
+    duration: "{duration_s}s"
+    fps: "{fps}"
+  # Lighting / material variants. Each clip gets `variants_per_clip` of them,
+  # chosen with the run seed; each (clip, variant) gets its own sampling seed.
+  variants_per_clip: 2
+  variants:
+    - name: daylight_carpet
+      lighting_conditions: "Bright overcast daylight through large windows"
+      lighting_direction: "Side light from windows, soft ambient fill"
+      shadows: "Soft, low-contrast shadows"
+      illumination_effect: "Even, natural daylight with neutral white balance"
+      materials: "grey carpet tiles, white painted walls, light oak desks, black mesh chairs"
+      mood: "Calm, ordinary workday"
+    - name: warm_evening_wood
+      lighting_conditions: "Warm evening interior lighting from ceiling downlights and desk lamps"
+      lighting_direction: "Top-down pools of light with darker gaps between fixtures"
+      shadows: "Defined shadows under desks and chairs"
+      illumination_effect: "Warm 3000K tone with visible light falloff"
+      materials: "dark walnut wood flooring, beige walls, walnut desks, leather chairs"
+      mood: "Quiet after-hours office"
+    - name: cool_fluorescent_vinyl
+      lighting_conditions: "Cool fluorescent ceiling panels"
+      lighting_direction: "Uniform overhead"
+      shadows: "Faint, diffuse shadows"
+      illumination_effect: "Slightly blue-green cast, flat illumination"
+      materials: "speckled grey vinyl floor, pale green walls, laminate desks, plastic chairs"
+      mood: "Institutional, utilitarian"
+    - name: sunlit_concrete
+      lighting_conditions: "Strong low-angle sunlight through windows"
+      lighting_direction: "Hard directional light from one side"
+      shadows: "Long, sharp shadows across the floor"
+      illumination_effect: "High contrast with bright sun patches and darker corners"
+      materials: "polished concrete floor, exposed white brick walls, steel-frame desks, fabric chairs"
+      mood: "Modern loft office, bright afternoon"

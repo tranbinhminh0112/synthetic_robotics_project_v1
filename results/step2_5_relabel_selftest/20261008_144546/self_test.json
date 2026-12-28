@@ -1,0 +1,189 @@
+{
+  "passed": false,
+  "cases": [
+    {
+      "layout_id": "office_seed0",
+      "goal": {
+        "target_kind": "room",
+        "target_room": "manager_office"
+      },
+      "instruction": "Walk straight down the corridor past the doorways on both sides, then turn left through the door into the manager office and stop inside it.",
+      "expected": {
+        "accepted": true,
+        "reject_reason": null
+      },
+      "accepted": true,
+      "reject_reason": null,
+      "reject_reasons": [],
+      "detail": {
+        "words": 25,
+        "matched": [
+          "manager office->scene_room:manager_office"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "layout_id": "office_seed0",
+      "goal": {
+        "target_kind": "room",
+        "target_room": "manager_office"
+      },
+      "instruction": "Walk down the hallway past the printer and the sofa, then turn left into the manager's office and stop by the window.",
+      "expected": {
+        "accepted": false,
+        "reject_reason": "hallucinated_entity"
+      },
+      "accepted": false,
+      "reject_reason": "hallucinated_entity",
+      "reject_reasons": [
+        "hallucinated_entity"
+      ],
+      "detail": {
+        "words": 22,
+        "matched": [
+          "printer->forbidden:lexicon:printer",
+          "sofa->forbidden:lexicon:sofa",
+          "manager office->scene_room:manager_office",
+          "window->forbidden:lexicon:window"
+        ],
+        "forbidden_hits": [
+          "printer",
+          "sofa",
+          "window"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "layout_id": "office_seed0",
+      "goal": {
+        "target_kind": "room",
+        "target_room": "manager_office"
+      },
+      "instruction": "Go along the corridor past the reception, then turn left into the manager office and stop.",
+      "expected": {
+        "accepted": false,
+        "reject_reason": "hallucinated_entity"
+      },
+      "accepted": false,
+      "reject_reason": "hallucinated_entity",
+      "reject_reasons": [
+        "hallucinated_entity"
+      ],
+      "detail": {
+        "words": 16,
+        "matched": [
+          "reception->forbidden:room:reception",
+          "manager office->scene_room:manager_office"
+        ],
+        "forbidden_hits": [
+          "reception"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "layout_id": "office_seed0",
+      "goal": {
+        "target_kind": "room",
+        "target_room": "kitchen"
+      },
+      "instruction": "Walk along the corridor and turn left at the second door, then stop just inside that room.",
+      "expected": {
+        "accepted": false,
+        "reject_reason": "goal_not_mentioned"
+      },
+      "accepted": false,
+      "reject_reason": "goal_not_mentioned",
+      "reject_reasons": [
+        "goal_not_mentioned"
+      ],
+      "detail": {
+        "words": 17,
+        "matched": []
+      },
+      "pass": true
+    },
+    {
+      "layout_id": "office_seed0",
+      "goal": {
+        "target_kind": "room",
+        "target_room": "kitchen"
+      },
+      "instruction": "Walk along the corridor past the glowing aquarium and enter the kitchen.",
+      "expected": {
+        "accepted": false,
+        "reject_reason": "out_of_vocabulary"
+      },
+      "accepted": true,
+      "reject_reason": null,
+      "reject_reasons": [],
+      "detail": {
+        "words": 12,
+        "matched": [
+          "kitchen->scene_room:kitchen"
+        ],
+        "oov_tokens": [
+          "aquarium",
+          "glowing"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "layout_id": "office_seed1",
+      "goal": {
+        "target_kind": "object",
+        "target_room": "open_office",
+        "target_object_type": "cabinet"
+      },
+      "instruction": "Head down the corridor, turn right into the open office and stop next to the cabinet.",
+      "expected": {
+        "accepted": true,
+        "reject_reason": null
+      },
+      "accepted": true,
+      "reject_reason": null,
+      "reject_reasons": [],
+      "detail": {
+        "words": 16,
+        "matched": [
+          "open office->scene_room:open_office",
+          "cabinet->scene_object:cabinet"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "layout_id": "office_seed0",
+      "goal": {
+        "target_kind": "object",
+        "target_room": "manager_office",
+        "target_object_type": "cabinet"
+      },
+      "instruction": "Walk down the corridor into the manager office and stop next to the cabinet in the kitchen.",
+      "expected": {
+        "accepted": false,
+        "reject_reason": "object_room_mismatch"
+      },
+      "accepted": false,
+      "reject_reason": "object_room_mismatch",
+      "reject_reasons": [
+        "object_room_mismatch"
+      ],
+      "detail": {
+        "words": 17,
+        "matched": [
+          "manager office->scene_room:manager_office",
+          "cabinet->scene_object:cabinet",
+          "kitchen->scene_room:kitchen"
+        ],
+        "object_room_mismatch": [
+          "cabinet in kitchen"
+        ]
+      },
+      "pass": true
+    }
+  ]
+}

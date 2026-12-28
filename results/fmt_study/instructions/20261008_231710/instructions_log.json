@@ -1,0 +1,907 @@
+{
+  "style_examples": [
+    "Turn around and enter the archway. Go down the hallway. Cross to the left hall and turn right and then turn right at the thermostat again.",
+    "Exit the bathroom then turn left. Go past the bed and wait near the small round table with the chairs.",
+    "Walk through the bedroom past the desk and bed. Walk out of the door ahead into the hallway. Stop at the first closed door in the hall that is opposite a cabinet area.",
+    "Walk across work room to table with yellow chairs. Stop at the yellow chairs.",
+    "Turn to your left and go down the hallway on your right. Walking past the water dispense. Continue down that hallway until you hit a set of wooden doors with glass panes. Enter through those doors and wait right before the large column in the center."
+  ],
+  "routes": [
+    {
+      "id": "zsNo4HB9uLZ_r000",
+      "accepted": [
+        "Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.",
+        "Go straight through the hallway, passing the clock on the wall. Continue past the table and pictures until you reach the family room, then stop in front of the tv monitor.",
+        "Walk straight down the hallway past the clock on your left. Continue until you reach the family room with the TV monitor and city name posters, and stop in front of the television.",
+        "Go straight down the hallway, keeping the kitchen counter and clock on your left. Continue forward into the family room and stop in front of the wall with the city name pictures and the TV."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the hallway, passing the clock on the wall. Continue past the table and pictures until you reach the family room, then stop in front of the tv monitor.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway past the clock on your left. Continue past the table with the plant and the framed pictures on the wall until you reach the tv monitor and the black city name sign.",
+          "rejected": [
+            "goal_room_missing"
+          ]
+        },
+        {
+          "text": "Walk straight down the hallway past the clock on your left. Continue until you reach the family room with the TV monitor and city name posters, and stop in front of the television.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway, keeping the kitchen counter and clock on your left. Continue forward into the family room and stop in front of the wall with the city name pictures and the TV.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r000b",
+      "accepted": [
+        "Go straight through the family room past the seating and table. Continue down the hallway and stop at the far end near the closed door.",
+        "Leave the family room and go straight into the hallway. Continue down the hallway past the clock on the wall and stop at the end near the console table.",
+        "Head straight through the family room past the gray sofa and coffee table. Continue forward until you enter the hallway with the round wall clock on the right, and stop there.",
+        "Walk straight across the family room past the couch and coffee table towards the hallway. Continue down the long hallway past the clock on the right wall, and stop in the hallway near the dark door at the end."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the family room past the seating and table. Continue down the hallway and stop at the far end near the closed door.",
+          "rejected": []
+        },
+        {
+          "text": "Leave the family room and go straight into the hallway. Continue down the hallway past the clock on the wall and stop at the end near the console table.",
+          "rejected": []
+        },
+        {
+          "text": "Head straight through the family room past the gray sofa and coffee table. Continue forward until you enter the hallway with the round wall clock on the right, and stop there.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight past the sofa and the coffee table with the patterned rug, continuing past the long table with the four framed pictures on the wall. Continue forward into the hallway and stop when you see the large round clock on the wall to your right.",
+          "rejected": [
+            "object:rug"
+          ]
+        },
+        {
+          "text": "Walk straight across the family room past the couch and coffee table towards the hallway. Continue down the long hallway past the clock on the right wall, and stop in the hallway near the dark door at the end.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r001",
+      "accepted": [
+        "Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.",
+        "Go straight past the long table with the pictures on the wall to your left, continuing toward the dining room. Stop at the dining table.",
+        "Go straight past the table with the picture frames on the wall to your left, and stop when you reach the dining room with the wooden table.",
+        "Walk straight past the table and the pictures on the wall. Continue until you reach the dining room."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight past the long table with the pictures on the wall to your left, continuing toward the dining room. Stop at the dining table.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight past the table with the picture frames on the wall to your left, and stop when you reach the dining room with the wooden table.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight past the table and the pictures on the wall. Continue until you reach the dining room.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r001b",
+      "accepted": [
+        "Go straight from the dining room past the kitchen counter and enter the family room. Stop in front of the sofa next to the tv monitor.",
+        "Go straight through the dining room into the family room. Stop at the table next to the sofa.",
+        "Go straight from the dining room past the kitchen counter and seating, and enter the family room. Stop when you reach the seating and tv monitor.",
+        "Walk straight past the kitchen island and the dining table. Continue through the living room past the black sofa until you reach the family room with the tv monitor and pictures on the wall, and stop there."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight from the dining room past the kitchen counter and enter the family room. Stop in front of the sofa next to the tv monitor.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the dining room into the family room. Stop at the table next to the sofa.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight from the dining room past the kitchen counter and seating, and enter the family room. Stop when you reach the seating and tv monitor.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight past the kitchen island and the dining table. Continue through the living room past the black sofa until you reach the family room with the tv monitor and pictures on the wall, and stop there.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r002",
+      "accepted": [
+        "Go straight down the hallway past the open door on your left and the picture on the wall. Continue until you enter the living room with the large city picture, then stop in front of the white sofa.",
+        "Go straight down the hallway past the open door on the left. Continue past the picture on the wall and enter the living room, stopping near the white sofa.",
+        "Go straight down the hallway past the picture on your left. Continue into the living room and stop in front of the white sofa.",
+        "Walk straight down the hallway past the black picture on your left. Enter the living room and stop in front of the white sofa with the orange cushions."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight down the hallway past the open door on your left and the picture on the wall. Continue until you enter the living room with the large city picture, then stop in front of the white sofa.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway past the open door on the left. Continue past the picture on the wall and enter the living room, stopping near the white sofa.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway past the picture on your left. Continue into the living room and stop in front of the white sofa.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight down the hallway past the black picture on your left. Enter the living room and stop in front of the white sofa with the orange cushions.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r002b",
+      "accepted": [
+        "Go straight through the doorway into the office, passing the desk and shelving. Continue past the windows until you reach the hallway.",
+        "Go straight through the hallway, passing the office with the desk and shelving on your left, until you reach the open area of the hallway. Stop once you are fully in the hallway past the doorway to the office.",
+        "Go straight through the hallway past the picture on the left and the shelving unit on the right. Continue past the windows and stop in the hallway.",
+        "Walk straight past the window and shelving on your right. Continue until you reach the hallway and stop."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the doorway into the office, passing the desk and shelving. Continue past the windows until you reach the hallway.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the hallway, passing the office with the desk and shelving on your left, until you reach the open area of the hallway. Stop once you are fully in the hallway past the doorway to the office.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the hallway past the picture on the left and the shelving unit on the right. Continue past the windows and stop in the hallway.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight past the window and shelving on your right. Continue until you reach the hallway and stop.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r003",
+      "accepted": [
+        "Go straight through the doorway into the office, passing the shelving unit on your right. Stop in front of the three windows.",
+        "Go straight through the hallway, passing the opening to the living room on your right. Continue until you enter the office and stop in front of the seating near the windows.",
+        "Go straight down the hallway and enter the office on the right. Stop in front of the seating near the windows.",
+        "Go straight through the hallway, then enter the office on your right. Stop near the seating in front of the three windows."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the doorway into the office, passing the shelving unit on your right. Stop in front of the three windows.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the hallway, passing the opening to the living room on your right. Continue until you enter the office and stop in front of the seating near the windows.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway and enter the office on the right. Stop in front of the seating near the windows.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the hallway, then enter the office on your right. Stop near the seating in front of the three windows.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r003b",
+      "accepted": [
+        "Go straight through the doorway into the hallway, passing the framed picture on your left. Continue ahead into the living room and stop near the sofa and fireplace.",
+        "Go straight through the hallway, passing the framed picture on the left, and enter the living room. Stop in the living room in front of the fireplace.",
+        "Go straight down the hallway past the picture on your left. Continue into the living room and stop in front of the fireplace.",
+        "Go straight down the hallway past the framed picture on your left. Enter the living room and stop in front of the sofa and fireplace."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the doorway into the hallway, passing the framed picture on your left. Continue ahead into the living room and stop near the sofa and fireplace.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the hallway, passing the framed picture on the left, and enter the living room. Stop in the living room in front of the fireplace.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway past the picture on your left. Continue into the living room and stop in front of the fireplace.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway past the framed picture on your left. Enter the living room and stop in front of the sofa and fireplace.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r004",
+      "accepted": [
+        "Turn right and walk past the kitchen counter and the mirrored partition. Continue into the family room and stop near the shelving with the tv monitor.",
+        "Turn right in the kitchen, walking past the counter and the large shelving unit on your left. Continue toward the living area and stop in the family room near the tv monitor and seating.",
+        "Turn right to face the mirrored partition and walk past the kitchen island. Continue forward until you reach the seating and tv monitor in the family room, and stop near the shelving unit.",
+        "Turn right from the kitchen counter and walk into the family room. Stop when you reach the seating in front of the tv monitor and shelving."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right and walk past the kitchen counter and the mirrored partition. Continue into the family room and stop near the shelving with the tv monitor.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right in the kitchen, walking past the counter and the large shelving unit on your left. Continue toward the living area and stop in the family room near the tv monitor and seating.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right to face the mirrored partition and walk past the kitchen island. Continue forward until you reach the seating and tv monitor in the family room, and stop near the shelving unit.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right from the kitchen counter and walk into the family room. Stop when you reach the seating in front of the tv monitor and shelving.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r004b",
+      "accepted": [
+        "Turn left and head toward the kitchen counter, passing the doorway with the picture hanging on the wall. Continue forward until you reach the counter and built-in appliances in the kitchen.",
+        "Turn left and walk toward the open doorway on the left, passing the table and the four framed pictures on the wall. Continue into the kitchen, walking past the counter and the shelving with the appliances, and stop at the end of the narrow kitchen hallway.",
+        "Turn left and walk past the seating and the pictures on the wall to enter the kitchen. Stop at the kitchen counter next to the appliances.",
+        "Turn left from the family room and walk toward the kitchen. Pass the picture on the wall to your right, then continue straight through the narrow hallway until you reach the kitchen counter."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and head toward the kitchen counter, passing the doorway with the picture hanging on the wall. Continue forward until you reach the counter and built-in appliances in the kitchen.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and walk toward the open doorway on the left, passing the table and the four framed pictures on the wall. Continue into the kitchen, walking past the counter and the shelving with the appliances, and stop at the end of the narrow kitchen hallway.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and walk past the seating and the pictures on the wall to enter the kitchen. Stop at the kitchen counter next to the appliances.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left from the family room and walk toward the kitchen. Pass the picture on the wall to your right, then continue straight through the narrow hallway until you reach the kitchen counter.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r005",
+      "accepted": [
+        "Go straight through the hallway past the large mirrored wall on your left until you enter the family room. Stop when you reach the seating area with the tv monitor and wall pictures on your right.",
+        "Go straight through the hallway, passing the glass-enclosed room on your left and the seating with cushions on your right. Stop in the family room next to the tv monitor and the wall with the picture of city names.",
+        "Go straight down the hallway past the large glass window and the seating with cushions. Continue forward into the family room and stop next to the tv monitor.",
+        "Go straight past the large glass wall and the seating with pillows. Continue forward until you reach the tv monitor on the wall, and stop in the family room."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the hallway past the large mirrored wall on your left until you enter the family room. Stop when you reach the seating area with the tv monitor and wall pictures on your right.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the hallway, passing the glass-enclosed room on your left and the seating with cushions on your right. Stop in the family room next to the tv monitor and the wall with the picture of city names.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway past the large glass window and the seating with cushions. Continue forward into the family room and stop next to the tv monitor.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight past the large glass wall and the seating with pillows. Continue forward until you reach the tv monitor on the wall, and stop in the family room.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r005b",
+      "accepted": [
+        "Go straight across the family room past the seating and pictures on the wall. Continue into the kitchen and stop at the hallway opening next to the counter.",
+        "Walk straight through the family room past the seating and the dining table, then continue into the kitchen past the island counter and cabinets. Proceed through the doorway on the left into the hallway and stop.",
+        "Head straight from the family room past the dining room and the kitchen counter. Continue until you reach the hallway with the picture hanging on the wall.",
+        "Walk straight past the large glass wall and the seating area. Continue forward through the kitchen past the island counter and the appliances, and stop in the hallway ahead."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight across the family room past the seating and pictures on the wall. Continue into the kitchen and stop at the hallway opening next to the counter.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight through the family room past the seating and the dining table, then continue into the kitchen past the island counter and cabinets. Proceed through the doorway on the left into the hallway and stop.",
+          "rejected": []
+        },
+        {
+          "text": "Head straight from the family room past the dining room and the kitchen counter. Continue until you reach the hallway with the picture hanging on the wall.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight past the large glass wall and the seating area. Continue forward through the kitchen past the island counter and the appliances, and stop in the hallway ahead.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r006",
+      "accepted": [
+        "Turn left and enter the bedroom. Walk past the bed and turn right into the entryway, stopping at the front door.",
+        "Turn left in the hallway, then turn right and walk down the hall past the picture on the wall. Stop when you reach the slatted wooden door in the entryway.",
+        "Turn left and go down the hallway past the bedroom. Turn right and walk through the doorway into the entryway, stopping in front of the wooden door.",
+        "Turn left into the bedroom, then turn right and walk down the hallway to the entryway. Stop in front of the slatted wooden door."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and enter the bedroom. Walk past the bed and turn right into the entryway, stopping at the front door.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left in the hallway, then turn right and walk down the hall past the picture on the wall. Stop when you reach the slatted wooden door in the entryway.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and go down the hallway past the bedroom. Turn right and walk through the doorway into the entryway, stopping in front of the wooden door.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left into the bedroom, then turn right and walk down the hallway to the entryway. Stop in front of the slatted wooden door.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r006b",
+      "accepted": [
+        "Turn left and walk down the hallway past the picture frames and the wooden table. Turn right at the end of the hallway and stop in the hallway in front of the open doorway.",
+        "Turn left in the entryway and walk down the hallway past the wooden table and the framed pictures. Turn right to enter the side hallway, and stop once you reach the hallway.",
+        "From the entryway, turn left and walk down the long hallway past the table with the plant on your left. Continue straight to the opening on your right and turn right, then stop in the hallway just inside the doorway.",
+        "Turn left into the hallway, then turn right to face down the corridor. Walk past the black framed picture on the wall and stop in the hallway."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and walk down the hallway past the picture frames and the wooden table. Turn right at the end of the hallway and stop in the hallway in front of the open doorway.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left in the entryway and walk down the hallway past the wooden table and the framed pictures. Turn right to enter the side hallway, and stop once you reach the hallway.",
+          "rejected": []
+        },
+        {
+          "text": "From the entryway, turn left and walk down the long hallway past the table with the plant on your left. Continue straight to the opening on your right and turn right, then stop in the hallway just inside the doorway.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left into the hallway, then turn right to face down the corridor. Walk past the black framed picture on the wall and stop in the hallway.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r007",
+      "accepted": [
+        "Go straight through the family room past the seating and pictures on the wall. Continue into the hallway and stop when you see the large clock hanging on the wall to your right.",
+        "Leave the family room and go straight into the hallway. Continue past the clock on the wall until you reach the end of the hall.",
+        "Head straight out of the family room and walk down the long hallway past the kitchen counter on your right. Continue until you reach the end of the hallway, stopping next to the large clock on the wall.",
+        "Walk straight past the kitchen island and continue down the hallway. Stop in the hallway next to the large wall clock."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the family room past the seating and pictures on the wall. Continue into the hallway and stop when you see the large clock hanging on the wall to your right.",
+          "rejected": []
+        },
+        {
+          "text": "Leave the family room and go straight into the hallway. Continue past the clock on the wall until you reach the end of the hall.",
+          "rejected": []
+        },
+        {
+          "text": "Head straight out of the family room and walk down the long hallway past the kitchen counter on your right. Continue until you reach the end of the hallway, stopping next to the large clock on the wall.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight past the kitchen island and continue down the hallway. Stop in the hallway next to the large wall clock.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r007b",
+      "accepted": [
+        "Go straight through the open living area, passing the dining table and the sofa. Continue past the glass sliding doors until you reach the wall with the tv monitor, then stop in the family room.",
+        "Go straight through the hallway, passing the dining table on your left and the glass-walled room on your right. Continue into the family room and stop in front of the wall-mounted tv monitor.",
+        "Go straight down the hallway past the picture frames on the left wall and the table with the plant. Continue past the glass-walled room on your right, and stop when you reach the family room with the tv monitor mounted on the wall.",
+        "Walk straight past the black sofa and the large glass partition. Continue until you reach the family room with the TV monitor and shelving on the wall, and stop there."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the open living area, passing the dining table and the sofa. Continue past the glass sliding doors until you reach the wall with the tv monitor, then stop in the family room.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the hallway, passing the dining table on your left and the glass-walled room on your right. Continue into the family room and stop in front of the wall-mounted tv monitor.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway past the picture frames on the left wall and the table with the plant. Continue past the glass-walled room on your right, and stop when you reach the family room with the tv monitor mounted on the wall.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight past the black sofa and the large glass partition. Continue until you reach the family room with the TV monitor and shelving on the wall, and stop there.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r008",
+      "accepted": [
+        "Turn right and enter the room with the seating and tv monitor. Walk out of that room and continue through the hallway until you reach the slatted wooden door with the window, then stop in the entryway.",
+        "Turn right into the entryway and walk toward the dark slatted front door. Stop at the blue welcome mat in front of the door.",
+        "Turn right and go down the hallway past the picture on the wall and the bedroom door. Stop in the entryway in front of the slatted door.",
+        "Turn right into the bedroom, then turn right again at the end of the hallway to face the slatted front door. Stop in the entryway at the blue mat in front of the door."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right and enter the room with the seating and tv monitor. Walk out of that room and continue through the hallway until you reach the slatted wooden door with the window, then stop in the entryway.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the entryway and walk toward the dark slatted front door. Stop at the blue welcome mat in front of the door.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and go down the hallway past the picture on the wall and the bedroom door. Stop in the entryway in front of the slatted door.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the bedroom, then turn right again at the end of the hallway to face the slatted front door. Stop in the entryway at the blue mat in front of the door.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r008b",
+      "accepted": [
+        "Turn left and walk down the hallway past the console table and pictures on the left. Continue straight through the archway until you reach the hallway opening in front of the dark shelving unit.",
+        "Turn left in the entryway and walk down the hallway past the console table and the framed pictures on the walls. Stop when you reach the opening that looks into the room with the seating and windows.",
+        "Turn left and go down the hallway past the console table with the pictures on the wall. Stop in the hallway before the doorway to the room with the large shelving unit.",
+        "Turn left into the hallway, then continue straight down the corridor past the console table and the framed pictures until you reach the next hallway."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and walk down the hallway past the console table and pictures on the left. Continue straight through the archway until you reach the hallway opening in front of the dark shelving unit.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left in the entryway and walk down the hallway past the console table and the framed pictures on the walls. Stop when you reach the opening that looks into the room with the seating and windows.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and go down the hallway past the console table with the pictures on the wall. Stop in the hallway before the doorway to the room with the large shelving unit.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left into the hallway, then continue straight down the corridor past the console table and the framed pictures until you reach the next hallway.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r009",
+      "accepted": [
+        "Turn right into the office, passing the shelving on your right. Stop in front of the desk with the world map picture above it.",
+        "Turn right into the office, and stop in front of the desk with the world map picture on the wall.",
+        "Turn right into the office, and stop when you reach the table with the picture hanging on the wall above it.",
+        "Walk down the hallway past the shelving on your right. Turn right to enter the office and stop near the desk and world map on the wall."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right into the office, passing the shelving on your right. Stop in front of the desk with the world map picture above it.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the office, and stop in front of the desk with the world map picture on the wall.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the office, and stop when you reach the table with the picture hanging on the wall above it.",
+          "rejected": []
+        },
+        {
+          "text": "Walk down the hallway past the shelving on your right. Turn right to enter the office and stop near the desk and world map on the wall.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r009b",
+      "accepted": [
+        "Turn left and walk down the hallway past the picture on the wall. Stop in the hallway as you pass the doorway to the living room with the white sofa.",
+        "Turn left and walk down the hallway past the framed picture on the left wall. Continue straight until you pass the dark-framed artwork on the right, then stop in the hallway.",
+        "Turn left and go down the hallway past the shelving. Continue past the dark picture on your left until you reach the open hallway.",
+        "Turn left and go down the hallway past the black picture on the wall. Continue past the living room until you reach the hallway with the kitchen counter on your left."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and walk down the hallway past the picture on the wall. Stop in the hallway as you pass the doorway to the living room with the white sofa.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and walk down the hallway past the framed picture on the left wall. Continue straight until you pass the dark-framed artwork on the right, then stop in the hallway.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and go down the hallway past the shelving. Continue past the dark picture on your left until you reach the open hallway.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and go down the hallway past the black picture on the wall. Continue past the living room until you reach the hallway with the kitchen counter on your left.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r010",
+      "accepted": [
+        "Turn left and walk past the kitchen counter and cabinets. Continue down the hallway and stop in front of the picture on the wall.",
+        "Turn left in the family room and walk past the kitchen counter. Continue straight into the hallway and stop in front of the picture on the wall.",
+        "Turn left and walk past the kitchen counter and the seating area toward the hallway. Stop when you reach the hallway with the picture on the wall.",
+        "Turn left from the family room and walk past the kitchen counter. Continue straight into the hallway and stop in front of the picture on the wall ahead."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and walk past the kitchen counter and cabinets. Continue down the hallway and stop in front of the picture on the wall.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left in the family room and walk past the kitchen counter. Continue straight into the hallway and stop in front of the picture on the wall.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and walk past the kitchen counter and the seating area toward the hallway. Stop when you reach the hallway with the picture on the wall.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left from the family room and walk past the kitchen counter. Continue straight into the hallway and stop in front of the picture on the wall ahead.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r010b",
+      "accepted": [
+        "Turn right into the family room. Walk past the sofa and stop in front of the wall decorated with the framed pictures.",
+        "Turn right into the family room and walk past the sofa and the TV monitor. Stop when you reach the wall with the framed pictures.",
+        "Turn right to enter the family room. Walk past the seating and stop in front of the tv monitor.",
+        "Turn right into the family room. Walk past the sofa and the tv monitor, and stop in front of the wall decorated with the city names and the speed hump picture."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right into the family room. Walk past the sofa and stop in front of the wall decorated with the framed pictures.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the family room and walk past the sofa and the TV monitor. Stop when you reach the wall with the framed pictures.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right to enter the family room. Walk past the seating and stop in front of the tv monitor.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the family room. Walk past the sofa and the tv monitor, and stop in front of the wall decorated with the city names and the speed hump picture.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r011",
+      "accepted": [
+        "Turn right and enter the family room. Walk past the table and stop in front of the tv monitor.",
+        "Turn right into the family room and walk past the table with the plant on it. Continue toward the television and stop in front of the shelving next to the wall art.",
+        "Turn right and walk down the hallway past the console table and framed pictures. Continue until you enter the family room, then stop in front of the shelving unit next to the city name picture.",
+        "Turn right into the family room. Walk past the table and seating until you reach the tv monitor and shelving, and stop in front of the picture on the wall."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right and enter the family room. Walk past the table and stop in front of the tv monitor.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the family room and walk past the table with the plant on it. Continue toward the television and stop in front of the shelving next to the wall art.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and walk down the hallway past the console table and framed pictures. Continue until you enter the family room, then stop in front of the shelving unit next to the city name picture.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the family room. Walk past the table and seating until you reach the tv monitor and shelving, and stop in front of the picture on the wall.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r011b",
+      "accepted": [
+        "Turn left and walk past the kitchen counter and appliances, continuing down the narrow kitchen aisle. Stop in the hallway at the end of the kitchen.",
+        "Turn left in the family room and walk past the sofa toward the kitchen. Continue straight down the narrow hallway between the kitchen counters and stop in the hallway past the sink.",
+        "Turn left and walk past the seating and the pictures on the wall to enter the kitchen. Walk down the narrow kitchen aisle between the counters and stop in the hallway at the end of the kitchen.",
+        "Turn left from the family room and walk into the kitchen. Continue straight down the narrow kitchen aisle past the stove and the sink until you reach the hallway ahead. Stop in the hallway."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and walk past the kitchen counter and appliances, continuing down the narrow kitchen aisle. Stop in the hallway at the end of the kitchen.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left in the family room and walk past the sofa toward the kitchen. Continue straight down the narrow hallway between the kitchen counters and stop in the hallway past the sink.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and walk past the seating and the pictures on the wall to enter the kitchen. Walk down the narrow kitchen aisle between the counters and stop in the hallway at the end of the kitchen.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left from the family room and walk into the kitchen. Continue straight down the narrow kitchen aisle past the stove and the sink until you reach the hallway ahead. Stop in the hallway.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r012",
+      "accepted": [
+        "Turn right and walk down the hallway past the picture on the wall. Stop when you reach the end of the hall near the slatted wooden door.",
+        "Turn right and walk down the hallway past the framed picture on the left wall, continuing until you reach the end of the hall by the louvered door.",
+        "Turn right and walk down the hallway past the shelving and the dark picture on the wall. Stop when you reach the doorway to the bedroom on your left.",
+        "Turn right and walk down the hallway past the kitchen counter. Continue until you reach the end of the hall with the slatted wooden door."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right and walk down the hallway past the picture on the wall. Stop when you reach the end of the hall near the slatted wooden door.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and walk down the hallway past the framed picture on the left wall, continuing until you reach the end of the hall by the louvered door.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and walk down the hallway past the shelving and the dark picture on the wall. Stop when you reach the doorway to the bedroom on your left.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and walk down the hallway past the kitchen counter. Continue until you reach the end of the hall with the slatted wooden door.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r012b",
+      "accepted": [
+        "Turn left into the office, and stop in front of the desk with the world map picture hanging above it.",
+        "Turn left into the office, and walk past the desk with the large picture on the wall to stop near the window.",
+        "Turn left into the bedroom, then continue through the doorway on the left to enter the office. Stop at the desk below the large world map.",
+        "Turn left into the office. Walk past the desk and the world map picture on the wall, and stop in front of the window with the blinds."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left into the doorway with the picture on the wall. Walk past the shelving and the seating until you reach the desk with the world map picture hanging above it.",
+          "rejected": [
+            "goal_room_missing"
+          ]
+        },
+        {
+          "text": "Turn left into the office, and stop in front of the desk with the world map picture hanging above it.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left into the office, and walk past the desk with the large picture on the wall to stop near the window.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left into the bedroom, then continue through the doorway on the left to enter the office. Stop at the desk below the large world map.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left into the office. Walk past the desk and the world map picture on the wall, and stop in front of the window with the blinds.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r013",
+      "accepted": [
+        "Turn left and walk past the kitchen counter and island into the living area. Continue forward past the black sofa and stop in the family room in front of the television.",
+        "Turn left from the dining room and walk past the kitchen island. Continue into the family room and stop in front of the sofa.",
+        "Turn left from the dining room and walk into the living room. Move past the sofa and the large coffee table until you reach the family room area with the television and shelving, and stop there.",
+        "Turn left and walk past the black sofa. Continue forward until you reach the TV monitor and stop in the family room."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and walk past the kitchen counter and island into the living area. Continue forward past the black sofa and stop in the family room in front of the television.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left from the dining room and walk past the kitchen island. Continue into the family room and stop in front of the sofa.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left to face the living room, walk past the large kitchen island, and stop near the dark sofa with the yellow and patterned cushions.",
+          "rejected": [
+            "goal_room_missing"
+          ]
+        },
+        {
+          "text": "Turn left from the dining room and walk into the living room. Move past the sofa and the large coffee table until you reach the family room area with the television and shelving, and stop there.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and walk past the black sofa. Continue forward until you reach the TV monitor and stop in the family room.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r013b",
+      "accepted": [
+        "Turn right and walk past the table and the pictures on the wall. Stop when you reach the dining room.",
+        "Turn right and walk across the family room, passing the table and the cabinet with the framed pictures on the wall. Continue straight to the dining room.",
+        "Turn right and walk past the white cabinet with the framed pictures on the wall. Continue toward the large glass windows overlooking the garden and stop in the dining room.",
+        "Turn right and walk past the white cabinet with the framed pictures on the wall. Continue towards the wooden dining table and stop in the dining room."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right and walk past the table and the pictures on the wall. Stop when you reach the dining room.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and walk toward the dining table on the wooden deck. Stop at the table.",
+          "rejected": [
+            "goal_room_missing"
+          ]
+        },
+        {
+          "text": "Turn right and walk across the family room, passing the table and the cabinet with the framed pictures on the wall. Continue straight to the dining room.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and walk past the white cabinet with the framed pictures on the wall. Continue toward the large glass windows overlooking the garden and stop in the dining room.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and walk past the white cabinet with the framed pictures on the wall. Continue towards the wooden dining table and stop in the dining room.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r014",
+      "accepted": [
+        "Turn right and enter the kitchen. Walk straight past the counters and refrigerator until you reach the table in the dining room.",
+        "Turn right into the kitchen, and walk past the counters and appliances toward the open glass doors. Continue through the doorway and into the dining room, stopping near the dining table.",
+        "Turn right to enter the kitchen and walk down the aisle between the counter and the island. Continue through the doorway into the dining room and stop in front of the dining table.",
+        "Turn right into the kitchen, then walk straight down the kitchen aisle past the sink and counter. Continue forward past the stove and island into the dining room and stop near the dining table."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right and enter the kitchen. Walk straight past the counters and refrigerator until you reach the table in the dining room.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the kitchen, and walk past the counters and appliances toward the open glass doors. Continue through the doorway and into the dining room, stopping near the dining table.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right to enter the kitchen and walk down the aisle between the counter and the island. Continue through the doorway into the dining room and stop in front of the dining table.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right into the kitchen, then walk straight down the kitchen aisle past the sink and counter. Continue forward past the stove and island into the dining room and stop near the dining table.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r014b",
+      "accepted": [
+        "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+        "Turn left and walk down the kitchen past the shelving and counter. Continue through the doorway into the hallway and stop just inside the hall.",
+        "Turn left and walk down the kitchen aisle, passing the counter and appliances on your right. Continue through the doorway at the end of the kitchen and stop in the hallway just past the bathroom door.",
+        "Turn left into the kitchen, then walk straight down the narrow aisle between the counter and the shelving until you reach the doorway ahead. Turn right into the hallway and stop."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and walk down the kitchen past the shelving and counter. Continue through the doorway into the hallway and stop just inside the hall.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left and walk down the kitchen aisle, passing the counter and appliances on your right. Continue through the doorway at the end of the kitchen and stop in the hallway just past the bathroom door.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left into the kitchen, then walk straight down the narrow aisle between the counter and the shelving until you reach the doorway ahead. Turn right into the hallway and stop.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r015",
+      "accepted": [
+        "Go straight through the doorway past the kitchen counter on your right and the sofa on your left, continuing until you reach the hallway.",
+        "Go straight through the opening between the living room and the kitchen counter, passing the dark sofa on your left. Continue down the hallway until you reach the area with the white sofa and two pictures on the dark wall.",
+        "Head straight from the dining room past the dark sofa and the kitchen counter into the open hallway. Continue down the hallway until you reach the seating area with the white sofa and framed pictures on the left, then stop in the hallway.",
+        "Walk straight past the black sofa and the kitchen counter. Continue through the opening into the long hallway, stopping as you enter the hallway."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the doorway past the kitchen counter on your right and the sofa on your left, continuing until you reach the hallway.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the opening between the living room and the kitchen counter, passing the dark sofa on your left. Continue down the hallway until you reach the area with the white sofa and two pictures on the dark wall.",
+          "rejected": []
+        },
+        {
+          "text": "Head straight from the dining room past the dark sofa and the kitchen counter into the open hallway. Continue down the hallway until you reach the seating area with the white sofa and framed pictures on the left, then stop in the hallway.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight past the black sofa and the kitchen counter. Continue through the opening into the long hallway, stopping as you enter the hallway.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r015b",
+      "accepted": [
+        "Go straight through the hallway past the wall clock and the kitchen counter on your left. Continue forward until you reach the dining room with the long wooden table and framed pictures on the wall, then stop.",
+        "Go straight through the hallway past the clock on the wall, continuing forward until you reach the dining room with the long table and the framed pictures on the wall.",
+        "Go straight down the hallway past the clock on your left. Continue past the kitchen counter and into the dining room, stopping next to the long wooden table.",
+        "Walk straight past the wall clock and the kitchen counter. Continue forward until you reach the dining room, then stop in front of the table by the windows."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the hallway past the wall clock and the kitchen counter on your left. Continue forward until you reach the dining room with the long wooden table and framed pictures on the wall, then stop.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight through the hallway past the clock on the wall, continuing forward until you reach the dining room with the long table and the framed pictures on the wall.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway past the clock on your left. Continue past the kitchen counter and into the dining room, stopping next to the long wooden table.",
+          "rejected": []
+        },
+        {
+          "text": "Walk straight past the wall clock and the kitchen counter. Continue forward until you reach the dining room, then stop in front of the table by the windows.",
+          "rejected": []
+        }
+      ]
+    }
+  ],
+  "attempts": 133,
+  "accepted": 128
+}

@@ -1,0 +1,13 @@
+{
+  "episodes": 300,
+  "kept": 105,
+  "dropped": 195,
+  "dropped_reasons": {
+    "no_path": 138,
+    "snap>0.5m": 57
+  },
+  "replanned_minus_r2r_m": {
+    "mean": 1.747,
+    "max": 13.457
+  }
+}

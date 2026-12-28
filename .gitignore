@@ -1,0 +1,73 @@
+configs/downloads.env
+stage1/configs/downloads.env
+stage1/.env
+stage1/.venv-download/
+stage1/offline_bundle/
+stage1/envs/
+stage1/logs/*
+!stage1/logs/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+outputs/*
+!outputs/.gitkeep
+third_party/**
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+
+# --- vln_g1 root layout (added at Step 1.0) ---
+# Conda prefix envs live under envs/ but are never committed; only the lockfiles are.
+envs/*
+!envs/.gitkeep
+!envs/*.lock
+# Model checkpoints are large binaries fetched by scripts, not tracked.
+models/*
+!models/.gitkeep
+# Results: one policy for every results tree -- track the text evidence
+# (json/jsonl/md/txt/yaml) so a number can always be traced to its commit, and
+# leave the heavy artefacts (overlays, videos, arrays) on disk only.
+results/**/*.png
+results/**/*.jpg
+results/**/*.jpeg
+results/**/*.mp4
+results/**/*.npy
+results/**/*.npz
+results/**/*.pt
+stage1/results/**/*.png
+stage1/results/**/*.jpg
+stage1/results/**/*.jpeg
+stage1/results/**/*.mp4
+stage1/results/**/*.npy
+stage1/results/**/*.npz
+stage1/results/**/*.pt
+
+# Download / build caches: regenerable, multi-GB, never tracked.
+stage1/cache/
+stage1/bundle_additions/
+# Per-step telemetry is raw data (0.5 MB per run) and regenerable from the
+# checkpoint + config; the tracked evidence is play_report.json and report.md.
+results/**/telemetry.jsonl
+# RL training artefacts: tensorboard event files and exported ONNX are binary
+# and regenerable; the live training log grows to tens of MB. The tracked
+# evidence is params/*.yaml, git/*.diff and the distilled train summary.
+results/**/*.onnx
+results/**/events.out.tfevents.*
+results/locomotion/train_g1_velocity_flat.log
+
+# large sample videos for the HTML reports (regenerable)
+docs/assets/stage2/full/*.mp4
+# format-study data (images, checkpoints)
+data/fmt_study/
+data/mp3d/
+# licensed Matterport3D downloads (never commit)
+stage2/Matterport3D/
+stage2/Matterport3D download/
+
+# heavy tracked binaries untracked on 2026-11-11 (kept on disk)
+results/locomotion/train_g1_spin.log
+docs/papers/*.pdf

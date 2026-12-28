@@ -1,0 +1,40 @@
+{
+  "episode_id": "office_seed2_ep0",
+  "model": "internvla",
+  "seed": 0,
+  "success": false,
+  "spl": 0.0,
+  "navigation_error_m": 8.58676302975717,
+  "collision_events": 0,
+  "fell": false,
+  "steps": 1,
+  "duration_s": 0.02,
+  "path_length_m": 0.0,
+  "optimal_length_m": 10.642,
+  "termination": "error",
+  "stop_distance_m": 8.58676302975717,
+  "min_wall_clearance_m": 0.39039999246597284,
+  "max_tilt_deg": 0.0,
+  "latency": {
+    "model_calls": 0,
+    "latency_mean_s": null,
+    "latency_p95_s": null,
+    "latency_max_s": null,
+    "arc_turns": 0,
+    "arc_forward_cost_m_mean": null,
+    "arc_forward_cost_m_total": 0.0
+  },
+  "trajectory_xy": [
+    [
+      2.2,
+      0.6096
+    ],
+    [
+      2.2,
+      0.6096
+    ]
+  ],
+  "video": null,
+  "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+  "error": "RuntimeError('internvla server error: {\"protocol\": 1, \"kind\": \"error\", \"actions\": null, \"points_body\": null, \"stop\": false, \"model_ran\": false, \"latency_s\": 0.0, \"raw_text\": \"\", \"info\": {\"exception\": \"FileNotFoundError(2, \\'No such file or directory\\')\", \"traceback\": \"Traceback (most recent call last):\\\\n  File \\\\\"/home/ubuntu/github/robotics project/adapters/model_server.py\\\\\", line 76, in do_POST\\\\n    out = backend.step(\\\\n  File \\\\\"/home/ubuntu/github/robotics project/adapters/backends/internvla.py\\\\\", line 102, in step\\\\n    decision = self.policy.decide(\\\\n  File \\\\\"/home/ubuntu/github/robotics project/src/g1_vln/stage1_benchmark/internvla_n1.py\\\\\", line 112, in decide\\\\n    actions, latent, pixel = self._s2(decision, instruction, forward, K, view=\\\\\"forward\\\\\")\\\\n  File \\\\\"/home/ubuntu/github/robotics project/src/g1_vln/stage1_benchmark/internvla_n1.py\\\\\", line 137, in _s2\\\\n    actions, latent, pixel = self.agent.step_s2(\\\\n  File \\\\\"/home/ubuntu/github/robotics project/third_party/stage1/InternNav/internnav/agent/internvla_n1_agent_realworld.py\\\\\", line 172, in step_s2\\\\n    image.save(f\\\\\"{self.save_dir}/debug_raw_{self.episode_idx: 04d}.jpg\\\\\")\\\\n  File \\\\\"/home/ubuntu/github/robotics project/stage1/envs/internnav-vln/lib/python3.10/site-packages/PIL/Image.py\\\\\", line 2583, in save\\\\n    fp = builtins.open(filename, \\\\\"w+b\\\\\")\\\\nFileNotFoundError: [Errno 2] No such file or directory: \\'test_data/20261007_194404/debug_raw_ 000.jpg\\'\\\\n\"}}')"
+}

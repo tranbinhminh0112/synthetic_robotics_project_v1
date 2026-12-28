@@ -1,0 +1,42 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "all_models_ran": true,
+    "no_adapter_errors": true,
+    "robot_moved": true,
+    "videos_written": true,
+    "latency_recorded": true
+  },
+  "episodes": [
+    {
+      "episode_id": "office_seed2_ep0",
+      "model": "streamvln",
+      "seed": 0,
+      "success": true,
+      "spl": 1.0,
+      "navigation_error_m": 1.7991715895117575,
+      "collision_events": 1,
+      "fell": false,
+      "steps": 1038,
+      "duration_s": 20.76,
+      "path_length_m": 8.225594849265923,
+      "optimal_length_m": 10.642,
+      "termination": "stop",
+      "stop_distance_m": 1.7991715895117575,
+      "min_wall_clearance_m": 0.24292954706211276,
+      "max_tilt_deg": 2.7774899855159676,
+      "latency": {
+        "model_calls": 37,
+        "latency_mean_s": 0.1088001374076624,
+        "latency_p95_s": 0.38370318060042213,
+        "latency_max_s": 0.8241291659942362,
+        "arc_turns": 5,
+        "arc_forward_cost_m_mean": 0.19378085922496097,
+        "arc_forward_cost_m_total": 0.9689042961248049
+      },
+      "video": null,
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "error": null
+    }
+  ]
+}

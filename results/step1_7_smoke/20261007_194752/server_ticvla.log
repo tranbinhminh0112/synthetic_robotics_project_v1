@@ -1,0 +1,13 @@
+[ticvla] loading...
+FlashAttention2 is not installed.
+[INIT] Initializing kv_cache_proj with feat_dim=128 (kv_num_heads=2, kv_head_dim=64)
+[INIT] Using num_action_chunks=30
+[ticvla] ready: {'model': 'tic_vla', 'robot_type': 'wheeled robot', 'replan_every': 4, 'max_waypoints': 30}
+[ticvla] listening on 127.0.0.1:8803
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 0.0s. No waypoints available.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=0, completed_at_step=0, step_delay=0, latency=1.933s

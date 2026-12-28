@@ -1,0 +1,43 @@
+# Step 1.2: procedural office layouts for the G1 navigation benchmark.
+# layouts/generate_layout.py hard-codes none of these numbers.
+
+# Seeds of the layout set. Fixed, so the same four layouts come back every run.
+seeds: [0, 1, 2, 3]
+out_dir: layouts/generated
+results_subdir: step1_2_layouts
+
+geometry:
+  # Real office dimensions. The G1 is ~1.3 m tall and ~0.5 m wide at the
+  # shoulders, so a 2 m corridor and a 1 m door are passable but not generous --
+  # which is the point: the benchmark should be able to fail on clearance.
+  wall_thickness: 0.15
+  wall_height: 2.5
+  corridor_width: 2.0
+  corridor_length: [14.0, 18.0]   # sampled per layout
+  num_rooms: [3, 5]               # inclusive
+  room_depth: [3.0, 4.5]
+  room_width: [3.2, 5.0]
+  door_width: 1.0
+  # A door must sit this far from either side wall of its room, so the opening
+  # never degenerates into a corner.
+  door_margin: 0.7
+  # Gap kept between rooms on the same side of the corridor.
+  room_gap: [0.4, 1.5]
+
+furniture:
+  # size is the full extent (x, y, z) in metres; z also sets the height.
+  desk:    {size: [1.40, 0.70, 0.75], per_room: [1, 2]}
+  cabinet: {size: [0.90, 0.50, 1.80], per_room: [0, 2]}
+  # Furniture keeps this clear of walls, and never lands in the door swing.
+  wall_clearance: 0.35
+  door_clearance: 1.20
+  placement_attempts: 60
+
+map:
+  dpi: 150
+  figsize: [12.0, 7.0]
+
+validate:
+  # The generator refuses to emit a layout that fails these.
+  compile_mjcf: true
+  min_corridor_clear_width: 1.8   # corridor must stay walkable end to end

@@ -1,0 +1,40 @@
+# Format study, Stage 4 (R3): ViPE poses of the Cosmos videos vs the G1 camera poses.
+# Same thresholds as Stage 2 (configs/stage2_qc_pose.yaml); only the paths differ.
+
+seed: 0
+clips_dir: data/fmt_study/R2_clips_raw
+vipe_dir: data/fmt_study/R3_vipe
+results_subdir: fmt_study/qc_pose
+out_manifest: data/fmt_study/R3_qc_pose.jsonl
+
+alignment:
+  # ViPE recovers a trajectory only up to a similarity transform, so the two are
+  # aligned with Umeyama (rotation, translation AND scale) before any error is
+  # read. Comparing raw coordinates would measure the gauge freedom, not the
+  # geometry.
+  estimate_scale: true
+  # ViPE's matrices could be world-from-camera or camera-from-world; the source
+  # does not say. Both are tried and the better fit is reported, so the choice
+  # is made by the data rather than by a guess. See docs/NOTES.md.
+  try_both_conventions: true
+  # The first frames are where SLAM is least settled.
+  skip_head_frames: 2
+
+thresholds:
+  # A clip is rejected if the generated video moved the camera somewhere the
+  # simulator did not.
+  max_ate_rmse_m: 0.30
+  max_rpe_trans_m: 0.10          # per frame pair
+  max_rpe_rot_deg: 3.0
+  # A scale far from 1 after alignment means the generated video changed the
+  # apparent size of the world.
+  scale_range: [0.75, 1.33]
+  # Enough overlap to say anything at all.
+  min_matched_frames: 32
+  min_coverage: 0.8              # matched / ground-truth frames
+
+gate:
+  min_clips_checked: 1
+  # The accounting must be complete even when everything is rejected: a
+  # rejection rate is a result, not a failure.
+  require_rejection_accounting: true

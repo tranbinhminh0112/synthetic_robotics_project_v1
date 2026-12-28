@@ -1,0 +1,41 @@
+# Step 1.4 - instructions for the frozen test episodes.
+#
+# Generated from the layout labels as a first draft. Edit the text by hand,
+# then re-run with --freeze to rewrite the manifest and its SHA256:
+#
+#   envs/vln-base/bin/python episodes/generate_episodes.py --freeze
+#
+# This file is the source of truth for instructions: once it exists, the
+# generator reads it instead of regenerating templates, so hand edits survive.
+# Keys are episode ids; the comment above each one is context, not data.
+
+# office_seed2_ep0: start in corridor at (2.2, 0.6), goal = manager_office, optimal 10.6 m
+office_seed2_ep0: "Walk along the corridor, then go to the manager office and stop inside it."
+
+# office_seed2_ep1: start in manager_office at (9.4, -4.3), goal = desk in reception, optimal 10.1 m
+office_seed2_ep1: "Leave the manager office, follow the corridor, then go into the reception and stop next to the desk."
+
+# office_seed2_ep2: start in manager_office at (10.3, -3.1), goal = cabinet in reception, optimal 8.6 m
+office_seed2_ep2: "Leave the manager office, follow the corridor, then go into the reception and stop next to the cabinet."
+
+# office_seed2_ep3: start in corridor at (0.5, 0.4), goal = desk in manager_office, optimal 12.2 m
+office_seed2_ep3: "Walk along the corridor, then go into the manager office and stop next to the desk."
+
+# office_seed2_ep4: start in kitchen at (3.8, -1.8), goal = desk in reception, optimal 11.7 m
+office_seed2_ep4: "Leave the kitchen, follow the corridor, then go into the reception and stop next to the desk."
+
+# office_seed3_ep0: start in reception at (7.4, -2.6), goal = desk in meeting_room, optimal 11.5 m
+office_seed3_ep0: "Leave the reception, follow the corridor, then go into the meeting room and stop next to the desk."
+
+# office_seed3_ep1: start in meeting_room at (13.2, 3.9), goal = storage_room, optimal 13.0 m
+office_seed3_ep1: "Leave the meeting room, follow the corridor, then go to the storage room and stop inside it."
+
+# office_seed3_ep2: start in corridor at (0.8, -0.6), goal = reception, optimal 10.6 m
+office_seed3_ep2: "Walk along the corridor, then go to the reception and stop inside it."
+
+# office_seed3_ep3: start in reception at (8.7, -4.4), goal = meeting_room, optimal 12.7 m
+office_seed3_ep3: "Leave the reception, follow the corridor, then go to the meeting room and stop inside it."
+
+# office_seed3_ep4: start in corridor at (15.2, -0.5), goal = desk in meeting_room, optimal 7.9 m
+office_seed3_ep4: "Walk along the corridor, then go into the meeting room and stop next to the desk."
+

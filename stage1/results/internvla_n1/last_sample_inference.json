@@ -1,0 +1,19 @@
+{
+  "model": "/home/ubuntu/github/robotics project/data/raw/stage1/internvla_n1_dualvln",
+  "image": "/home/ubuntu/github/robotics project/third_party/stage1/InternNav/assets/realworld_sample_data1/debug_raw_0000.jpg",
+  "instruction": "Turn around and walk out of this office. Turn towards your slight right at the chair. Move forward to the walkway and go near the red bin. You can see an open door on your right side, go inside the open door. Stop at the computer monitor.",
+  "depth_input": {
+    "type": "placeholder",
+    "meters": 10.0
+  },
+  "elapsed_seconds": 3.1627731380285695,
+  "output_action": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "output_trajectory": null,
+  "output_pixel": null,
+  "vlm_text": "\u2192\u2192\u2192\u2192"
+}

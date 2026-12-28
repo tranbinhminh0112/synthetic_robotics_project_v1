@@ -1,0 +1,25 @@
+[20:49:44] run thin: routes=3 steps=100 eval=thin seed=0 stages eval..summary  -> data/fmt_study/runs/thin
+[20:49:44] eval: 8 runs x 10 episodes, 4 at a time
+eval R0 original: 10/10 episodes
+eval R0 shuffled: 10/10 episodes
+eval R1 original: 10/10 episodes
+eval R1 shuffled: 10/10 episodes
+eval R2 original: 10/10 episodes
+eval R2 shuffled: 10/10 episodes
+eval R3 original: 10/10 episodes
+eval R3 shuffled: 10/10 episodes
+[20:56:40] summary
+| condition | set | n | SR | SPL | OSR | NE (m) |
+|---|---|---|---|---|---|---|
+| R0 | original | 10 | 0.70 | 0.66 | 0.80 | 2.42 |
+| R0 | shuffled | 10 | 0.20 | 0.18 | 0.30 | 7.25 |
+| R1 | original | 10 | 0.70 | 0.63 | 0.70 | 2.67 |
+| R1 | shuffled | 10 | 0.20 | 0.18 | 0.40 | 6.85 |
+| R2 | original | 10 | 0.80 | 0.73 | 0.80 | 2.64 |
+| R2 | shuffled | 10 | 0.10 | 0.08 | 0.20 | 7.80 |
+| R3 | original | 10 | 0.80 | 0.70 | 0.80 | 2.74 |
+| R3 | shuffled | 10 | 0.30 | 0.28 | 0.50 | 6.24 |
+
+SR drop when instructions are shuffled (language use): R0 +0.50, R1 +0.50, R2 +0.70, R3 +0.50
+train routes: 1/3
+[20:56:40] done: data/fmt_study/runs/thin

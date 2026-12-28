@@ -1,0 +1,45 @@
+{
+  "gate_passed": false,
+  "checks": {
+    "no_early_termination": true,
+    "all_waypoints_reached": false,
+    "upright": true,
+    "root_height_maintained": true,
+    "no_wall_penetration": true,
+    "kept_wall_clearance": true,
+    "video_shows_scene": true,
+    "robot_visible_to_camera": true
+  },
+  "seed": 0,
+  "layout_id": "office_seed2",
+  "route": [
+    {
+      "label": "door:kitchen",
+      "x": 4.57665600531769,
+      "y": 0.0
+    },
+    {
+      "label": "door:manager_office",
+      "x": 9.662228563133489,
+      "y": 0.0
+    },
+    {
+      "label": "corridor_end",
+      "x": 13.466339149620294,
+      "y": 0.0
+    }
+  ],
+  "waypoints_reached": [],
+  "steps_executed": 7500,
+  "duration_s": 150.0,
+  "path_length_m": 3.346917426378709,
+  "max_tilt_deg": 1.8051522945390452,
+  "min_root_height_m": 0.7496529221534729,
+  "min_wall_clearance_m": 0.8996868133544922,
+  "frame_pixel_std": 56.748722076416016,
+  "camera_occluded_fraction": 0.0,
+  "wall_penetration_steps": [],
+  "terminated_at_step": null,
+  "termination_reason": null,
+  "video": "/home/ubuntu/github/robotics project/results/step1_2_drive_g1/20261007_175647/drive_g1_office.mp4"
+}

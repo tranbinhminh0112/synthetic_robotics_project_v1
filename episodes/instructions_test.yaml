@@ -1,0 +1,134 @@
+# Step 1.4 - instructions for the frozen test episodes.
+#
+# Generated from the layout labels as a first draft. Edit the text by hand,
+# then re-run with --freeze to rewrite the manifest and its SHA256:
+#
+#   envs/vln-base/bin/python episodes/generate_episodes.py --freeze
+#
+# This file is the source of truth for instructions: once it exists, the
+# generator reads it instead of regenerating templates, so hand edits survive.
+# Keys are episode ids; the comment above each one is context, not data.
+
+# office_seed2_ep0: start in corridor at (12.6, -0.6), goal = desk in manager_office, optimal 5.6 m
+office_seed2_ep0: "Walk along the corridor, then go into the manager office and stop next to the desk."
+
+# office_seed2_ep1: start in kitchen at (5.2, -1.9), goal = reception, optimal 9.7 m
+office_seed2_ep1: "Leave the kitchen, follow the corridor, then go to the reception and stop inside it."
+
+# office_seed2_ep2: start in corridor at (10.2, -0.4), goal = reception, optimal 6.8 m
+office_seed2_ep2: "Walk along the corridor, then go to the reception and stop inside it."
+
+# office_seed2_ep3: start in corridor at (7.0, -0.6), goal = manager_office, optimal 5.3 m
+office_seed2_ep3: "Walk along the corridor, then go to the manager office and stop inside it."
+
+# office_seed2_ep4: start in corridor at (4.7, -0.1), goal = desk in manager_office, optimal 7.8 m
+office_seed2_ep4: "Walk along the corridor, then go into the manager office and stop next to the desk."
+
+# office_seed2_ep5: start in corridor at (4.9, 0.5), goal = manager_office, optimal 7.9 m
+office_seed2_ep5: "Walk along the corridor, then go to the manager office and stop inside it."
+
+# office_seed2_ep6: start in manager_office at (10.7, -1.5), goal = kitchen, optimal 8.9 m
+office_seed2_ep6: "Leave the manager office, follow the corridor, then go to the kitchen and stop inside it."
+
+# office_seed3_ep0: start in corridor at (3.8, 0.1), goal = reception, optimal 7.9 m
+office_seed3_ep0: "Walk along the corridor, then go to the reception and stop inside it."
+
+# office_seed3_ep1: start in reception at (8.7, -4.4), goal = storage_room, optimal 10.0 m
+office_seed3_ep1: "Leave the reception, follow the corridor, then go to the storage room and stop inside it."
+
+# office_seed3_ep2: start in reception at (8.2, -3.2), goal = desk in storage_room, optimal 10.2 m
+office_seed3_ep2: "Leave the reception, follow the corridor, then go into the storage room and stop next to the desk."
+
+# office_seed3_ep3: start in corridor at (8.3, 0.6), goal = meeting_room, optimal 8.9 m
+office_seed3_ep3: "Walk along the corridor, then go to the meeting room and stop inside it."
+
+# office_seed3_ep4: start in reception at (6.5, -4.1), goal = storage_room, optimal 10.6 m
+office_seed3_ep4: "Leave the reception, follow the corridor, then go to the storage room and stop inside it."
+
+# office_seed3_ep5: start in corridor at (5.3, -0.1), goal = meeting_room, optimal 12.1 m
+office_seed3_ep5: "Walk along the corridor, then go to the meeting room and stop inside it."
+
+# office_seed3_ep6: start in reception at (8.2, -2.0), goal = desk in storage_room, optimal 9.0 m
+office_seed3_ep6: "Leave the reception, follow the corridor, then go into the storage room and stop next to the desk."
+
+# office_seed4_ep0: start in corridor at (1.1, 0.3), goal = desk in lounge, optimal 9.6 m
+office_seed4_ep0: "Walk along the corridor, then go into the lounge and stop next to the desk."
+
+# office_seed4_ep1: start in corridor at (14.3, -0.3), goal = desk in lounge, optimal 9.0 m
+office_seed4_ep1: "Walk along the corridor, then go into the lounge and stop next to the desk."
+
+# office_seed4_ep2: start in corridor at (10.2, 0.3), goal = reception, optimal 10.6 m
+office_seed4_ep2: "Walk along the corridor, then go to the reception and stop inside it."
+
+# office_seed4_ep3: start in corridor at (12.6, 0.6), goal = reception, optimal 13.1 m
+office_seed4_ep3: "Walk along the corridor, then go to the reception and stop inside it."
+
+# office_seed4_ep4: start in reception at (4.9, -3.4), goal = lounge, optimal 11.1 m
+office_seed4_ep4: "Leave the reception, follow the corridor, then go to the lounge and stop inside it."
+
+# office_seed4_ep5: start in reception at (5.7, -3.6), goal = lounge, optimal 10.8 m
+office_seed4_ep5: "Leave the reception, follow the corridor, then go to the lounge and stop inside it."
+
+# office_seed5_ep0: start in corridor at (8.4, 0.3), goal = lab_room, optimal 8.5 m
+office_seed5_ep0: "Walk along the corridor, then go to the lab room and stop inside it."
+
+# office_seed5_ep1: start in corridor at (12.7, -0.6), goal = lab_room, optimal 13.1 m
+office_seed5_ep1: "Walk along the corridor, then go to the lab room and stop inside it."
+
+# office_seed5_ep2: start in storage_room at (10.7, 2.3), goal = lounge, optimal 9.6 m
+office_seed5_ep2: "Leave the storage room, follow the corridor, then go to the lounge and stop inside it."
+
+# office_seed5_ep3: start in lounge at (6.7, -1.9), goal = storage_room, optimal 8.9 m
+office_seed5_ep3: "Leave the lounge, follow the corridor, then go to the storage room and stop inside it."
+
+# office_seed5_ep4: start in lab_room at (6.0, 3.0), goal = desk in lounge, optimal 11.1 m
+office_seed5_ep4: "Leave the lab room, follow the corridor, then go into the lounge and stop next to the desk."
+
+# office_seed5_ep5: start in lounge at (6.5, -2.5), goal = cabinet in kitchen, optimal 10.4 m
+office_seed5_ep5: "Leave the lounge, follow the corridor, then go into the kitchen and stop next to the cabinet."
+
+# office_seed5_ep6: start in kitchen at (2.0, -4.9), goal = desk in lab_room, optimal 10.7 m
+office_seed5_ep6: "Leave the kitchen, follow the corridor, then go into the lab room and stop next to the desk."
+
+# office_seed6_ep0: start in copy_room at (6.0, 3.3), goal = cabinet in storage_room, optimal 8.0 m
+office_seed6_ep0: "Leave the copy room, follow the corridor, then go into the storage room and stop next to the cabinet."
+
+# office_seed6_ep1: start in corridor at (2.8, 0.2), goal = kitchen, optimal 10.0 m
+office_seed6_ep1: "Walk along the corridor, then go to the kitchen and stop inside it."
+
+# office_seed6_ep2: start in lab_room at (10.7, 2.0), goal = server_room, optimal 6.6 m
+office_seed6_ep2: "Leave the lab room, follow the corridor, then go to the server room and stop inside it."
+
+# office_seed6_ep3: start in corridor at (13.1, 0.2), goal = storage_room, optimal 12.4 m
+office_seed6_ep3: "Walk along the corridor, then go to the storage room and stop inside it."
+
+# office_seed6_ep4: start in corridor at (12.7, 0.6), goal = cabinet in copy_room, optimal 10.0 m
+office_seed6_ep4: "Walk along the corridor, then go into the copy room and stop next to the cabinet."
+
+# office_seed6_ep5: start in corridor at (3.9, 0.5), goal = kitchen, optimal 9.1 m
+office_seed6_ep5: "Walk along the corridor, then go to the kitchen and stop inside it."
+
+# office_seed6_ep6: start in lab_room at (11.1, 4.5), goal = server_room, optimal 9.4 m
+office_seed6_ep6: "Leave the lab room, follow the corridor, then go to the server room and stop inside it."
+
+# office_seed7_ep0: start in corridor at (15.2, -0.2), goal = desk in open_office, optimal 14.0 m
+office_seed7_ep0: "Walk along the corridor, then go into the open office and stop next to the desk."
+
+# office_seed7_ep1: start in corridor at (10.8, 0.6), goal = open_office, optimal 8.2 m
+office_seed7_ep1: "Walk along the corridor, then go to the open office and stop inside it."
+
+# office_seed7_ep2: start in corridor at (15.2, 0.5), goal = desk in lab_room, optimal 6.3 m
+office_seed7_ep2: "Walk along the corridor, then go into the lab room and stop next to the desk."
+
+# office_seed7_ep3: start in open_office at (4.5, -2.2), goal = lab_room, optimal 11.3 m
+office_seed7_ep3: "Leave the open office, follow the corridor, then go to the lab room and stop inside it."
+
+# office_seed7_ep4: start in corridor at (15.8, 0.6), goal = open_office, optimal 13.2 m
+office_seed7_ep4: "Walk along the corridor, then go to the open office and stop inside it."
+
+# office_seed7_ep5: start in corridor at (15.8, 0.1), goal = desk in open_office, optimal 14.6 m
+office_seed7_ep5: "Walk along the corridor, then go into the open office and stop next to the desk."
+
+# office_seed7_ep6: start in lab_room at (12.3, -1.7), goal = desk in copy_room, optimal 9.9 m
+office_seed7_ep6: "Leave the lab room, follow the corridor, then go into the copy room and stop next to the desk."
+

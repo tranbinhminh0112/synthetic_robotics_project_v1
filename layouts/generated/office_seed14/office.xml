@@ -1,0 +1,44 @@
+<mujoco model="office_seed14">
+  <compiler angle="radian" autolimits="true" />
+  <asset>
+    <material name="wall_mat" rgba="0.820 0.820 0.800 1.000" specular="0.1" shininess="0.1" />
+    <material name="desk_mat" rgba="0.600 0.420 0.260 1.000" specular="0.1" shininess="0.1" />
+    <material name="cabinet_mat" rgba="0.300 0.450 0.620 1.000" specular="0.1" shininess="0.1" />
+  </asset>
+  <worldbody>
+    <light name="office_light_0" pos="2.058 0.000 2.400" dir="0.0 0.45 -0.89" directional="false" diffuse="0.7 0.7 0.67" specular="0.1 0.1 0.1" attenuation="1 0 0.01" cutoff="90" exponent="1" castshadow="false" />
+    <light name="office_light_1" pos="6.174 0.000 2.400" dir="0.0 -0.45 -0.89" directional="false" diffuse="0.7 0.7 0.67" specular="0.1 0.1 0.1" attenuation="1 0 0.01" cutoff="90" exponent="1" castshadow="false" />
+    <light name="office_light_2" pos="10.290 0.000 2.400" dir="0.0 0.45 -0.89" directional="false" diffuse="0.7 0.7 0.67" specular="0.1 0.1 0.1" attenuation="1 0 0.01" cutoff="90" exponent="1" castshadow="false" />
+    <light name="office_light_3" pos="14.406 0.000 2.400" dir="0.0 -0.45 -0.89" directional="false" diffuse="0.7 0.7 0.67" specular="0.1 0.1 0.1" attenuation="1 0 0.01" cutoff="90" exponent="1" castshadow="false" />
+    <light name="office_light_4" pos="4.797 2.704 2.400" dir="0.0 0.45 -0.89" directional="false" diffuse="0.7 0.7 0.67" specular="0.1 0.1 0.1" attenuation="1 0 0.01" cutoff="90" exponent="1" castshadow="false" />
+    <light name="office_light_5" pos="11.509 3.305 2.400" dir="0.0 -0.45 -0.89" directional="false" diffuse="0.7 0.7 0.67" specular="0.1 0.1 0.1" attenuation="1 0 0.01" cutoff="90" exponent="1" castshadow="false" />
+    <light name="office_light_6" pos="8.232 -2.848 2.400" dir="0.0 0.45 -0.89" directional="false" diffuse="0.7 0.7 0.67" specular="0.1 0.1 0.1" attenuation="1 0 0.01" cutoff="90" exponent="1" castshadow="false" />
+    <light name="office_fill_0" directional="true" dir="0.3 0.4 -0.87" pos="8.232 0 4.500" diffuse="0.32 0.32 0.31" specular="0 0 0" castshadow="false" />
+    <light name="office_fill_1" directional="true" dir="-0.3 -0.4 -0.87" pos="8.232 0 4.500" diffuse="0.32 0.32 0.31" specular="0 0 0" castshadow="false" />
+    <body name="office" pos="0 0 0">
+      <geom name="room_0_far_wall" type="box" size="2.0119 0.0750 1.2500" pos="4.7969 4.3339 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="room_0_side_wall_x0" type="box" size="0.0750 1.5545 1.2500" pos="2.8600 2.7045 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="room_0_side_wall_x1" type="box" size="0.0750 1.5545 1.2500" pos="6.7338 2.7045 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="room_1_far_wall" type="box" size="2.1700 0.0750 1.2500" pos="11.5085 5.5342 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="room_1_side_wall_x0" type="box" size="0.0750 2.1546 1.2500" pos="9.4136 3.3046 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="room_1_side_wall_x1" type="box" size="0.0750 2.1546 1.2500" pos="13.6035 3.3046 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="room_2_far_wall" type="box" size="2.5680 0.0750 1.2500" pos="8.2318 -4.6203 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="room_2_side_wall_x0" type="box" size="0.0750 1.6976 1.2500" pos="5.7387 -2.8476 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="room_2_side_wall_x1" type="box" size="0.0750 1.6976 1.2500" pos="10.7248 -2.8476 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="corridor_wall_left_0" type="box" size="2.0017 0.0750 1.2500" pos="1.8517 1.0750 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="corridor_wall_left_1" type="box" size="3.2020 0.0750 1.2500" pos="8.0553 1.0750 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="corridor_wall_left_2" type="box" size="2.1781 0.0750 1.2500" pos="14.4354 1.0750 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="corridor_wall_right_0" type="box" size="3.4817 0.0750 1.2500" pos="3.3317 -1.0750 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="corridor_wall_right_1" type="box" size="4.4000 0.0750 1.2500" pos="12.2135 -1.0750 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="corridor_end_start" type="box" size="0.0750 1.1500 1.2500" pos="-0.0750 0.0000 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="corridor_end_end" type="box" size="0.0750 1.1500 1.2500" pos="16.5385 0.0000 1.2500" material="wall_mat" contype="1" conaffinity="1" />
+      <geom name="room_0_desk_0" type="box" size="0.7000 0.3500 0.3750" pos="4.4300 3.3096 0.3750" material="desk_mat" contype="1" conaffinity="1" />
+      <geom name="room_0_desk_1" type="box" size="0.7000 0.3500 0.3750" pos="5.0766 2.3128 0.3750" material="desk_mat" contype="1" conaffinity="1" />
+      <geom name="room_0_cabinet_0" type="box" size="0.2500 0.4500 0.9000" pos="5.6270 3.3552 0.9000" material="cabinet_mat" contype="1" conaffinity="1" />
+      <geom name="room_1_desk_0" type="box" size="0.3500 0.7000 0.3750" pos="11.4598 2.6184 0.3750" material="desk_mat" contype="1" conaffinity="1" />
+      <geom name="room_1_desk_1" type="box" size="0.3500 0.7000 0.3750" pos="12.5167 4.1642 0.3750" material="desk_mat" contype="1" conaffinity="1" />
+      <geom name="room_1_cabinet_0" type="box" size="0.4500 0.2500 0.9000" pos="10.7033 4.7369 0.9000" material="cabinet_mat" contype="1" conaffinity="1" />
+      <geom name="room_2_desk_0" type="box" size="0.7000 0.3500 0.3750" pos="8.2639 -3.7260 0.3750" material="desk_mat" contype="1" conaffinity="1" />
+    </body>
+  </worldbody>
+</mujoco>

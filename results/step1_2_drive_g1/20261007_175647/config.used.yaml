@@ -1,0 +1,76 @@
+# Step 1.2 gate: drive the trained G1 velocity policy through an office layout.
+# scripts/drive_g1_in_office.py hard-codes none of this.
+
+seed: 0
+task_id: Mjlab-Velocity-Flat-Unitree-G1
+device: cuda:0
+log_root: results/locomotion          # where to find the trained checkpoint
+layout: layouts/generated/office_seed0
+results_subdir: step1_2_drive_g1
+
+sim:
+  # The flat-terrain task sets njmax=300 for an empty plane. An office adds
+  # 20-30 wall and furniture geoms, so the constraint arrays need room.
+  njmax: 3000
+  nconmax: 6000
+
+start:
+  # Metres along the corridor; the robot starts facing +x, down the corridor.
+  x: 0.9
+  y: 0.0
+  yaw_rad: 0.0
+
+# Waypoints are resolved against the layout's labels.json.
+#   corridor_x  -> (value, 0)
+#   door        -> the corridor point in front of room `room` (name or index)
+#   corridor_end-> (corridor_length - margin, 0)
+route:
+  - {type: door, room: 0}
+  - {type: door, room: -1}
+  - {type: corridor_end, margin: 0.9}
+
+controller:
+  # A proportional waypoint follower: it turns toward the waypoint and walks,
+  # which is the same (vx, vy, wz) interface the VLN models will drive later.
+  vx_max: 0.6
+  wz_max: 0.6
+  k_yaw: 1.5
+  # Below this heading error the robot walks at full speed; above it, it turns
+  # more and walks less, so it never tries to drive sideways into a wall.
+  heading_full_speed_rad: 0.35
+  slow_radius_m: 1.0
+  waypoint_tol_m: 0.40
+  max_duration_s: 150.0
+
+video:
+  width: 960
+  height: 540
+  render_every: 2
+  filename: drive_g1_office.mp4
+  # The task's default tracking camera sits 3 m to the side at near-eye level.
+  # In a 2 m corridor with 2.5 m walls that puts it inside a wall and the video
+  # comes out a flat grey. Lift it above the walls and look down instead.
+  # Elevation must be steep enough that the sight line clears the 2.5 m wall
+  # 1 m to the side of the robot: tan(e) > (2.5 - 0.78) / 1.0, so e > 60 deg.
+  camera:
+    distance: 11.0
+    elevation: -68.0
+    azimuth: 90.0
+
+gate:
+  max_tilt_deg: 70.0
+  min_root_height_m: 0.45
+  require_all_waypoints: true
+  # The robot's root must never end up inside a wall or furniture box.
+  no_wall_penetration: true
+  # Clearance is measured from the root to the nearest wall face; the G1 torso
+  # is about 0.3 m wide, so anything under this means it was scraping.
+  min_wall_clearance_m: 0.15
+  # The gate says "in the video", so the video has to actually show something.
+  # A camera stuck inside a wall renders a flat colour and every numeric check
+  # still passes; this is what catches that.
+  min_frame_pixel_std: 8.0
+  # A flat-image test cannot tell "camera in a wall" from "robot behind a wall".
+  # This one is geometric: the segment from the camera to the robot must not be
+  # cut by a wall box.
+  max_camera_occluded_fraction: 0.02

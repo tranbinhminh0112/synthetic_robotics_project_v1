@@ -1,0 +1,46 @@
+# Step 1.1 gate: replay a trained G1 velocity policy on a FIXED command sequence.
+# scripts/play_g1.py hard-codes none of this.
+
+seed: 0
+task_id: Mjlab-Velocity-Flat-Unitree-G1
+device: cuda:0
+
+# Where to look for checkpoints when --checkpoint is not given. The newest
+# model_<n>.pt under <log_root>/<experiment_name>/<run>/ wins.
+log_root: results/locomotion
+results_subdir: step1_1_play_g1
+
+video:
+  width: 960
+  height: 540
+  render_every: 1     # render every n-th control step; fps is derived from step_dt
+  filename: play_g1.mp4
+
+# Body-frame twist held for `duration_s`:
+#   vx = forward (m/s), vy = left (m/s), wz = yaw rate (rad/s, + = left)
+# Ranges the play config allows: lin_vel_x (-1.5, 2.0), ang_vel_z (-0.7, 0.7).
+sequence:
+  - {name: settle,          duration_s: 2.0,  vx: 0.0, vy: 0.0, wz: 0.0}
+  - {name: straight_0.5ms,  duration_s: 10.0, vx: 0.5, vy: 0.0, wz: 0.0}
+  - {name: turn_in_place,   duration_s: 8.0,  vx: 0.0, vy: 0.0, wz: 0.5}
+  - {name: curve,           duration_s: 10.0, vx: 0.4, vy: 0.0, wz: 0.3}
+  - {name: stop,            duration_s: 2.0,  vx: 0.0, vy: 0.0, wz: 0.0}
+
+gate:
+  # mjlab's own `fell_over` termination fires at 70 deg of base tilt; the gate
+  # uses the same number so "did not fall" means the same thing here and in
+  # training.
+  max_tilt_deg: 70.0
+  min_root_height_m: 0.45
+  # A termination of any kind before the sequence ends fails the gate.
+  allow_early_termination: false
+
+  # Staying upright is not the same as walking the sequence: a policy that just
+  # stands still never falls and would otherwise pass. These make the gate mean
+  # what it says. Thresholds apply only to phases whose command is non-zero, and
+  # only to the steady part of each phase (first 0.5 s skipped).
+  max_mean_abs_err_vx: 0.15        # m/s
+  max_mean_abs_err_wz: 0.20        # rad/s
+  # settle 0 + straight 10 s x 0.5 + turn ~0 + curve 10 s x 0.4 = about 9 m of
+  # path. 7 m leaves room for tracking error without admitting a standing policy.
+  min_path_length_m: 7.0

@@ -1,0 +1,42 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "all_models_ran": true,
+    "no_adapter_errors": true,
+    "robot_moved": true,
+    "videos_written": true,
+    "latency_recorded": true
+  },
+  "episodes": [
+    {
+      "episode_id": "office_seed2_ep0",
+      "model": "ticvla",
+      "seed": 0,
+      "success": false,
+      "spl": 0.0,
+      "navigation_error_m": 4.130704275220253,
+      "collision_events": 1,
+      "fell": false,
+      "steps": 1348,
+      "duration_s": 26.96,
+      "path_length_m": 7.690015509677823,
+      "optimal_length_m": 10.642,
+      "termination": "stuck",
+      "stop_distance_m": 4.130704275220253,
+      "min_wall_clearance_m": 0.16084051132202143,
+      "max_tilt_deg": 3.057294495672152,
+      "latency": {
+        "model_calls": 18,
+        "latency_mean_s": 1.6126156573866157,
+        "latency_p95_s": 1.7510957273974777,
+        "latency_max_s": 2.0421888830023818,
+        "arc_turns": 0,
+        "arc_forward_cost_m_mean": null,
+        "arc_forward_cost_m_total": 0.0
+      },
+      "video": null,
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "error": null
+    }
+  ]
+}

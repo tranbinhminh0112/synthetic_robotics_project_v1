@@ -1,0 +1,310 @@
+/home/ubuntu/github/robotics project/envs/mjlab/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+shard 3/4: zsNo4HB9uLZ_13, zsNo4HB9uLZ_26, zsNo4HB9uLZ_39, zsNo4HB9uLZ_52, zsNo4HB9uLZ_56, zsNo4HB9uLZ_75, zsNo4HB9uLZ_124, zsNo4HB9uLZ_137, zsNo4HB9uLZ_147, zsNo4HB9uLZ_163, zsNo4HB9uLZ_236, zsNo4HB9uLZ_249, zsNo4HB9uLZ_253, zsNo4HB9uLZ_293, zsNo4HB9uLZ_303, zsNo4HB9uLZ_361, zsNo4HB9uLZ_368, zsNo4HB9uLZ_387, zsNo4HB9uLZ_418, zsNo4HB9uLZ_440, zsNo4HB9uLZ_447, zsNo4HB9uLZ_505, zsNo4HB9uLZ_515, zsNo4HB9uLZ_546, zsNo4HB9uLZ_628, zsNo4HB9uLZ_656, zsNo4HB9uLZ_672, zsNo4HB9uLZ_712, zsNo4HB9uLZ_716, zsNo4HB9uLZ_744, zsNo4HB9uLZ_820, zsNo4HB9uLZ_827, zsNo4HB9uLZ_864, zsNo4HB9uLZ_868, zsNo4HB9uLZ_893, zsNo4HB9uLZ_900, zsNo4HB9uLZ_913, zsNo4HB9uLZ_923, zsNo4HB9uLZ_936, zsNo4HB9uLZ_961, zsNo4HB9uLZ_968, zsNo4HB9uLZ_1017, zsNo4HB9uLZ_1033, zsNo4HB9uLZ_1040, zsNo4HB9uLZ_1071, zsNo4HB9uLZ_1099, zsNo4HB9uLZ_1109, zsNo4HB9uLZ_1137, zsNo4HB9uLZ_1195, zsNo4HB9uLZ_1199, zsNo4HB9uLZ_1242, zsNo4HB9uLZ_1285, zsNo4HB9uLZ_1322, zsNo4HB9uLZ_1335, zsNo4HB9uLZ_1360, zsNo4HB9uLZ_1376, zsNo4HB9uLZ_1386, zsNo4HB9uLZ_1435, zsNo4HB9uLZ_1439, zsNo4HB9uLZ_1476, zsNo4HB9uLZ_1480, zsNo4HB9uLZ_1502, zsNo4HB9uLZ_1521, zsNo4HB9uLZ_1549, zsNo4HB9uLZ_1613, zsNo4HB9uLZ_1638, zsNo4HB9uLZ_1678, zsNo4HB9uLZ_1682, zsNo4HB9uLZ_1686, zsNo4HB9uLZ_1720, zsNo4HB9uLZ_1733, zsNo4HB9uLZ_1755, zsNo4HB9uLZ_1771, zsNo4HB9uLZ_1775, zsNo4HB9uLZ_1809
+Setting seed: 0
+Warp 1.14.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition" (95 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/ubuntu/.cache/warp/1.14.0
+Module mujoco_warp._src.smooth e597d07 load on device 'cuda:0' took 2.07 ms  (cached)
+Module _nxn_broadphase__locals__kernel_df6640ed df6640e load on device 'cuda:0' took 0.27 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_35fe1330 35fe133 load on device 'cuda:0' took 0.86 ms  (cached)
+Module mujoco_warp._src.constraint 880bd7f load on device 'cuda:0' took 0.25 ms  (cached)
+Module _friction_dof__locals__kernel_196c77d2 196c77d load on device 'cuda:0' took 0.31 ms  (cached)
+Module _limit_slide_hinge__locals__kernel_6e38514e 6e38514 load on device 'cuda:0' took 0.30 ms  (cached)
+Module _efc_contact_init__locals__kernel_6eab31b8 6eab31b load on device 'cuda:0' took 0.26 ms  (cached)
+Module _efc_contact_jac_sparse__locals__kernel_f9099d1d f9099d1 load on device 'cuda:0' took 0.27 ms  (cached)
+Module _efc_contact_update__locals__kernel_8aad7bfd 8aad7bf load on device 'cuda:0' took 0.38 ms  (cached)
+Module mujoco_warp._src.sensor 42e0a24 load on device 'cuda:0' took 1.64 ms  (cached)
+Module mujoco_warp._src.forward 687ddb7 load on device 'cuda:0' took 0.90 ms  (cached)
+Module mujoco_warp._src.passive 8ff6993 load on device 'cuda:0' took 1.00 ms  (cached)
+Module mujoco_warp._src.forward 2190340 load on device 'cuda:0' took 6.61 ms  (cached)
+Module _qfrc_smooth__locals__kernel_6eb3d958 6eb3d95 load on device 'cuda:0' took 4.48 ms  (cached)
+Module mujoco_warp._src.support d1e71d9 load on device 'cuda:0' took 2.20 ms  (cached)
+Module _tile_cholesky_factorize_solve_block__locals__kernel_beb64870 837cd89 load on device 'cuda:0' took 19.66 ms  (cached)
+Module _solve_init_dof__locals__kernel_c6f567bf c6f567b load on device 'cuda:0' took 0.39 ms  (cached)
+Module mujoco_warp._src.solver 245b5b3 load on device 'cuda:0' took 1.16 ms  (cached)
+Module _solve_init_jaref_kernel__locals__kernel_1971c1c1 1971c1c load on device 'cuda:0' took 0.27 ms  (cached)
+Module mul_m_kernel__locals___mul_m_fd2186c4 fd2186c load on device 'cuda:0' took 0.26 ms  (cached)
+Module _update_constraint_efc__locals__kernel_4af8f110 4af8f11 load on device 'cuda:0' took 0.27 ms  (cached)
+Module _update_constraint_init_qfrc_constraint_sparse__locals__kernel_16efb537 16efb53 load on device 'cuda:0' took 0.44 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_cb780630 cb78063 load on device 'cuda:0' took 0.24 ms  (cached)
+Module _update_gradient_grad__locals__kernel_0cbf4927 0cbf492 load on device 'cuda:0' took 0.25 ms  (cached)
+Module _update_gradient_init_h_sparse__locals__kernel_8d599502 8d59950 load on device 'cuda:0' took 0.25 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_6fe61e97 6fe61e9 load on device 'cuda:0' took 0.26 ms  (cached)
+Module _JTDAJ_sparse__locals__kernel_6fe61e97 4406f08 load on device 'cuda:0' took 0.25 ms  (cached)
+Module _update_gradient_cholesky_blocked__locals__kernel_425d32be 40254b5 load on device 'cuda:0' took 58.53 ms  (cached)
+Module _linesearch_jv_fused_kernel__locals__kernel_0509eab7 0509eab load on device 'cuda:0' took 0.34 ms  (cached)
+Module _linesearch_iterative_kernel__locals__kernel_59bb1059 897906f load on device 'cuda:0' took 0.57 ms  (cached)
+Module _update_constraint_efc__locals__kernel_e30beb1f e30beb1 load on device 'cuda:0' took 0.44 ms  (cached)
+Module _update_gradient_zero_grad_dot__locals__kernel_f708ee5f f708ee5 load on device 'cuda:0' took 0.26 ms  (cached)
+Module _update_gradient_grad__locals__kernel_cb93df65 cb93df6 load on device 'cuda:0' took 0.28 ms  (cached)
+Module _update_gradient_h_incremental_sparse__locals__kernel_abf1f59a abf1f59 load on device 'cuda:0' took 0.27 ms  (cached)
+Module _update_gradient_cholesky_blocked_skip_unchanged__locals__kernel_955af8fc 250c823 load on device 'cuda:0' took 61.09 ms  (cached)
+Module _contact_sort__locals__contact_sort_321f5f3e 33ea4e1 load on device 'cuda:0' took 0.41 ms  (cached)
+Module mujoco_warp._src.derivative e770e28 load on device 'cuda:0' took 0.79 ms  (cached)
+Module _next_time_builder__locals___next_time_95ad6d7a 95ad6d7 load on device 'cuda:0' took 0.29 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_03030511 0303051 load on device 'cuda:0' took 0.82 ms  (cached)
+Module reset_data__locals__reset_M_631075dd 631075d load on device 'cuda:0' took 0.53 ms  (cached)
+Module reset_data__locals__reset_mocap_6513201c 6513201 load on device 'cuda:0' took 0.27 ms  (cached)
+Module reset_data__locals__reset_contact_5c08f689 5c08f68 load on device 'cuda:0' took 0.34 ms  (cached)
+Module reset_data__locals__reset_sleep_50b990da 50b990d load on device 'cuda:0' took 0.32 ms  (cached)
+Module reset_data__locals__reset_nworld_69a10925 69a1092 load on device 'cuda:0' took 0.39 ms  (cached)
+Module mujoco_warp._src.render_util ff4fe80 load on device 'cuda:0' took 1.15 ms  (cached)
+Module mujoco_warp._src.bvh d9cfd91 load on device 'cuda:0' took 1.17 ms  (cached)
+Module mujoco_warp._src.ray d79c433 load on device 'cuda:0' took 1.62 ms  (cached)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 1      |
+| Environment device     | cuda:0 |
+| Environment seed       | 0      |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.02   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++--------+----------------------------+
+| Index  | Name                       |
++--------+----------------------------+
+|   0    | reset_base                 |
+|   1    | reset_robot_joints         |
++--------+----------------------------+
++---------------------------------------+
+| Active Event Terms in Mode: 'startup' |
++-----------+---------------------------+
+|   Index   | Name                      |
++-----------+---------------------------+
+|     0     | foot_friction             |
+|     1     | encoder_bias              |
+|     2     | base_com                  |
++-----------+---------------------------+
++-----------------------------+
+| Domain Randomization Fields |
++-------+---------------------+
+| Index | Field Name          |
++-------+---------------------+
+|   0   | geom_friction       |
+|   1   | body_ipos           |
+|   2   | body_subtreemass    |
+|   3   | dof_invweight0      |
+|   4   | body_invweight0     |
+|   5   | tendon_length0      |
+|   6   | tendon_invweight0   |
+|   7   | actuator_acc0       |
++-------+---------------------+
+
+[INFO] <CommandManager> contains 1 active terms.
++------------------------------------------+
+|           Active Command Terms           |
++-------+-------+--------------------------+
+| Index | Name  |           Type           |
++-------+-------+--------------------------+
+|   0   | twist | SpinAwareVelocityCommand |
++-------+-------+--------------------------+
+
+[INFO] <ActionManager> contains 1 active terms.
++---------------------------------+
+| Active Action Terms (shape: 29) |
++-------+-----------+-------------+
+| Index | Name      |   Dimension |
++-------+-----------+-------------+
+|   0   | joint_pos |          29 |
++-------+-----------+-------------+
+
+[INFO] <ObservationManager> contains 2 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (99,)) |
++-----------+----------------------------------+------------+
+|   Index   | Name                             |   Shape    |
++-----------+----------------------------------+------------+
+|     0     | base_lin_vel                     |    (3,)    |
+|     1     | base_ang_vel                     |    (3,)    |
+|     2     | projected_gravity                |    (3,)    |
+|     3     | joint_pos                        |   (29,)    |
+|     4     | joint_vel                        |   (29,)    |
+|     5     | actions                          |   (29,)    |
+|     6     | command                          |    (3,)    |
++-----------+----------------------------------+------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (111,)) |
++-----------+------------------------------------+------------+
+|   Index   | Name                               |   Shape    |
++-----------+------------------------------------+------------+
+|     0     | base_lin_vel                       |    (3,)    |
+|     1     | base_ang_vel                       |    (3,)    |
+|     2     | projected_gravity                  |    (3,)    |
+|     3     | joint_pos                          |   (29,)    |
+|     4     | joint_vel                          |   (29,)    |
+|     5     | actions                            |   (29,)    |
+|     6     | command                            |    (3,)    |
+|     7     | foot_height                        |    (2,)    |
+|     8     | foot_air_time                      |    (2,)    |
+|     9     | foot_contact                       |    (2,)    |
+|     10    | foot_contact_forces                |    (6,)    |
++-----------+------------------------------------+------------+
+
+[INFO] <TerminationManager> contains 2 active terms.
++------------------------------+
+|   Active Termination Terms   |
++-------+-----------+----------+
+| Index | Name      | Time Out |
++-------+-----------+----------+
+|   0   | time_out  |   True   |
+|   1   | fell_over |  False   |
++-------+-----------+----------+
+
+[INFO] <RewardManager> contains 14 active terms.
++-----------------------------------------+
+|           Active Reward Terms           |
++-------+------------------------+--------+
+| Index | Name                   | Weight |
++-------+------------------------+--------+
+|   0   | track_linear_velocity  |    2.0 |
+|   1   | track_angular_velocity |    2.0 |
+|   2   | upright                |    1.0 |
+|   3   | pose                   |    1.0 |
+|   4   | body_ang_vel           |  -0.05 |
+|   5   | angular_momentum       |  -0.02 |
+|   6   | dof_pos_limits         |   -1.0 |
+|   7   | action_rate_l2         |   -0.1 |
+|   8   | air_time               |    0.0 |
+|   9   | foot_clearance         |   -2.0 |
+|   10  | foot_swing_height      |  -0.25 |
+|   11  | foot_slip              |   -0.1 |
+|   12  | soft_landing           | -1e-05 |
+|   13  | self_collisions        |   -1.0 |
++-------+------------------------+--------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <MetricsManager> contains 1 active terms.
++-------------------------+
+|   Active Metrics Terms  |
++-------+-----------------+
+| Index | Name            |
++-------+-----------------+
+|   0   | mean_action_acc |
++-------+-----------------+
+
+[INFO] <NullRecorderManager> (inactive)
+Module mujoco_warp._src.io 19274fb load on device 'cuda:0' took 1.81 ms  (cached)
+Module _tile_cholesky_factorize_block__locals__kernel_1a8ac315 67a96c9 load on device 'cuda:0' took 18.72 ms  (cached)
+Module _tile_cholesky_solve_block__locals__kernel_be7133b6 6b45561 load on device 'cuda:0' took 21.70 ms  (cached)
+Setting seed: 0
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ('actor',)
+	 critic :  ('critic',)
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=99, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=29, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=111, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+  zsNo4HB9uLZ_13       stuck      SR 0  SPL 0.000  NE  3.18 m  col 3  steps 2470  lat 0.000 s
+  zsNo4HB9uLZ_26       stuck      SR 0  SPL 0.000  NE  9.60 m  col 1  steps  950  lat 0.000 s
+  zsNo4HB9uLZ_39       stuck      SR 0  SPL 0.000  NE  2.00 m  col 4  steps 1190  lat 0.000 s
+  zsNo4HB9uLZ_52       stuck      SR 0  SPL 0.000  NE  5.18 m  col 3  steps 1870  lat 0.000 s
+  zsNo4HB9uLZ_56       stuck      SR 0  SPL 0.000  NE  9.44 m  col 2  steps 1107  lat 0.000 s
+  zsNo4HB9uLZ_75       stuck      SR 0  SPL 0.000  NE  5.49 m  col 1  steps  740  lat 0.000 s
+  zsNo4HB9uLZ_124      stuck      SR 0  SPL 0.000  NE  7.15 m  col 3  steps  600  lat 0.000 s
+  zsNo4HB9uLZ_137      stop       SR 1  SPL 1.000  NE  0.80 m  col 1  steps  995  lat 0.000 s
+  zsNo4HB9uLZ_147      stuck      SR 0  SPL 0.000  NE  1.81 m  col 2  steps 1230  lat 0.000 s
+  zsNo4HB9uLZ_163      stop       SR 1  SPL 0.943  NE  0.80 m  col 2  steps 2217  lat 0.000 s
+  zsNo4HB9uLZ_236      stuck      SR 0  SPL 0.000  NE  9.16 m  col 1  steps  481  lat 0.000 s
+  zsNo4HB9uLZ_249      stuck      SR 0  SPL 0.000  NE  5.94 m  col 1  steps  631  lat 0.000 s
+  zsNo4HB9uLZ_253      stuck      SR 0  SPL 0.000  NE  5.85 m  col 2  steps 1429  lat 0.000 s
+  zsNo4HB9uLZ_293      stuck      SR 0  SPL 0.000  NE  7.29 m  col 4  steps  630  lat 0.000 s
+  zsNo4HB9uLZ_303      stuck      SR 0  SPL 0.000  NE  6.97 m  col 1  steps  560  lat 0.000 s
+  zsNo4HB9uLZ_361      fell       SR 0  SPL 0.000  NE  6.28 m  col 1  steps   26  lat 0.000 s
+  zsNo4HB9uLZ_368      stuck      SR 0  SPL 0.000  NE  5.93 m  col 5  steps 1330  lat 0.000 s
+  zsNo4HB9uLZ_387      fell       SR 0  SPL 0.000  NE 10.32 m  col 1  steps   49  lat 0.000 s
+  zsNo4HB9uLZ_418      stop       SR 1  SPL 1.000  NE  0.79 m  col 0  steps 1201  lat 0.000 s
+  zsNo4HB9uLZ_440      stuck      SR 0  SPL 0.000  NE  2.95 m  col 3  steps  880  lat 0.000 s
+  zsNo4HB9uLZ_447      stuck      SR 0  SPL 0.000  NE  8.26 m  col 1  steps 1043  lat 0.000 s
+  zsNo4HB9uLZ_505      stuck      SR 0  SPL 0.000  NE  6.16 m  col 1  steps 2020  lat 0.000 s
+  zsNo4HB9uLZ_515      stuck      SR 0  SPL 0.000  NE  7.98 m  col 3  steps  944  lat 0.000 s
+  zsNo4HB9uLZ_546      stuck      SR 0  SPL 0.000  NE  2.71 m  col 1  steps  648  lat 0.000 s
+  zsNo4HB9uLZ_628      stuck      SR 0  SPL 0.000  NE  2.22 m  col 1  steps 1040  lat 0.000 s
+  zsNo4HB9uLZ_656      stuck      SR 0  SPL 0.000  NE  3.37 m  col 5  steps 1600  lat 0.000 s
+  zsNo4HB9uLZ_672      stuck      SR 0  SPL 0.000  NE  3.10 m  col 7  steps 1240  lat 0.000 s
+  zsNo4HB9uLZ_712      stuck      SR 0  SPL 0.000  NE  9.24 m  col 4  steps 1410  lat 0.000 s
+  zsNo4HB9uLZ_716      stuck      SR 0  SPL 0.000  NE  9.25 m  col 1  steps 1044  lat 0.000 s
+  zsNo4HB9uLZ_744      stuck      SR 0  SPL 0.000  NE  8.31 m  col 2  steps 1050  lat 0.000 s
+  zsNo4HB9uLZ_820      stuck      SR 0  SPL 0.000  NE  2.62 m  col 2  steps  520  lat 0.000 s
+  zsNo4HB9uLZ_827      stuck      SR 0  SPL 0.000  NE  1.88 m  col 4  steps 1190  lat 0.000 s
+  zsNo4HB9uLZ_864      stuck      SR 0  SPL 0.000  NE  5.71 m  col 4  steps 1260  lat 0.000 s
+  zsNo4HB9uLZ_868      stuck      SR 0  SPL 0.000  NE  5.85 m  col 3  steps  981  lat 0.000 s
+  zsNo4HB9uLZ_893      stuck      SR 0  SPL 0.000  NE 10.45 m  col 12  steps 2240  lat 0.000 s
+  zsNo4HB9uLZ_900      max_steps  SR 0  SPL 0.000  NE  4.39 m  col 1  steps 3000  lat 0.000 s
+  zsNo4HB9uLZ_913      stop       SR 1  SPL 1.000  NE  0.80 m  col 2  steps 1421  lat 0.000 s
+  zsNo4HB9uLZ_923      stuck      SR 0  SPL 0.000  NE  4.20 m  col 1  steps  487  lat 0.000 s
+  zsNo4HB9uLZ_936      stuck      SR 0  SPL 0.000  NE  6.80 m  col 2  steps  540  lat 0.000 s
+  zsNo4HB9uLZ_961      stuck      SR 0  SPL 0.000  NE  0.78 m  col 4  steps 1200  lat 0.000 s
+  zsNo4HB9uLZ_968      stop       SR 1  SPL 0.968  NE  0.79 m  col 2  steps 1663  lat 0.000 s
+  zsNo4HB9uLZ_1017     stuck      SR 0  SPL 0.000  NE  7.85 m  col 1  steps  460  lat 0.000 s
+  zsNo4HB9uLZ_1033     fell       SR 0  SPL 0.000  NE  8.12 m  col 1  steps    8  lat 0.000 s
+  zsNo4HB9uLZ_1040     stuck      SR 0  SPL 0.000  NE  2.38 m  col 2  steps 1660  lat 0.000 s
+  zsNo4HB9uLZ_1071     stuck      SR 0  SPL 0.000  NE  8.15 m  col 2  steps 1030  lat 0.000 s
+  zsNo4HB9uLZ_1099     stuck      SR 0  SPL 0.000  NE  8.24 m  col 1  steps  482  lat 0.000 s
+  zsNo4HB9uLZ_1109     stop       SR 1  SPL 1.000  NE  0.79 m  col 0  steps 1162  lat 0.000 s
+  zsNo4HB9uLZ_1137     fell       SR 0  SPL 0.000  NE  8.29 m  col 1  steps   28  lat 0.000 s
+  zsNo4HB9uLZ_1195     stuck      SR 0  SPL 0.000  NE  7.45 m  col 2  steps  593  lat 0.000 s
+  zsNo4HB9uLZ_1199     stuck      SR 0  SPL 0.000  NE  2.38 m  col 0  steps 1160  lat 0.000 s
+  zsNo4HB9uLZ_1242     stuck      SR 0  SPL 0.000  NE  3.68 m  col 2  steps  660  lat 0.000 s
+  zsNo4HB9uLZ_1285     stuck      SR 0  SPL 0.000  NE  4.98 m  col 2  steps 1010  lat 0.000 s
+  zsNo4HB9uLZ_1322     stuck      SR 0  SPL 0.000  NE  6.46 m  col 3  steps  974  lat 0.000 s
+  zsNo4HB9uLZ_1335     stuck      SR 0  SPL 0.000  NE  7.29 m  col 2  steps  550  lat 0.000 s
+  zsNo4HB9uLZ_1360     stuck      SR 0  SPL 0.000  NE  4.63 m  col 1  steps 1030  lat 0.000 s
+  zsNo4HB9uLZ_1376     stuck      SR 0  SPL 0.000  NE  5.44 m  col 1  steps 1034  lat 0.000 s
+  zsNo4HB9uLZ_1386     fell       SR 0  SPL 0.000  NE 11.22 m  col 1  steps    8  lat 0.000 s
+  zsNo4HB9uLZ_1435     stuck      SR 0  SPL 0.000  NE  2.54 m  col 2  steps 1770  lat 0.000 s
+  zsNo4HB9uLZ_1439     stuck      SR 0  SPL 0.000  NE  3.17 m  col 1  steps  900  lat 0.000 s
+  zsNo4HB9uLZ_1476     stuck      SR 0  SPL 0.000  NE  5.55 m  col 1  steps  570  lat 0.000 s
+  zsNo4HB9uLZ_1480     stuck      SR 0  SPL 0.000  NE  5.35 m  col 3  steps 1113  lat 0.000 s
+  zsNo4HB9uLZ_1502     stuck      SR 0  SPL 0.000  NE  2.18 m  col 1  steps  510  lat 0.000 s
+  zsNo4HB9uLZ_1521     stop       SR 1  SPL 1.000  NE  0.80 m  col 3  steps  871  lat 0.000 s
+  zsNo4HB9uLZ_1549     stop       SR 1  SPL 1.000  NE  0.80 m  col 8  steps 1413  lat 0.000 s
+  zsNo4HB9uLZ_1613     stuck      SR 0  SPL 0.000  NE  4.50 m  col 0  steps  590  lat 0.000 s
+  zsNo4HB9uLZ_1638     fell       SR 0  SPL 0.000  NE  2.88 m  col 1  steps   70  lat 0.000 s
+  zsNo4HB9uLZ_1678     stuck      SR 0  SPL 0.000  NE  7.70 m  col 1  steps 1230  lat 0.000 s
+  zsNo4HB9uLZ_1682     stuck      SR 0  SPL 0.000  NE  6.31 m  col 0  steps  990  lat 0.000 s
+  zsNo4HB9uLZ_1686     stuck      SR 0  SPL 0.000  NE  9.19 m  col 2  steps 1550  lat 0.000 s
+  zsNo4HB9uLZ_1720     stop       SR 1  SPL 0.922  NE  0.79 m  col 5  steps 1130  lat 0.000 s
+  zsNo4HB9uLZ_1733     stuck      SR 0  SPL 0.000  NE  2.19 m  col 5  steps 1250  lat 0.000 s
+  zsNo4HB9uLZ_1755     stuck      SR 0  SPL 0.000  NE  4.19 m  col 2  steps  594  lat 0.000 s
+  zsNo4HB9uLZ_1771     stuck      SR 0  SPL 0.000  NE  7.09 m  col 2  steps  596  lat 0.000 s
+  zsNo4HB9uLZ_1775     stop       SR 1  SPL 0.930  NE  0.79 m  col 5  steps 1472  lat 0.000 s
+  zsNo4HB9uLZ_1809     stop       SR 1  SPL 1.000  NE  0.80 m  col 2  steps 1577  lat 0.000 s
+
+oracle: SR 15%  (11/75) in 22.7 min
+per-episode results: data/fmt_study/g1_eval/oracle_r025_la08/fmt_study/g1_bench/oracle
+commit: 7509c0379f91 (main, dirty)

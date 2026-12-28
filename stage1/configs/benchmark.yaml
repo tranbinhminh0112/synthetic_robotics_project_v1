@@ -1,0 +1,31 @@
+# Fill scene/episode values once Stage 3 simulator and scorer are available.
+benchmark:
+  name: g1_office_vln_stage1
+  status: planned
+  robot: unitree_g1
+  simulator: mujoco
+  policy_models: [internvla_n1_dualvln, streamvln, tic_vla]
+  common_protocol:
+    camera: rgb
+    image_width: null
+    image_height: null
+    observation_history: model_specific_and_recorded
+    locomotion_controller: null
+    control_frequency_hz: null
+    max_episode_steps: null
+    success_radius_m: null
+    scorer_revision: null
+  splits:
+    train: []
+    validation: []
+    held_out: []
+  metrics:
+    - success_rate
+    - spl
+    - navigation_error_m
+    - stop_accuracy
+    - collisions
+    - falls
+    - timeout_rate
+    - inference_latency_ms
+

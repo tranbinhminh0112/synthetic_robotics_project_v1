@@ -1,0 +1,17 @@
+# Format study, Stage 4: G1 video -> StreamVLN trajectories at R1's discrete poses.
+r1_dir: data/fmt_study/R1_scan
+g1_clips_dir: data/fmt_study/R2_clips_raw
+results_subdir: fmt_study/g1_to_streamvln
+heading_weight_m_per_rad: 0.5     # 15 deg of heading costs as much as 0.13 m of position
+violation_pos_m: 0.25             # one forward step
+violation_heading_deg: 15         # one turn step
+max_violation_fraction: 0.10      # drop a route with more violating poses than this
+# Poses at the two ends are offset BY CONSTRUCTION, not by bad walking, so they
+# do not count towards the fraction (their frames are still used): recording
+# starts after the 50-step warmup, ~0.4 m into the route, and the G1 stops
+# within goal_tol_m (0.8 m, i.e. up to ~4 forward steps) of the goal. With them
+# counted, 11 of 16 dense routes were dropped (check 2026-10-09).
+ignore_first_poses: 2
+ignore_last_poses: 4
+width: 640
+height: 480

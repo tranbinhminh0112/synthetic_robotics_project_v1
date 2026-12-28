@@ -1,0 +1,163 @@
+{
+  "run_id": "20261008_231933",
+  "run_dir": "/home/ubuntu/github/robotics project/results/fmt_study/record_replica/shard3/20261008_231933",
+  "started_at": "2026-10-08T23:19:33+07:00",
+  "seed": 0,
+  "config_path": "configs/fmt_study/record_replica.yaml",
+  "config": {
+    "seed": 0,
+    "task_id": "VlnG1-Velocity-Flat-Unitree-G1-Spin",
+    "device": "cuda:0",
+    "log_root": "results/locomotion",
+    "locomotion_checkpoint": "results/locomotion/g1_velocity_spin/2026-10-07_21-37-33_vln_g1_spin/model_5000.pt",
+    "results_subdir": "fmt_study/record_replica",
+    "out_dir": "data/fmt_study/R2_clips_raw",
+    "manifest": "data/fmt_study/routes/g1_manifest.jsonl",
+    "layouts_dir": "data/fmt_study/replica",
+    "sim": {
+      "njmax": 3000,
+      "nconmax": 6000
+    },
+    "camera": {
+      "name": "head_rgbd",
+      "mount_body": "torso_link",
+      "pos": [
+        0.1,
+        0.0,
+        0.44
+      ],
+      "pitch_deg": 0.0,
+      "fov_deg": 79.0,
+      "fov_axis": "horizontal",
+      "width": 640,
+      "height": 480
+    },
+    "clip": {
+      "fps": 24,
+      "max_frames": 121,
+      "record_every": 2,
+      "warmup_steps": 50,
+      "max_steps": 4000
+    },
+    "control": {
+      "lookahead_m": 0.8,
+      "goal_tol_m": 0.8,
+      "turn_min_vx": 0.3,
+      "turn_min_vx_moving": 0.3,
+      "moving_speed_threshold": 0.2,
+      "max_vx": 0.6,
+      "max_yaw_rate": 0.6,
+      "pursuit_k_yaw": 1.5,
+      "pursuit_face_rad": 0.35,
+      "pursuit_tol_m": 0.3,
+      "pursuit_slow_m": 0.8,
+      "control_dt": 0.02
+    },
+    "modalities": {
+      "rgb": true,
+      "depth": true,
+      "segmentation": true,
+      "edge": true,
+      "canny_low": 100,
+      "canny_high": 200,
+      "depth_vis_max_m": 10.0
+    },
+    "gate": {
+      "min_clips": 1,
+      "min_frames_per_clip": 48,
+      "require_all_modalities": true,
+      "require_pose_log": true
+    }
+  },
+  "git": {
+    "available": true,
+    "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+    "commit_short": "7509c0379f91",
+    "branch": "main",
+    "dirty": true,
+    "dirty_files": [
+      "ocs/NOTES.md",
+      "fmt_study/manifest.json",
+      "fmt_study/train_lora.sh",
+      "scripts/run_streamvln_eval_mp3d.sh",
+      "stage2/qc_pose.py",
+      "stage2/record_clips.py",
+      "configs/fmt_study/cosmos_replica.yaml",
+      "configs/fmt_study/cosmos_replica_smoke.yaml",
+      "configs/fmt_study/g1_to_streamvln.yaml",
+      "configs/fmt_study/instructions.yaml",
+      "configs/fmt_study/qc_pose.yaml",
+      "configs/fmt_study/record_replica.yaml",
+      "configs/fmt_study/replica.yaml",
+      "configs/fmt_study/routes.yaml",
+      "configs/fmt_study/routes_dense.yaml",
+      "fmt_study/build_replica.py",
+      "fmt_study/common_routes.py",
+      "fmt_study/eval/",
+      "fmt_study/eval_lora.py",
+      "fmt_study/freeze_eval.py",
+      "fmt_study/g1_to_streamvln.py",
+      "fmt_study/make_routes.py",
+      "fmt_study/merge_lora.py",
+      "fmt_study/routes_to_g1.py",
+      "fmt_study/run_full.sh",
+      "fmt_study/run_vipe.sh",
+      "fmt_study/shuffle_instructions.py",
+      "fmt_study/summarize.py",
+      "fmt_study/write_instructions.py",
+      "logs/",
+      "results/fmt_study/cosmos_replica/",
+      "results/fmt_study/g1_to_streamvln/",
+      "results/fmt_study/instructions/",
+      "results/fmt_study/qc_pose/",
+      "results/fmt_study/record_replica/",
+      "results/fmt_study/render_habitat/20261008_192509/",
+      "results/fmt_study/render_habitat/20261008_194330/",
+      "results/fmt_study/render_habitat/20261008_201834/",
+      "results/fmt_study/render_habitat/20261008_230940/",
+      "results/fmt_study/render_habitat/20261008_231921/",
+      "results/fmt_study/render_habitat/20261008_231923/",
+      "results/fmt_study/replica/",
+      "results/fmt_study/routes/"
+    ],
+    "note": null
+  },
+  "env": {
+    "python_version": "3.13.16",
+    "python_executable": "/home/ubuntu/github/robotics project/envs/mjlab/bin/python",
+    "env_prefix": "/home/ubuntu/github/robotics project/envs/mjlab",
+    "env_name": "mjlab",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+    "hostname": "workstation-gpu-0002",
+    "cpu_count": 24
+  },
+  "argv": [
+    "stage2/record_clips.py",
+    "--config",
+    "configs/fmt_study/record_replica.yaml",
+    "--seed",
+    "0",
+    "--manifest",
+    "data/fmt_study/runs/dense32/routes/g1_manifest.jsonl",
+    "--out-dir",
+    "data/fmt_study/runs/dense32/R2_clips_raw",
+    "--skip-done",
+    "--shard",
+    "3",
+    "--num-shards",
+    "4"
+  ],
+  "extra": {
+    "out_dir": "data/fmt_study/runs/dense32/R2_clips_raw",
+    "episodes": [
+      "zsNo4HB9uLZ_r001b",
+      "zsNo4HB9uLZ_r003b",
+      "zsNo4HB9uLZ_r005b",
+      "zsNo4HB9uLZ_r007b",
+      "zsNo4HB9uLZ_r009b",
+      "zsNo4HB9uLZ_r011b",
+      "zsNo4HB9uLZ_r013b",
+      "zsNo4HB9uLZ_r015b"
+    ]
+  }
+}

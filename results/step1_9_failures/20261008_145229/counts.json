@@ -1,0 +1,29 @@
+{
+  "oracle": {
+    "success": 40,
+    "stuck": 1
+  },
+  "internvla": {
+    "stuck": 6,
+    "timeout": 14,
+    "wrong_stop": 12,
+    "off_route": 4,
+    "high_collision": 3,
+    "success": 1,
+    "reached_not_stopped": 1
+  },
+  "streamvln": {
+    "wrong_stop": 12,
+    "off_route": 7,
+    "high_collision": 11,
+    "success": 2,
+    "timeout": 5,
+    "stuck": 3,
+    "reached_not_stopped": 1
+  },
+  "ticvla": {
+    "high_collision": 8,
+    "stuck": 15,
+    "wrong_stop": 18
+  }
+}

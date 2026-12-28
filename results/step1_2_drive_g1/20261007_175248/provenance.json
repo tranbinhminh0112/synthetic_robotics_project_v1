@@ -1,0 +1,148 @@
+{
+  "run_id": "20261007_175248",
+  "run_dir": "/home/ubuntu/github/robotics project/results/step1_2_drive_g1/20261007_175248",
+  "started_at": "2026-10-07T17:52:48+07:00",
+  "seed": 0,
+  "config_path": "/home/ubuntu/github/robotics project/configs/drive_g1_office.yaml",
+  "config": {
+    "seed": 0,
+    "task_id": "Mjlab-Velocity-Flat-Unitree-G1",
+    "device": "cuda:0",
+    "log_root": "results/locomotion",
+    "layout": "layouts/generated/office_seed0",
+    "results_subdir": "step1_2_drive_g1",
+    "sim": {
+      "njmax": 3000,
+      "nconmax": 6000
+    },
+    "start": {
+      "x": 0.9,
+      "y": 0.0,
+      "yaw_rad": 0.0
+    },
+    "route": [
+      {
+        "type": "door",
+        "room": 0
+      },
+      {
+        "type": "door",
+        "room": -1
+      },
+      {
+        "type": "corridor_end",
+        "margin": 0.9
+      }
+    ],
+    "controller": {
+      "vx_max": 0.6,
+      "wz_max": 0.6,
+      "k_yaw": 1.5,
+      "heading_full_speed_rad": 0.35,
+      "slow_radius_m": 1.0,
+      "waypoint_tol_m": 0.4,
+      "max_duration_s": 150.0
+    },
+    "video": {
+      "width": 960,
+      "height": 540,
+      "render_every": 2,
+      "filename": "drive_g1_office.mp4",
+      "camera": {
+        "distance": 11.0,
+        "elevation": -68.0,
+        "azimuth": 90.0
+      }
+    },
+    "gate": {
+      "max_tilt_deg": 70.0,
+      "min_root_height_m": 0.45,
+      "require_all_waypoints": true,
+      "no_wall_penetration": true,
+      "min_wall_clearance_m": 0.15,
+      "min_frame_pixel_std": 8.0,
+      "max_camera_occluded_fraction": 0.02
+    }
+  },
+  "git": {
+    "available": true,
+    "commit": "7a309094208b2eef8bed39a43a3168e7d3917ccf",
+    "commit_short": "7a309094208b",
+    "branch": "main",
+    "dirty": true,
+    "dirty_files": [
+      "ocs/NOTES.md",
+      "layouts/generate_layout.py",
+      "layouts/generated/office_seed0/office.xml",
+      "layouts/generated/office_seed1/office.xml",
+      "layouts/generated/office_seed2/office.xml",
+      "layouts/generated/office_seed3/office.xml",
+      "results/step1_2_drive_g1/20261007_172921/config.used.yaml",
+      "results/step1_2_drive_g1/20261007_172921/drive_report.json",
+      "results/step1_2_drive_g1/20261007_172921/provenance.json",
+      "results/step1_2_drive_g1/20261007_172921/report.md",
+      "results/step1_2_drive_g1/20261007_173013/config.used.yaml",
+      "results/step1_2_drive_g1/20261007_173013/drive_report.json",
+      "results/step1_2_drive_g1/20261007_173013/provenance.json",
+      "results/step1_2_drive_g1/20261007_173013/report.md",
+      "results/step1_2_drive_g1/20261007_173040/config.used.yaml",
+      "results/step1_2_drive_g1/20261007_173040/drive_report.json",
+      "results/step1_2_drive_g1/20261007_173040/provenance.json",
+      "results/step1_2_drive_g1/20261007_173040/report.md",
+      "results/step1_2_drive_g1/20261007_173110/config.used.yaml",
+      "results/step1_2_drive_g1/20261007_173110/drive_report.json",
+      "results/step1_2_drive_g1/20261007_173110/provenance.json",
+      "results/step1_2_drive_g1/20261007_173110/report.md",
+      "results/step1_2_layouts/20261007_171945/config.used.yaml",
+      "results/step1_2_layouts/20261007_171945/layouts.json",
+      "results/step1_2_layouts/20261007_171945/provenance.json",
+      "results/step1_2_layouts/20261007_171945/report.md",
+      "src/g1_vln/common/provenance.py",
+      "configs/camera_g1.yaml",
+      "results/step1_2_layouts/20261007_174635/",
+      "results/step1_2_layouts/20261007_174800/",
+      "results/step1_3_camera/",
+      "scripts/dump_frames.py"
+    ],
+    "note": null
+  },
+  "env": {
+    "python_version": "3.13.16",
+    "python_executable": "/home/ubuntu/github/robotics project/envs/mjlab/bin/python",
+    "env_prefix": "/home/ubuntu/github/robotics project/envs/mjlab",
+    "env_name": "mjlab",
+    "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+    "hostname": "workstation-gpu-0002",
+    "cpu_count": 24
+  },
+  "argv": [
+    "scripts/drive_g1_in_office.py",
+    "--seed",
+    "0",
+    "--layout",
+    "layouts/generated/office_seed0"
+  ],
+  "extra": {
+    "layout_dir": "layouts/generated/office_seed0",
+    "layout_id": "office_seed0",
+    "checkpoint": "/home/ubuntu/github/robotics project/results/locomotion/g1_velocity/2026-10-07_16-58-16_vln_g1_step1_1/model_6600.pt",
+    "checkpoint_iteration": "6600",
+    "task_id": "Mjlab-Velocity-Flat-Unitree-G1",
+    "device": "cuda:0",
+    "step_dt": 0.02,
+    "mjlab_repo": {
+      "available": true,
+      "commit": "bd37751b15af90863c5a84cbbc24653a4edd985c",
+      "commit_short": "bd37751b15af",
+      "branch": "main",
+      "dirty": false,
+      "dirty_files": [],
+      "note": null
+    },
+    "versions": {
+      "torch": "2.14.0+cu130",
+      "mujoco": "3.11.0",
+      "warp": "1.14.0"
+    }
+  }
+}

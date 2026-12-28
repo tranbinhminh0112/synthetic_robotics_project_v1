@@ -1,0 +1,31 @@
+# Verification for the retrained policy: does it turn ON THE SPOT?
+# Same grid as the diagnostic that found the problem (NOTES P-1.1-d), so the
+# before/after numbers are directly comparable.
+seed: 0
+task_id: VlnG1-Velocity-Flat-Unitree-G1-Spin
+device: cuda:0
+log_root: results/locomotion
+results_subdir: step1_10_spin_check
+video: {width: 640, height: 360, render_every: 4, filename: spin_check.mp4}
+
+sequence:
+  - {name: settle,       duration_s: 2.0, vx: 0.00, vy: 0.0, wz: 0.0}
+  - {name: spin_wz0.3,   duration_s: 6.0, vx: 0.00, vy: 0.0, wz: 0.3}
+  - {name: rest1,        duration_s: 1.5, vx: 0.00, vy: 0.0, wz: 0.0}
+  - {name: spin_wz0.5,   duration_s: 6.0, vx: 0.00, vy: 0.0, wz: 0.5}
+  - {name: rest2,        duration_s: 1.5, vx: 0.00, vy: 0.0, wz: 0.0}
+  - {name: spin_wz-0.5,  duration_s: 6.0, vx: 0.00, vy: 0.0, wz: -0.5}
+  - {name: rest3,        duration_s: 1.5, vx: 0.00, vy: 0.0, wz: 0.0}
+  - {name: vx0.1_wz0.5,  duration_s: 6.0, vx: 0.10, vy: 0.0, wz: 0.5}
+  - {name: vx0.5_wz0.5,  duration_s: 6.0, vx: 0.50, vy: 0.0, wz: 0.5}
+  - {name: straight_0.5, duration_s: 8.0, vx: 0.50, vy: 0.0, wz: 0.0}
+  - {name: stop,         duration_s: 2.0, vx: 0.00, vy: 0.0, wz: 0.0}
+
+gate:
+  max_tilt_deg: 70.0
+  min_root_height_m: 0.45
+  allow_early_termination: false
+  # The point of the retrain: yaw tracking must hold at vx = 0.
+  max_mean_abs_err_vx: 0.20
+  max_mean_abs_err_wz: 0.20
+  min_path_length_m: 2.0

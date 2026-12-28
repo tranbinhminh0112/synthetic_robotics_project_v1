@@ -1,0 +1,30 @@
+{
+  "clips": 3,
+  "judged": 3,
+  "accepted": 1,
+  "rejected": 2,
+  "rejection_rate": 0.6667,
+  "by_primary_reason": {
+    "hallucinated_entity": {
+      "count": 1,
+      "rate": 0.3333
+    },
+    "goal_not_mentioned": {
+      "count": 1,
+      "rate": 0.3333
+    }
+  },
+  "by_any_reason": {
+    "hallucinated_entity": 1,
+    "out_of_vocabulary": 1,
+    "goal_not_mentioned": 1
+  },
+  "oov_tokens": [
+    [
+      "potted",
+      1
+    ]
+  ],
+  "mode": "mock",
+  "model": "mock:mock_responses.yaml"
+}

@@ -1,0 +1,17 @@
+{
+  "dry_run": false,
+  "gate_passed": false,
+  "checks": {
+    "all_requests_succeeded": false,
+    "frame_counts_match": true,
+    "sizes_match_bucket": true,
+    "no_invalid_clips": true
+  },
+  "results": [
+    {
+      "clip_id": "office_seed0_ep1_c01",
+      "variant": "sunlit_concrete",
+      "error": "HTTP 504: {\"error\":{\"message\":\"Video generation timed out after 600.0s.\",\"type\":\"Gateway Timeout\",\"param\":null,\"code\":504}}"
+    }
+  ]
+}

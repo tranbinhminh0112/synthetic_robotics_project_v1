@@ -1,0 +1,147 @@
+# Stage 2 step 5: relabel each recorded clip with a natural-language
+# instruction written by a LOCAL VLM, then drop any instruction that names
+# something the scene does not contain.
+#
+#   /home/ubuntu/github/vlm_inference_qwen3.8/.venv/bin/python \
+#       stage2/relabel_instructions.py --config configs/stage2_relabel.yaml --seed 0 [--dry-run]
+#
+# The interpreter is the VLM repo's own venv (it already has openai, cv2,
+# numpy, pyyaml, pillow); the model itself is served by that repo's vLLM
+# service (scripts/start_all.sh there), which this script never starts.
+
+seed: 0
+results_subdir: step2_5_relabel
+
+# Inputs. A clip directory is what stage2/record_clips.py writes:
+# <clips_dir>/<episode_id>/{meta.json, rgb.mp4, poses.npz, ...}. Point
+# clips_dir at the Cosmos outputs instead to relabel generated video, as long
+# as each clip keeps a meta.json with episode_id / layout_id.
+clips_dir: data/raw/stage2/clips
+video_name: rgb.mp4
+# Episodes are looked up by episode_id; every manifest listed is searched.
+manifests:
+  - episodes/stage2/manifest_train.jsonl   # Stage 2 routes (configs/episodes_stage2.yaml)
+  - episodes/manifest_train.jsonl
+layouts_dir: layouts/generated
+
+keyframes:
+  # Uniform over the clip, first and last frame included. The VLM service
+  # accepts at most LIMIT_MM_IMAGE=8 images per request (vlm repo .env).
+  count: 6
+  max_side_px: 640
+  jpeg_quality: 90
+
+vlm:
+  # OpenAI-compatible endpoint of the vLLM service. 8080 is the gateway
+  # (needs an API key); 8001 is the raw engine (localhost only, no key).
+  base_url: http://127.0.0.1:8001/v1
+  # Key resolution mirrors client/qwen_cli.py: env QWEN_API_KEY, then the
+  # first entry of API_KEYS in this file. Unused by the raw engine.
+  api_key_env: QWEN_API_KEY
+  env_file: /home/ubuntu/github/vlm_inference_qwen3.8/.env
+  model: Qwen3.8-27B-FP8
+  enable_thinking: false
+  # Non-thinking sampling recommended by the VLM repo (qwen_cli.py:112-113),
+  # except temperature, lowered so reruns stay close.
+  temperature: 0.3
+  top_p: 0.8
+  top_k: 20
+  presence_penalty: 1.5
+  max_tokens: 200
+  timeout_s: 120
+  # Run the model only when the GPU has this much free memory beyond what the
+  # model needs. The service is a separate process; this is a sanity check
+  # printed before the first call, not an allocator.
+  min_free_headroom_gb: 8
+
+prompt:
+  # Give the model the reference route as left/right turns, derived from the
+  # episode's A* waypoints. Ground truth, so it cannot add hallucinations;
+  # clips are ~5 s and usually end before the goal, so without it the model
+  # has to guess the rest of the route.
+  include_route_hint: true
+  turn_threshold_deg: 35
+  min_words: 8
+  max_words: 60
+
+filter:
+  # Closed vocabulary: every word must be a scene entity, a generic word, or a
+  # function word, otherwise the instruction is rejected as out_of_vocabulary.
+  # false = only reject words that appear in the known-entity lexicon below.
+  # true. With it off, the self-test's "glowing aquarium" passed. The first
+  # real run's false rejections were ordinary words (positioned, among ...),
+  # now in function_words; grow that list from each summary's OOV report.
+  strict_closed_vocab: true
+  # Object goals: also require the goal ROOM to be named, not just the type.
+  require_goal_room_for_object_goals: true
+
+  # Extra surface forms per room name. Allowed when the room is in the scene,
+  # FORBIDDEN when it is not (so they also feed the hallucination lexicon).
+  room_aliases:
+    lab_room: [lab, laboratory]
+    open_office: [open plan office, open-plan office]
+    meeting_room: [conference room]
+    copy_room: [print room, printer room]
+    storage_room: [storeroom, store room]
+    reception: [reception area, front desk]
+  # Extra surface forms per object type, same rule.
+  object_aliases:
+    desk: [work desk]
+    cabinet: [filing cabinet, file cabinet]
+
+  # Entities that never exist in these generated layouts. A hit is a
+  # hallucination regardless of strict mode. Room names from ALL layouts are
+  # added automatically (minus the current scene's).
+  forbidden_entities: [
+    chair, chairs, table, sofa, couch, plant, plants, window, windows, stairs,
+    staircase, elevator, lift, bathroom, restroom, toilet, printer, computer,
+    monitor, screen, bookshelf, shelf, shelves, whiteboard, fridge,
+    refrigerator, sink, bed, tv, television, lamp, painting, picture, poster,
+    rug, carpet, couch, bench, counter, cupboard, locker, plant pot, trash can,
+    bin, sign, clock, fire extinguisher, water cooler, vending machine,
+    microwave, coffee machine, server rack, bedroom, living room, dining room,
+    conference table, cubicle, cubicles, lobby, closet, garage, balcony,
+    exit sign, ceiling light,
+    # Appearance words: the clip is re-rendered by Cosmos with new lighting and
+    # materials, so a colour or texture seen in the raw sim frame ("blue
+    # checkered floor", observed on the first real run) is false in the data.
+    blue, red, green, yellow, orange, purple, pink, brown, grey, gray, black,
+    white, checkered, checkerboard, tiled, tile, tiles, wooden, carpeted,
+    marble, concrete, brick, glass,
+  ]
+
+  # Architecture every layout has (corridor, walls, doorways). Always allowed.
+  generic_allowed: [
+    corridor, corridors, hallway, hallways, hall, door, doors, doorway,
+    doorways, entrance, entry, opening, wall, walls, floor, room, rooms,
+    corner, end, side, middle, center, centre, way, path, area, space,
+    inside, interior, junction, intersection, threshold,
+  ]
+
+  # Words that carry no entity: navigation verbs, directions, quantities,
+  # function words, colours. Edit this list rather than the code. YAML 1.1
+  # reads bare on/off/yes/no as booleans, so those must stay quoted.
+  function_words: [
+    a, an, the, this, that, these, those, it, its, you, your, yourself, there,
+    here, then, and, or, but, so, once, when, where, until, till, after,
+    before, as, at, by, for, from, in, into, onto, 'on', of, 'off', out, to,
+    toward, towards, through, past, along, across, around, between, beside,
+    besides, near, next, nearby, close, closest, nearest, beyond, behind,
+    ahead, front, back, up, down, over, under, with, without, within, all,
+    way, just, only, again, now, immediately, straight, directly, slightly,
+    left, right, forward, forwards, backward, first, second, third, last,
+    final, other, opposite, same, far, farther, further, one, two, three,
+    four, few, several, couple, meter, meters, metre, metres, step, steps,
+    walk, walking, go, going, head, heading, move, moving, proceed, continue,
+    keep, follow, following, turn, turning, take, make, enter, entering, exit,
+    leave, leaving, pass, passing, reach, reaching, arrive, arriving, stop,
+    stopping, wait, stand, standing, face, facing, approach, approaching,
+    is, are, be, will, see, find, look, located, until, in, which, who,
+    is, has, have, should, can, open, opens, lead, leads, leading, located,
+    large, small, big, long, short, narrow, wide, empty, plain, its, their,
+    own, about, around, positioned, position, among, inside, within, middle,
+    centre, center, entrance, room, space, area, point, spot, until, once,
+    to, side, sides, left-hand, right-hand, hand, quick, slight, sharp,
+    u, degrees, halfway, entire, whole, very, almost, nearly, roughly,
+    both, each, either, another, until, while, once, whose, past,
+  ]

@@ -1,0 +1,64 @@
+{
+  "style_examples": [
+    "Turn around and enter the archway. Go down the hallway. Cross to the left hall and turn right and then turn right at the thermostat again.",
+    "Exit the bathroom then turn left. Go past the bed and wait near the small round table with the chairs.",
+    "Walk through the bedroom past the desk and bed. Walk out of the door ahead into the hallway. Stop at the first closed door in the hall that is opposite a cabinet area.",
+    "Walk across work room to table with yellow chairs. Stop at the yellow chairs.",
+    "Turn to your left and go down the hallway on your right. Walking past the water dispense. Continue down that hallway until you hit a set of wooden doors with glass panes. Enter through those doors and wait right before the large column in the center."
+  ],
+  "routes": [
+    {
+      "id": "zsNo4HB9uLZ_r000",
+      "accepted": [
+        "Go straight through the hallway past the wall clock on your left and the plant on your right, and continue forward until you reach the family room with the tv monitor. Stop when you are directly in front of the wall art.",
+        "Go straight down the hallway past the clock on the left wall. Continue past the table and pictures until you reach the family room, then stop in front of the tv monitor."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight through the hallway past the wall clock on your left and the plant on your right, and continue forward until you reach the family room with the tv monitor. Stop when you are directly in front of the wall art.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight down the hallway past the clock on the left wall. Continue past the table and pictures until you reach the family room, then stop in front of the tv monitor.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r001",
+      "accepted": [
+        "Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.",
+        "Go straight past the long table with the pictures on the wall to your left, continuing toward the dining room. Stop at the dining table."
+      ],
+      "attempts": [
+        {
+          "text": "Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.",
+          "rejected": []
+        },
+        {
+          "text": "Go straight past the long table with the pictures on the wall to your left, continuing toward the dining room. Stop at the dining table.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r002",
+      "accepted": [
+        "Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.",
+        "Turn left out of the office into the hallway. Continue down the hall past the open doorway with the shelving on your left, and stop when you reach the hallway opening before the large glass windows."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left out of the office into the hallway. Continue down the hall past the open doorway with the shelving on your left, and stop when you reach the hallway opening before the large glass windows.",
+          "rejected": []
+        }
+      ]
+    }
+  ],
+  "attempts": 6,
+  "accepted": 6
+}

@@ -1,0 +1,92 @@
+{
+  "dry_run": true,
+  "gate_passed": true,
+  "checks": {
+    "clips_found": true,
+    "all_clips_valid": true,
+    "requests_built": true
+  },
+  "clips": [
+    {
+      "clip_id": "office_seed0_ep1_full",
+      "meta": {
+        "clip_id": "office_seed0_ep1_full",
+        "clip_index": 0,
+        "episode_id": "office_seed0_ep1",
+        "layout_id": "office_seed0",
+        "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+        "goal": {
+          "position_xy": [
+            12.2,
+            2.5749
+          ],
+          "success_radius_m": 2.0,
+          "target_kind": "room",
+          "target_name": "manager_office",
+          "target_room": "manager_office",
+          "target_object_type": null
+        },
+        "frames": 605,
+        "fps": 24,
+        "record_every": 2,
+        "sim_hz": 50,
+        "duration_s": 25.208,
+        "t_start_s": 1.0,
+        "t_end_s": 25.16,
+        "trajectory_length_m": 1.751,
+        "termination": "goal",
+        "camera": {
+          "width": 640,
+          "height": 480,
+          "fovx_deg": 79.0,
+          "fovy_deg": 63.453048374758716,
+          "intrinsics": [
+            [
+              388.19104130973847,
+              0.0,
+              319.5
+            ],
+            [
+              0.0,
+              388.19104130973847,
+              239.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "modalities": {
+          "rgb": true,
+          "depth": true,
+          "segmentation": true,
+          "edge": true
+        },
+        "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+        "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+        "source_clips": [
+          "office_seed0_ep1_c00",
+          "office_seed0_ep1_c01",
+          "office_seed0_ep1_c02",
+          "office_seed0_ep1_c03",
+          "office_seed0_ep1_c04"
+        ]
+      },
+      "frames": 605,
+      "height": 480,
+      "width": 640,
+      "fps": 24.0,
+      "probes": {
+        "depth": {
+          "frames": 605,
+          "fps": 24.0,
+          "height": 480,
+          "width": 640
+        }
+      },
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage 1 — Benchmark VLN trên G1</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f7f7f5; --surface:#ffffff; --surface-2:#f0f0ec; --line:#e2e1dc;
+  --text:#141413; --text-2:#52514e; --text-3:#7a7974;
+  --accent:#2a78d6; --good:#1a7f37; --bad:#c62828; --warn:#9a6700;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300;
+  --bar:#2a78d6; --bar-ref:#9a9993; --code-bg:#f0f0ec;
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme: dark;
+    --bg:#121211; --surface:#1a1a19; --surface-2:#232321; --line:#33332f;
+    --text:#f3f2ee; --text-2:#c3c2b7; --text-3:#94938b;
+    --accent:#3987e5; --good:#4cc26b; --bad:#ef6b6b; --warn:#d6a53a;
+    --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300;
+    --bar:#3987e5; --bar-ref:#6d6c66; --code-bg:#232321;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#121211; --surface:#1a1a19; --surface-2:#232321; --line:#33332f;
+  --text:#f3f2ee; --text-2:#c3c2b7; --text-3:#94938b;
+  --accent:#3987e5; --good:#4cc26b; --bad:#ef6b6b; --warn:#d6a53a;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300;
+  --bar:#3987e5; --bar-ref:#6d6c66; --code-bg:#232321;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:15.5px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 96px}
+header.hero{padding:48px 0 24px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.eyebrow{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3);margin:0 0 6px}
+h1{font-size:32px;line-height:1.2;margin:0 0 10px;letter-spacing:-.01em}
+.lede{font-size:17px;color:var(--text-2);max-width:760px;margin:0}
+.meta{font-size:13px;color:var(--text-3);margin-top:14px}
+nav.toc{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:0 -16px;padding:8px 16px;
+  display:flex;gap:6px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+nav.toc a{font-size:13px;color:var(--text-2);text-decoration:none;padding:4px 10px;border-radius:999px}
+nav.toc a:hover{background:var(--surface-2);color:var(--text)}
+section{padding-top:36px}
+h2{font-size:23px;margin:0 0 12px;letter-spacing:-.005em}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 12px}
+a{color:var(--accent)}
+.muted{color:var(--text-2)}
+.small{font-size:13.5px;color:var(--text-2)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:820px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,.g2{grid-template-columns:1fr}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat .k{font-size:12.5px;color:var(--text-3);text-transform:uppercase;letter-spacing:.06em}
+.stat .v{font-size:30px;font-weight:650;line-height:1.15;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.stat .d{font-size:13px;color:var(--text-2)}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12.5px;color:var(--text-3);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+td.num,th.num{text-align:right}
+.tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:14px 0}
+.tbl table th:first-child,.tbl table td:first-child{padding-left:16px}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+code{background:var(--code-bg);padding:1px 5px;border-radius:5px}
+pre{background:var(--code-bg);border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow-x:auto;line-height:1.5;margin:10px 0 14px}
+pre code{background:none;padding:0}
+figure{margin:14px 0}
+figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);background:var(--surface)}
+figcaption{font-size:13px;color:var(--text-2);margin-top:6px}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--text-2);background:var(--surface-2);white-space:nowrap}
+.pill.good{color:var(--good);border-color:color-mix(in srgb,var(--good) 40%,var(--line))}
+.pill.bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var(--line))}
+.callout{border-left:3px solid var(--accent);background:var(--surface);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0}
+.callout.warn{border-left-color:var(--warn)}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:3px 0}
+/* charts */
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.chart h4{margin:0 0 2px;font-size:15px}
+.chart .sub{font-size:13px;color:var(--text-2);margin:0 0 12px}
+.hrow{display:grid;grid-template-columns:96px 1fr 120px;align-items:center;gap:10px;margin:8px 0;font-size:13.5px}
+.hrow .lab{color:var(--text)}
+.hrow .val{color:var(--text-2);text-align:right;font-variant-numeric:tabular-nums}
+.track{position:relative;height:18px;border-bottom:1px solid var(--line)}
+.track .fill{position:absolute;left:0;top:3px;height:12px;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.track .fill.ref{background:var(--bar-ref)}
+.track .ci{position:absolute;top:8px;height:2px;background:var(--text-2)}
+.track .ci::before,.track .ci::after{content:"";position:absolute;top:-4px;width:2px;height:10px;background:var(--text-2)}
+.track .ci::before{left:0}.track .ci::after{right:0}
+.track:hover .fill{filter:brightness(1.08)}
+.axis{display:grid;grid-template-columns:96px 1fr 120px;gap:10px;font-size:11.5px;color:var(--text-3)}
+.axis .ticks{display:flex;justify-content:space-between}
+.stack{display:flex;height:20px;gap:2px;border-radius:4px;overflow:hidden}
+.stack span{display:block;height:100%}
+.stack span:hover{filter:brightness(1.1)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--text-2);margin:2px 0 10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.c1{background:var(--s1)}.c2{background:var(--s2)}.c3{background:var(--s3)}.c4{background:var(--s4)}.c5{background:var(--s5)}.c6{background:var(--s6)}
+/* architecture diagram */
+.arch svg{width:100%;height:auto;display:block}
+.arch .box{fill:var(--surface-2);stroke:var(--line);stroke-width:1.2}
+.arch .box.hi{fill:color-mix(in srgb,var(--accent) 12%,var(--surface));stroke:color-mix(in srgb,var(--accent) 55%,var(--line))}
+.arch text{fill:var(--text);font-size:13px;font-family:inherit}
+.arch text.s{fill:var(--text-2);font-size:11.5px}
+.arch .ln{stroke:var(--text-3);stroke-width:1.4;fill:none}
+.arch .lbl{fill:var(--text-3);font-size:11px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+details summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:8px}
+.lesson{display:grid;grid-template-columns:28px 1fr;gap:6px 10px;margin:10px 0}
+.lesson b.n{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line);font-size:12px;color:var(--text-2)}
+
+.step{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:12px 0;padding:0}
+.step>summary{list-style:none;cursor:pointer;padding:14px 18px;display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:baseline}
+.step>summary::-webkit-details-marker{display:none}
+.step>summary::after{content:"+";color:var(--text-3);font-size:18px}
+.step[open]>summary::after{content:"−"}
+.step .no{font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent)}
+.step .tt{font-weight:650}
+.step .ts{font-size:13px;color:var(--text-2);font-weight:400;display:block}
+.step .body{padding:0 18px 16px;border-top:1px solid var(--line)}
+.step .body h4{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--text-3);margin:14px 0 4px}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:4px 14px;font-size:14px}
+.kv dt{color:var(--text-3)}.kv dd{margin:0}
+@media (max-width:640px){.kv{grid-template-columns:1fr}.step>summary{grid-template-columns:48px 1fr}}
+.gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}
+@media (max-width:820px){.gloss{grid-template-columns:1fr}}
+.gloss div{border-bottom:1px solid var(--line);padding:6px 0}
+.gloss b{display:block}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px;margin:8px 0}
+.flow span{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:4px 10px}
+.flow i{color:var(--text-3);font-style:normal}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--text-3)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <p class="eyebrow">vln_g1 · Stage 1: Deployment &amp; Evaluation</p>
+  <h1>Benchmark ba model VLN trên Unitree G1 mô phỏng</h1>
+  <p class="lede">InternVLA-N1, StreamVLN và TIC-VLA, chưa fine-tune, chạy trên cùng 41 episode văn phòng MuJoCo với cùng một policy đi bộ. Trang này tổng hợp mục tiêu, kiến trúc, dữ liệu, cách chạy, kết quả, các lỗi đã gặp và bài học rút ra.</p>
+  <p class="meta">Cập nhật 2026-10-08 · tập test đóng băng <code>sha256 56f5973c…</code> · checkpoint đi bộ <code>g1_velocity_spin/model_5000.pt</code> · nhật ký kỹ thuật đầy đủ: <a href="NOTES.md">docs/NOTES.md</a></p>
+</header>
+
+<nav class="toc" aria-label="Mục lục">
+  <a href="#tomtat">Tóm tắt</a><a href="#thuatngu">Thuật ngữ</a><a href="#muctieu">Mục tiêu</a><a href="#kientruc">Kiến trúc</a><a href="#hanhtrinh">Từng bước</a>
+  <a href="#model">Model</a><a href="#dulieu">Dữ liệu</a><a href="#chay">Cách chạy</a>
+  <a href="#ketqua">Kết quả</a><a href="#video">Video</a><a href="#phantich">Phân tích</a><a href="#loi">Lỗi điển hình</a>
+  <a href="#baihoc">Bài học</a><a href="#tiep">Hạn chế &amp; tiếp theo</a><a href="#phuluc">Phụ lục</a>
+</nav>
+
+<!-- ============================================================ -->
+<section id="tomtat">
+  <h2>Tóm tắt</h2>
+  <div class="grid g4">
+    <div class="stat"><div class="k">Oracle (mốc trên)</div><div class="v">98%</div><div class="d">40/41 episode · tầng đi bộ và chấm điểm hoạt động đúng</div></div>
+    <div class="stat"><div class="k">Model tốt nhất</div><div class="v">5%</div><div class="d">StreamVLN, 2/41 · InternVLA 1/41 · TIC-VLA 0/41</div></div>
+    <div class="stat"><div class="k">Sai số điều hướng</div><div class="v">4.8–5.9 m</div><div class="d">so với 0.76 m của oracle; xuất phát cách đích ~6.8 m</div></div>
+    <div class="stat"><div class="k">Ngã</div><div class="v">0</div><div class="d">trên 164 lượt chạy · thất bại là do điều hướng, không do đi bộ</div></div>
+  </div>
+  <div class="callout">
+    <b>Kết luận:</b> cả ba model đều chạy được trên G1 qua adapter. Khi chưa thích nghi với miền mới, chúng hầu như không hoàn thành được nhiệm vụ. Mốc oracle 98% cho thấy khoảng hụt nằm ở tầng điều hướng/hiểu cảnh, không nằm ở tầng robot. Đây là mốc "trước fine-tune" cho Stage 4. Ba model vẫn chưa được xếp hạng đáng tin với nhau, vì khoảng tin cậy SR của chúng chồng lên nhau.
+  </div>
+</section>
+
+
+<section id="cachdoc">
+  <h2>Cách đọc trang này</h2>
+  <div class="grid g3">
+    <div class="card"><b>Nếu chỉ có 5 phút</b><p class="small" style="margin:6px 0 0">Đọc <a href="#tomtat">Tóm tắt</a>, rồi <a href="#ketqua">Kết quả</a> và <a href="#phantich">Phân tích</a>.</p></div>
+    <div class="card"><b>Nếu muốn hiểu hệ thống</b><p class="small" style="margin:6px 0 0">Đọc <a href="#thuatngu">Thuật ngữ</a>, <a href="#kientruc">Kiến trúc</a>, rồi <a href="#hanhtrinh">Hành trình từng bước</a> (mở từng bước để xem chi tiết).</p></div>
+    <div class="card"><b>Nếu sẽ chạy lại hoặc làm tiếp</b><p class="small" style="margin:6px 0 0">Đọc <a href="#chay">Cách chạy</a>, <a href="#loi">Lỗi điển hình</a>, <a href="#baihoc">Bài học</a> và <a href="#phuluc">Phụ lục: bản đồ file</a>.</p></div>
+  </div>
+</section>
+
+<section id="thuatngu">
+  <h2>Thuật ngữ</h2>
+  <div class="card gloss">
+    <div><b>VLN (Vision-Language Navigation)</b><span class="small">Robot nhận một câu chỉ dẫn ("đi dọc hành lang, vào phòng họp, dừng cạnh bàn") cùng ảnh camera, và phải tự đi tới đúng chỗ rồi tự báo dừng.</span></div>
+    <div><b>R2R / VLN-CE</b><span class="small">Bộ dữ liệu VLN chuẩn trên ảnh quét nhà thật Matterport3D. VLN-CE là bản "liên tục" chạy trong simulator Habitat. Cả InternVLA và StreamVLN đều được train và đánh giá trên đó.</span></div>
+    <div><b>Unitree G1, mjlab</b><span class="small">G1 là robot hình người 29 khớp. mjlab là framework học tăng cường trên MuJoCo, dùng để train policy đi bộ và chạy mô phỏng.</span></div>
+    <div><b>Policy đi bộ (locomotion)</b><span class="small">Mạng nơ-ron 50 Hz nhận lệnh vận tốc (vx tiến, vy ngang, ωz quay) và xuất góc khớp. Model VLN không điều khiển khớp; nó chỉ ra lệnh vận tốc thông qua adapter.</span></div>
+    <div><b>Adapter</b><span class="small">Lớp nằm giữa model VLN và robot. Nó đổi output của model ("rẽ trái 15°", "đi tới 25 cm", hay một quỹ đạo) thành chuỗi lệnh vận tốc, đồng thời quyết định khi nào hỏi lại model và khi nào coi là dừng.</span></div>
+    <div><b>Oracle</b><span class="small">Một "policy" không phải model: được cho sẵn tuyến A* và bám theo nó bằng cùng controller. Nó cho biết mức tốt nhất mà tầng robot làm được, tức mốc trên.</span></div>
+    <div><b>A*, occupancy grid</b><span class="small">Bản đồ ô trống/ô có vật cản dựng từ layout, phình thêm theo bề rộng robot. A* tìm đường ngắn nhất trên lưới đó, cho ra tuyến tham chiếu.</span></div>
+    <div><b>Geodesic</b><span class="small">Độ dài đường đi ngắn nhất thật sự giữa hai điểm, đi vòng qua tường, không phải đường chim bay. Đây là mẫu số của SPL.</span></div>
+    <div><b>SR (Success Rate)</b><span class="small">Tỉ lệ episode mà policy <i>tự báo STOP</i> trong bán kính 2 m quanh đích. Hết bước khi đang đứng trên đích vẫn tính là thất bại.</span></div>
+    <div><b>SPL</b><span class="small">SR có trọng số theo độ hiệu quả của đường đi: geodesic / max(quãng đã đi, geodesic). Bằng 0 khi thất bại.</span></div>
+    <div><b>NE (Navigation Error)</b><span class="small">Khoảng cách từ chỗ robot dừng tới đích, tính trên mọi episode. Đây là chỉ số nhạy nhất khi SR còn gần 0.</span></div>
+    <div><b>S2 / S1, pixel goal (InternVLA DualVLN)</b><span class="small">S2 là VLM "suy nghĩ chậm": chọn một điểm trên ảnh (pixel goal) hoặc ra lệnh rời rạc. S1 là policy "phản xạ nhanh", biến pixel goal thành quỹ đạo vài mét.</span></div>
+    <div><b>KV cache (StreamVLN)</b><span class="small">Bộ nhớ đệm của transformer giữ ngữ cảnh các frame trước, nên StreamVLN phải được cho xem mọi frame theo đúng nhịp action của nó.</span></div>
+    <div><b>Khoảng cách miền (domain gap)</b><span class="small">Khác biệt giữa dữ liệu lúc train (ảnh quét nhà thật, camera cố định) và lúc chạy (văn phòng MuJoCo, camera lắc theo dáng đi). Đây là giả thuyết chính giải thích SR thấp.</span></div>
+    <div><b>Smoke test</b><span class="small">Chạy thử 3–6 episode để bắt lỗi pipeline trước khi chạy full. Đây là quy tắc bắt buộc của dự án.</span></div>
+    <div><b>Provenance</b><span class="small">Mỗi file kết quả ghi kèm commit hash, config đã dùng, seed, SHA của tập test và checkpoint, nên mọi con số đều truy ngược được về nguồn.</span></div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="muctieu">
+  <h2>Mục tiêu Stage 1</h2>
+  <p>Chạy và benchmark ba model VLN trên G1 mô phỏng, rồi phân loại kiểu lỗi. Có hai sản phẩm: <b>bảng benchmark ba model</b> và <b>bảng phân loại lỗi</b>.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Bước trong kế hoạch</th><th>Đã làm</th><th>Trạng thái</th></tr></thead>
+    <tbody>
+      <tr><td>Dựng env InternNav, kiểm tra PyTorch / Blackwell</td><td>torch 2.7.1+cu128, flash-attn 2.8.3 chạy được trên sm_120 (RTX PRO 6000, 96 GB)</td><td><span class="pill good">xong</span></td></tr>
+      <tr><td>Checkpoint InternVLA-N1, chạy demo</td><td>DualVLN (S2 + S1) trả action hợp lệ qua server HTTP</td><td><span class="pill good">xong</span></td></tr>
+      <tr><td>StreamVLN env riêng; chọn model thứ ba</td><td>StreamVLN chỉ cần RGB, chạy tách khỏi Habitat; model thứ ba là <b>TIC-VLA</b> (đã release)</td><td><span class="pill good">xong</span></td></tr>
+      <tr><td>3–5 layout văn phòng MuJoCo, G1 + policy đi bộ</td><td>8 layout sinh bằng script (2 train, 6 test), policy đi bộ mjlab tự train, có xoay tại chỗ</td><td><span class="pill good">xong</span></td></tr>
+      <tr><td>Adapter: ảnh egocentric + instruction → lệnh vận tốc</td><td>Mỗi model một server trong env riêng; adapter ở phía simulator đổi output thành (vx, ωz)</td><td><span class="pill good">xong</span></td></tr>
+      <tr><td>30–50 episode, đo SR, SPL, NE, va chạm</td><td>41 episode × 4 policy, khoảng tin cậy bootstrap 95%</td><td><span class="pill good">xong</span></td></tr>
+      <tr><td>Phân loại lỗi</td><td>6 nhãn tự động; 2 nhãn cần xem video (hiểu sai instruction, nhận thức sai) để trống cho người điền</td><td><span class="pill">tự động xong · tay: chưa</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ============================================================ -->
+<section id="kientruc">
+  <h2>Kiến trúc triển khai</h2>
+  <p>Ba model cần ba môi trường Python không tương thích nhau: StreamVLN py3.9, InternNav py3.10, TIC-VLA trên miniforge. Simulator thì cần py3.13 + torch 2.14. Vì vậy chúng không thể chạy chung một tiến trình. Mỗi model chạy sau một <b>policy server HTTP</b> trong env riêng. Simulator là client. Server trả <i>output thô</i> của model, còn việc đổi sang lệnh vận tốc nằm ở phía simulator, vì chỉ bên đó biết tư thế robot.</p>
+  <div class="card arch">
+    <svg viewBox="0 0 980 360" role="img" aria-label="Sơ đồ kiến trúc: simulator mjlab, runner, adapter, các policy server cho từng model, và module chấm điểm">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color:var(--text-3)"/></marker></defs>
+      <!-- simulator -->
+      <rect class="box" x="16" y="20" width="300" height="200" rx="12"/>
+      <text x="32" y="46" font-weight="650">Simulator · env mjlab (py3.13)</text>
+      <rect class="box hi" x="32" y="60" width="268" height="44" rx="8"/>
+      <text x="44" y="80">Văn phòng MJCF + Unitree G1</text><text class="s" x="44" y="96">8 layout sinh bằng script, box tường/nội thất</text>
+      <rect class="box hi" x="32" y="112" width="268" height="44" rx="8"/>
+      <text x="44" y="132">Policy đi bộ (PPO, 50 Hz)</text><text class="s" x="44" y="148">(vx, vy, ωz) → khớp · có xoay tại chỗ</text>
+      <rect class="box hi" x="32" y="164" width="268" height="44" rx="8"/>
+      <text x="44" y="184">Camera đầu 640×480, HFOV 79°</text><text class="s" x="44" y="200">cao 1.25 m (chuẩn VLN-CE) + cam cúi 30°</text>
+      <!-- runner -->
+      <rect class="box" x="360" y="20" width="250" height="96" rx="12"/>
+      <text x="376" y="46" font-weight="650">EpisodeRunner</text>
+      <text class="s" x="376" y="66">reset tại start, vòng lặp 50 Hz,</text>
+      <text class="s" x="376" y="82">phát hiện kẹt / ngã / hết bước,</text>
+      <text class="s" x="376" y="98">ghi video, trajectory</text>
+      <rect class="box" x="360" y="132" width="250" height="88" rx="12"/>
+      <text x="376" y="158" font-weight="650">Chấm điểm (một chỗ duy nhất)</text>
+      <text class="s" x="376" y="178">SR (phải tự STOP trong 2 m), SPL</text>
+      <text class="s" x="376" y="194">(geodesic), NE, va chạm (proxy)</text>
+      <text class="s" x="376" y="210">→ aggregate · classify_failures</text>
+      <!-- adapter -->
+      <rect class="box hi" x="360" y="240" width="250" height="104" rx="12"/>
+      <text x="376" y="266" font-weight="650">Adapter (phía simulator)</text>
+      <text class="s" x="376" y="286">lệnh rời rạc ↑ 25 cm, ←/→ 15° theo yaw đo</text>
+      <text class="s" x="376" y="302">quỹ đạo: pure pursuit, lookahead 0.8 m</text>
+      <text class="s" x="376" y="318">nhịp gọi riêng từng model, quy tắc dừng</text>
+      <text class="s" x="376" y="334">model KHÔNG thấy layout / đích / A*</text>
+      <!-- servers -->
+      <rect class="box" x="660" y="20" width="304" height="96" rx="12"/>
+      <text x="676" y="46" font-weight="650">InternVLA-N1 DualVLN · :8801</text>
+      <text class="s" x="676" y="66">env internnav-vln (py3.10, torch 2.7.1)</text>
+      <text class="s" x="676" y="82">S2: ← → ↑ STOP, hoặc pixel goal → S1 quỹ đạo</text>
+      <text class="s" x="676" y="98">RGB + depth + cam cúi · ~0.9 s/lần</text>
+      <rect class="box" x="660" y="132" width="304" height="88" rx="12"/>
+      <text x="676" y="158" font-weight="650">StreamVLN · :8802</text>
+      <text class="s" x="676" y="178">env streamvln-blackwell (py3.9, FA2)</text>
+      <text class="s" x="676" y="194">chỉ RGB, KV cache · ← → ↑ STOP</text>
+      <text class="s" x="676" y="210">gọi khi làm xong lệnh trước · ~0.1 s</text>
+      <rect class="box" x="660" y="240" width="304" height="104" rx="12"/>
+      <text x="676" y="266" font-weight="650">TIC-VLA · :8803</text>
+      <text class="s" x="676" y="286">env tic-vla (miniforge), InternVL3-1B</text>
+      <text class="s" x="676" y="302">4 ảnh cách 3 s + lịch sử dịch chuyển 1 Hz</text>
+      <text class="s" x="676" y="318">action-expert: 30 waypoint / 3 s · ~2.5 s</text>
+      <text class="s" x="676" y="334">không có token STOP → suy từ sentinel</text>
+      <!-- links -->
+      <path class="ln" d="M316 80 H360" marker-end="url(#ar)"/>
+      <path class="ln" d="M485 116 V132" marker-end="url(#ar)"/>
+      <path class="ln" d="M316 186 C338 186 338 292 360 292" marker-end="url(#ar)"/>
+      <text class="lbl" x="250" y="240">(vx, ωz) ←</text>
+      <path class="ln" d="M610 292 H636 V68 H660" marker-end="url(#ar)"/>
+      <path class="ln" d="M636 176 H660" marker-end="url(#ar)"/>
+      <path class="ln" d="M636 292 H660" marker-end="url(#ar)"/>
+      <text class="lbl" x="612" y="236" transform="rotate(-90 622 236)">HTTP + token</text>
+    </svg>
+  </div>
+
+  <h3>Một bước điều khiển (20 ms) diễn ra thế nào</h3>
+  <div class="flow"><span>Runner đọc tư thế robot (x, y, yaw)</span><i>→</i><span>Adapter: có cần hỏi model không?</span><i>→ có →</i><span>render RGB (+ depth, ảnh cúi)</span><i>→</i><span>HTTP POST /step tới server của model</span><i>→</i><span>output thô: lệnh rời rạc / quỹ đạo / STOP</span><i>→</i><span>Adapter đổi thành (vx, ωz)</span><i>→</i><span>policy đi bộ → góc khớp</span><i>→</i><span>MuJoCo bước vật lý</span><i>→</i><span>kiểm tra: STOP? ngã? kẹt? hết bước?</span></div>
+  <p class="small">Khi không cần hỏi model (đang thực thi dở một lệnh xoay, hoặc chưa tới nhịp gọi), adapter tiếp tục thực thi lệnh đang có. Mô phỏng chờ model trả lời, nên latency của model không làm thay đổi kết quả.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h3 style="margin-top:0">Các quyết định chính</h3>
+      <ul>
+        <li><b>Oracle là baseline cấu trúc:</b> cùng controller, được cho tuyến A*. Nếu oracle thành công còn model thất bại thì lỗi là của điều hướng, không phải của tầng đi bộ.</li>
+        <li><b>Một checkpoint đi bộ cho mọi dòng</b>, chọn trên <i>tập train</i>. Lý do: chất lượng policy không tăng đơn điệu theo iteration.</li>
+        <li><b>Camera chung cho cả ba model</b> theo VLN-CE. Ba camera khác nhau thì không so sánh được.</li>
+        <li><b>Tập test đóng băng bằng SHA256.</b> Benchmark từ chối chạy nếu manifest đổi.</li>
+        <li><b>Chia train/test theo layout</b>, không theo episode, để hình học test không rò sang train.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Quy tắc nền của dự án</h3>
+      <ul>
+        <li>Mỗi nhóm công cụ một env, không cài gì vào conda base.</li>
+        <li>Mọi script có <code>--seed</code> và config YAML.</li>
+        <li>Mọi kết quả ghi kèm commit hash và config đã dùng (<code>RunContext</code>).</li>
+        <li>Không tự bịa API: đọc mã upstream và trích dẫn file:dòng.</li>
+        <li>Mỗi bước có cổng kiểm tra kèm bằng chứng (log, ảnh, số liệu).</li>
+        <li>Khi bị kẹt thì dừng và báo lỗi, không lặng lẽ đổi hướng.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<section id="hanhtrinh">
+  <h2>Hành trình từng bước</h2>
+  <p>Stage 1 được làm theo từng bước có cổng kiểm tra; mỗi bước phải có bằng chứng trước khi sang bước sau. Bấm vào từng bước để mở chi tiết. Nhật ký đầy đủ, gồm mọi quyết định (Đ-x) và phát hiện (P-x), nằm ở <a href="NOTES.md">docs/NOTES.md</a>.</p>
+  <p><button class="pill" style="cursor:pointer" onclick="var o=this.dataset.o!=='1';document.querySelectorAll('#hanhtrinh details.step').forEach(function(d){d.open=o});this.dataset.o=o?'1':'0';this.textContent=o?'Thu gọn tất cả':'Mở tất cả'">Mở tất cả</button></p>
+
+  <details class="step"><summary><span class="no">1.0</span><span class="tt">Khung repo, provenance và kiểm tra GPU<span class="ts">git init · RunContext · Blackwell sm_120</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Có một repo tái lập được và xác nhận GPU Blackwell chạy được PyTorch trước khi đầu tư vào bất cứ thứ gì.</p>
+    <h4>Đã làm</h4><ul><li>Dựng cây thư mục chồng lên repo cũ (không di chuyển thứ đang chạy): <code>envs/ layouts/ episodes/ adapters/ benchmark/ results/ docs/</code>.</li><li>Tạo env <code>envs/vln-base</code> (py3.10, torch 2.11.0+cu128).</li><li>Viết <code>src/g1_vln/common/provenance.py</code>: <code>RunContext.open()</code> tạo <code>results/&lt;bước&gt;/&lt;timestamp&gt;/</code>, ghi <code>provenance.json</code> (commit, dirty files, seed, config, argv) và <code>config.used.yaml</code>.</li></ul>
+    <h4>Quyết định</h4><ul><li>Dùng dòng cu128 vì nó đã được chứng minh chạy sm_120 trên đúng máy này.</li><li>Working tree bẩn thì <i>ghi nhận</i> chứ không chặn chạy.</li><li>Giữ tên package <code>g1_vln</code> dù repo tên <code>vln_g1</code> (chênh lệch cố ý).</li></ul>
+    <h4>Phát hiện</h4><ul><li>Trước bước này, thư mục gốc không phải git repo, nên kết quả Phase 1 không truy được về code.</li><li>GPU là bản Max-Q 300 W, đo được 302 TFLOP/s bf16, dùng làm mốc phát hiện throttling.</li><li><code>--seed</code> tái lập đúng tới chữ số cuối; sai số bf16 so với fp32 là 1.4e-3.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p><code>get_device_capability() = (12, 0)</code>, matmul bf16 đúng so với fp32, chạy lại cùng seed ra cùng số.</p>
+    <h4>File</h4><p class="small"><code>scripts/check_gpu.py</code>, <code>configs/check_gpu.yaml</code>, <code>results/step1_0_gpu_check/</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.1</span><span class="tt">Policy đi bộ cho G1<span class="ts">mjlab · PPO · 4096 env song song</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Có một policy đi bộ nhận lệnh vận tốc. Đây là tầng mà mọi model VLN dùng chung.</p>
+    <h4>Đã làm</h4><ul><li>Dùng task <code>Mjlab-Velocity-Flat-Unitree-G1</code> có sẵn trong mjlab, env <code>envs/mjlab</code> (py3.13, sync đúng <code>uv.lock</code> của upstream).</li><li>Train PPO: 4096 env, 229 000 env-step/s, nghẽn ở mô phỏng (87%) chứ không ở PPO.</li><li>Viết <code>scripts/play_g1.py</code> để phát lại một chuỗi lệnh cố định và đo khả năng bám lệnh.</li></ul>
+    <h4>Quyết định</h4><ul><li>Logger tensorboard, không dùng WandB.</li><li>Tắt mọi random lệnh lúc play, để lệnh ghi vào trước <code>step()</code> không bị ghi đè.</li></ul>
+    <h4>Phát hiện</h4><ul><li><b>Cổng đầu tiên viết sai:</b> chỉ kiểm tra "không ngã", nên một policy đứng yên vẫn qua. Đã thêm kiểm tra bám vận tốc và quãng đường tối thiểu 7 m.</li><li><b>Policy không xoay được tại chỗ:</b> dưới vx ≈ 0.3 m/s thì gần như không quay (ωz đạt 0.01–0.08 so với lệnh 0.5). Đây là ràng buộc thật lên thiết kế adapter, và được giải quyết ở Bước 1.10.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Robot đi hết 1600 bước của 5 phase, tilt tối đa 3.5°, không ngã. Không đạt phase xoay tại chỗ (nguyên nhân đã giải thích ở trên).</p>
+    <h4>File</h4><p class="small"><code>scripts/train_locomotion.py</code>, <code>scripts/play_g1.py</code>, <code>configs/play_g1*.yaml</code>, <code>results/locomotion/</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.2</span><span class="tt">Layout văn phòng sinh bằng script, G1 đi trong đó<span class="ts">8 layout · hành lang 2 m · cửa 1 m</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Có 3–5 (cuối cùng là 8) văn phòng MuJoCo sinh tự động, và G1 đi được trong đó bằng policy của Bước 1.1.</p>
+    <h4>Đã làm</h4><ul><li><code>layouts/generate_layout.py</code>: 1 hành lang 14–18 m, 3–5 phòng 3–5 m, cửa 1 m, bàn và tủ. Xuất <code>office.xml</code>, <code>labels.json</code> (phòng, vật thể, hộp tường) và <code>map.png</code>.</li><li>Office là một entity cố định của mjlab, gắn chung scene với G1. Policy chạy trong đúng stack đã train nó.</li><li>Lái thử bằng waypoint follower.</li></ul>
+    <h4>Quyết định</h4><ul><li>Dựng scene trong mjlab, không dùng MuJoCo thuần, để không phải khớp tay observation 111/160 chiều, thứ tự 29 khớp và hệ số PD.</li><li>Bỏ event <code>randomize_terrain</code>; tăng <code>njmax</code> lên 3000 vì có thêm 22–31 geom.</li></ul>
+    <h4>Phát hiện</h4><ul><li><b>Cổng bằng số cho qua một video rỗng:</b> camera mặc định nằm bên trong tường. Đã thêm kiểm tra độ lệch chuẩn của pixel.</li><li><b>Ảnh có nội dung chưa chắc có robot:</b> tường cao 2.5 m che robot ở góc nhìn thấp. Đã thêm kiểm tra hình học tia camera→robot và đặt elevation −68°.</li><li>Phòng ban đầu dồn về một đầu hành lang; đã sửa bằng cách rải phần dư.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Layout compile được, hành lang thông suốt ≥ 1.8 m, robot nhìn thấy được trong video.</p>
+    <h4>File</h4><p class="small"><code>layouts/generate_layout.py</code>, <code>configs/layout_office.yaml</code>, <code>layouts/generated/office_seed*/</code>, <code>scripts/drive_g1_in_office.py</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.3</span><span class="tt">Camera egocentric RGB-D<span class="ts">gắn torso · đối chiếu depth bằng mj_ray</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Camera đầu robot cho ra RGB và depth đúng hình học.</p>
+    <h4>Đã làm</h4><ul><li>Thêm camera qua <code>EntityCfg.cameras</code>, không sửa XML gốc của G1.</li><li>Đối chiếu depth của renderer với <code>mujoco.mj_ray</code> trên model đã compile.</li></ul>
+    <h4>Quyết định</h4><ul><li>Quaternion camera dựng bằng <code>mju_mat2Quat</code> (camera MuJoCo nhìn theo −z), không quy đổi tay.</li><li>Thêm đèn chiếu xiên; đèn chiếu thẳng xuống không làm sáng được tường đứng.</li></ul>
+    <h4>Phát hiện</h4><ul><li>G1 của mjlab không có body đầu, nên camera gắn lên thân và nghiêng +3–4° theo dáng đi.</li><li>Ray-cast tự viết trên danh sách hộp là sai công cụ: tia lọt qua khe cửa, và danh sách không có sàn.</li><li>Cảnh không có trần, phần trên ảnh là nền đen. Đây là một khoảng cách miền đã biết.</li><li>Pixel ở mặt phẳng cắt xa là "không có tín hiệu", không phải giá trị sai; cổng đã được tách làm hai.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Depth khớp mj_ray (sai số tối đa 0.26 m ở góc rất xiên).</p>
+    <h4>File</h4><p class="small"><code>scripts/dump_frames.py</code>, <code>configs/camera_g1.yaml</code>, <code>results/step1_3_camera/</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.4</span><span class="tt">Episode và tập test đóng băng<span class="ts">occupancy từ model compile · A* · SHA256</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Có tập episode với ground truth từ hình học (không từ model), chia theo layout và đóng băng.</p>
+    <h4>Đã làm</h4><ul><li><code>episodes/generate_episodes.py</code>: lưới occupancy dựng từ model MuJoCo đã compile (0.05 m, phình 0.35 m), A* 8 hướng chặn cắt góc chéo, lấy mẫu start/goal ở phòng khác nhau, độ dài 5–15 m, tortuosity ≥ 1.15.</li><li>Instruction nằm trong file riêng <code>instructions_test.yaml</code> để sửa tay mà không làm hỏng manifest.</li><li><code>scripts/verify_manifest.py</code>: benchmark từ chối chạy nếu SHA của tập test thay đổi.</li></ul>
+    <h4>Quyết định</h4><ul><li>Chia train/test theo layout, không theo episode.</li><li><i>Sửa ở Bước 1.11:</i> mở rộng lên 6 layout test × 7 = 41 episode; SPL dùng geodesic any-angle; đích dạng vật thể chỉ khi loại vật đó là duy nhất trong phòng; bán kính 2.0 m ghi thống nhất.</li></ul>
+    <h4>Phát hiện</h4><ul><li>Đối chứng âm cho <code>verify_manifest</code>: sửa đúng một chữ trong instruction thì hash đổi và script báo MISMATCH.</li><li>Quy tắc "chỉ dùng lại đích khi mọi ứng viên đã được dùng" bị kẹt vĩnh viễn nếu có một ứng viên không khả thi; đã đổi thành tối đa 2 lần mỗi đích.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Tập test hiện tại: 41 episode, <code>sha256 56f5973c…</code>, <code>FROZEN TEST SET: OK</code>.</p>
+    <h4>File</h4><p class="small"><code>episodes/generate_episodes.py</code>, <code>configs/episodes.yaml</code>, <code>episodes/manifest_test.jsonl</code>, <code>episodes/plots/</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.5</span><span class="tt">InternVLA-N1 (DualVLN)<span class="ts">env sẵn có · flash-attn 2.8.3 trên sm_120</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Xác nhận InternVLA-N1 chạy được trên Blackwell, và ghi lại hợp đồng I/O đọc từ mã nguồn.</p>
+    <h4>Đã làm</h4><ul><li>Env <code>stage1/envs/internnav-vln</code>: py3.10, torch 2.7.1+cu128, transformers 4.51.0; flash-attn 2.8.3 chạy trên sm_120.</li><li>Viết <a href="internvla_io.md">internvla_io.md</a>: đầu vào, đầu ra, đơn vị, nhịp gọi, có trích dẫn file:dòng.</li></ul>
+    <h4>Quyết định</h4><ul><li>Camera chỉnh theo VLN-CE (thực hiện ở Bước 1.7).</li></ul>
+    <h4>Phát hiện</h4><ul><li>Đơn vị depth không được kiểm tra ở đâu cả: nhánh Habitat chia cho 1000, nhánh realworld thì không. Sai đơn vị sẽ không báo lỗi.</li><li>Lịch sử frame là lấy mẫu trải đều (linspace), không phải cửa sổ trượt.</li><li><code>plan_step_gap</code> không có giá trị mặc định ở đâu trong repo.</li><li>Khoảng cách camera: HFOV 79° của model so với 106.3° của ta; cao 1.25 so với 1.14 m.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Model trả action hợp lệ trên frame thật.</p>
+    <h4>File</h4><p class="small"><code>src/g1_vln/stage1_benchmark/internvla_n1.py</code>, <code>adapters/backends/internvla.py</code>, <a href="internvla_io.md">docs/internvla_io.md</a></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.6</span><span class="tt">StreamVLN và model thứ ba (TIC-VLA)<span class="ts">tách khỏi Habitat · chỉ RGB</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Dựng StreamVLN trong env riêng; chọn và dựng model thứ ba.</p>
+    <h4>Đã làm</h4><ul><li>StreamVLN tách được hoàn toàn khỏi Habitat, có 3 bằng chứng độc lập; nó <b>chỉ dùng RGB</b> (upstream tự làm giả depth và pose).</li><li>Cài flash-attn 2.8.3 cho <code>streamvln-blackwell</code>, vì SDPA không hỗ trợ sliding window.</li><li>Model thứ ba là <b>TIC-VLA</b>: repo và checkpoint đều công khai. Lỗi segfault trước đây nằm ở Isaac Sim, mà ta không dùng.</li></ul>
+    <h4>Quyết định</h4><ul><li>Phương án thay thế đã xác minh tồn tại (NaVILA, Uni-NaVid) nhưng không cần dùng.</li></ul>
+    <h4>Phát hiện</h4><ul><li>Ngữ nghĩa action của StreamVLN và InternVLA trùng nhau, và do chính prompt phát biểu: 15° và 25 cm.</li><li>StreamVLN giữ KV cache, InternVLA thì không. StreamVLN phải được cho xem mọi frame theo nhịp action.</li><li>Sinh output hỏng bị quy thành STOP trong upstream (<code>action_seq=[0]</code>).</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Cả hai model suy luận được trên frame thật.</p>
+    <h4>File</h4><p class="small"><a href="streamvln_io.md">docs/streamvln_io.md</a>, <a href="ticvla_io.md">docs/ticvla_io.md</a>, <code>adapters/backends/{streamvln,ticvla}.py</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.7</span><span class="tt">Adapter cho từng model<span class="ts">policy server · pure pursuit · camera VLN-CE</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Mỗi model nhận ảnh egocentric và instruction, rồi xuất lệnh vận tốc cho G1.</p>
+    <h4>Đã làm</h4><ul><li>Kiến trúc server/client: mỗi model một server HTTP trong env riêng (<code>adapters/model_server.py</code>), giao thức chỉ dùng thư viện chuẩn và cú pháp py3.9.</li><li>Camera chung 640×480, HFOV 79°, cao 1.25 m, cộng camera cúi 30° cho InternVLA.</li><li>Lệnh rời rạc: tiến 25 cm, xoay 15° đóng vòng theo yaw đo được. Quỹ đạo: pure pursuit với lookahead 0.8 m.</li></ul>
+    <h4>Quyết định</h4><ul><li>Server trả output thô; việc đổi sang vận tốc nằm ở simulator, vì chỉ simulator biết tư thế robot.</li><li>Lịch sử do từng adapter tự giữ, không ép một đối tượng chung, vì mỗi model xử lý lịch sử một kiểu.</li><li>Nhịp gọi riêng: StreamVLN mỗi action, InternVLA ≥ 1 s, TIC-VLA mỗi 1 s.</li></ul>
+    <h4>Phát hiện</h4><ul><li>Ghi <code>pose_range</code> sau khi dựng env thì không có tác dụng, nên mọi episode xuất phát ở gốc toạ độ.</li><li>Ngưỡng khởi phát dáng đi từ trạng thái đứng là 0.40 m/s; bộ điều khiển tỉ lệ có "dải chết" khiến robot đứng im 6 s.</li><li>Bám waypoint rời rạc làm robot lượn vòng mãi; đã đổi sang pure pursuit. Lookahead 1.2 m thì cắt góc và đâm khung cửa; 0.8 m thì đạt 5/5.</li><li>TIC-VLA dò chữ "stop" trong văn bản nên dừng ngay ở bước 0.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Smoke test: cả ba model chạy, không lỗi adapter, robot di chuyển, có video và latency.</p>
+    <h4>File</h4><p class="small"><code>adapters/{base,client,oracle,protocol,model_server}.py</code>, <code>configs/adapters.yaml</code>, <code>scripts/smoke_test_adapter.py</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.8</span><span class="tt">Benchmark và chỉ số<span class="ts">oracle · checkpoint chọn trên train · bootstrap CI</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Chạy mỗi model trên cùng các episode, đo SR, SPL, NE, va chạm, ngã, số bước và độ trễ.</p>
+    <h4>Đã làm</h4><ul><li><code>benchmark/runner.py</code>: một chỗ duy nhất định nghĩa chỉ số, áp dụng như nhau cho mọi policy.</li><li><code>benchmark/select_locomotion.py</code>: chọn checkpoint đi bộ theo (SR, SPL, −va chạm, −NE) của oracle trên tập train.</li><li><code>benchmark/aggregate.py</code>: bảng tổng hợp có khoảng tin cậy bootstrap.</li></ul>
+    <h4>Quyết định</h4><ul><li>Thành công phải là <i>tự báo STOP</i> trong 2 m.</li><li>Va chạm là proxy, và được ghi rõ là proxy.</li></ul>
+    <h4>Phát hiện</h4><ul><li>Chất lượng policy đi bộ không tăng đơn điệu theo iteration (SR của oracle: 100% → 17% → 100%).</li><li>Rút max_steps xuống 2000 tạo ra 2 thất bại giả cho oracle.</li><li>Server mồ côi trả lời thay server mới; đã thêm token ngẫu nhiên.</li><li>Mô phỏng 1 env là latency-bound; với model thì nghẽn ở inference, nên phải chia shard.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Oracle đạt 100% trên bộ 10 episode ban đầu, xác nhận tầng robot hoạt động.</p>
+    <h4>File</h4><p class="small"><code>benchmark/{runner,run_benchmark,aggregate,select_locomotion}.py</code>, <code>benchmark/run_all_sharded.sh</code>, <code>configs/benchmark.yaml</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.9</span><span class="tt">Phân loại lỗi<span class="ts">nhãn tự động + 2 cột cần xem video</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Phân loại thất bại theo: không hiểu instruction, nhận thức sai, lệch quỹ đạo, kẹt, ngã.</p>
+    <h4>Đã làm</h4><ul><li><code>benchmark/classify_failures.py</code>: nhãn tự động theo thứ tự ưu tiên vật lý: ngã → tới đích mà không dừng → kẹt → va chạm nhiều → lệch tuyến (>2.5 m) → dừng sai → hết giờ.</li><li><code>results/failure_labels.csv</code>: mỗi thất bại một dòng, nhãn tự động đã điền sẵn, cùng hai cột để người xem video điền.</li></ul>
+    <h4>Quyết định</h4><ul><li>"Không hiểu instruction" và "nhận thức sai" không quyết định được từ số đo, nên phải xem video.</li></ul>
+    <h4>Phát hiện</h4><ul><li>Nhãn <code>reached_not_stopped</code> được thêm ở Bước 1.11, vì trước đó loại lỗi này bị ẩn dưới kẹt hoặc hết giờ.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Mọi thất bại đều có nhãn; tổng số khớp với số episode thất bại.</p>
+    <h4>File</h4><p class="small"><code>benchmark/classify_failures.py</code>, <code>results/failure_labels.csv</code>, <code>results/failure_taxonomy.md</code>, <code>scripts/make_review.py</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.10</span><span class="tt">Train lại policy đi bộ để xoay tại chỗ<span class="ts">task spin · độ trôi giảm 10–26 lần</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Loại bỏ độ trôi 0.16 m mỗi lần xoay 15° do phải xoay bằng cung tròn. Model tưởng robot xoay tại chỗ, nên mọi mét trôi là sai số mà model không thấy được.</p>
+    <h4>Đã làm</h4><ul><li>Task mới <code>VlnG1-Velocity-Flat-Unitree-G1-Spin</code> (<code>src/g1_vln/stage1_benchmark/spin_task.py</code>): khoảng 25% env nhận lệnh xoay tại chỗ (đo được 27.2%, |ωz| trung bình 0.40).</li><li>Spin check: đo độ trôi theo từng phase lệnh.</li><li>Chọn checkpoint trên tập train: iteration 5000 đạt SR 100% với oracle; bản cuối 7999 chỉ đạt 17%.</li></ul>
+    <h4>Quyết định</h4><ul><li>Tiêu chí đúng là "xoay được mà không trôi", không phải "bám đúng tốc độ góc", vì adapter đóng vòng theo yaw đo được.</li><li>Tách hai tham số: <code>turn_vx_discrete</code> cho lệnh xoay của model, và <code>turn_min_vx = 0.30</code> cho bộ bám đường. Ở vx = 0, oracle không hội tụ được trong 0.9 m cuối.</li></ul>
+    <h4>Phát hiện</h4><ul><li>Độ trôi mỗi 15°: 0.006–0.015 m ở vx = 0, so với 0.157 m khi xoay bằng cung tròn.</li><li>Xoay chậm (0.18 rad/s so với 0.5 lệnh), nhưng điều đó chỉ làm lâu hơn, không làm sai.</li><li><code>select_locomotion.py</code> từng hard-code tên experiment, nên đã quét nhầm checkpoint của policy cũ.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>Oracle trên tập train: iteration 5000 đạt SR 100%, SPL 1.000; checkpoint này được ghim cho mọi lượt chạy.</p>
+    <h4>File</h4><p class="small"><code>src/g1_vln/stage1_benchmark/spin_task.py</code>, <code>configs/play_g1_spin_check.yaml</code>, <code>results/locomotion/g1_velocity_spin/</code></p>
+  </div></details>
+  <details class="step"><summary><span class="no">1.11</span><span class="tt">Sửa adapter/chỉ số, mở rộng tập test, chạy lượt chính thức<span class="ts">41 episode · 3 lỗi "kẹt giả" · TIC-VLA theo upstream</span></span></summary>
+  <div class="body">
+    <h4>Mục tiêu</h4><p>Đưa benchmark tới mức tin cậy để làm mốc "trước fine-tune": đủ 30–50 episode, chỉ số đúng, không còn lỗi pipeline.</p>
+    <h4>Đã làm</h4><ul><li>Tập test: 6 layout × 7 = 41 episode; SPL theo geodesic; đích vật thể không mơ hồ.</li><li>TIC-VLA viết lại theo driver vòng lặp đóng của upstream (<code>spot_test_ticvla.py</code>): action-expert, 4 ảnh cách 3 s, lịch sử dịch chuyển thật 1 Hz, <code>legged robot</code>, sentinel <code>-100</code>.</li><li>InternVLA chỉ được hỏi lại khi đã làm xong chuỗi lệnh xoay; lệnh xoay nhích tới 0.1 m/s và có giới hạn 4 s.</li><li>Bộ phát hiện kẹt cộng dồn |Δyaw| mỗi 0.2 s.</li><li>Quy trình mới: smoke 6 episode (1 mỗi layout) → xem số và video → mới chạy full.</li></ul>
+    <h4>Quyết định</h4><ul><li>Tinh chỉnh adapter chỉ trên tập train, và dừng khi hết lý do dựa trên upstream.</li><li>Chạy song song có tính VRAM: chừa ít nhất 10 GB, <code>--skip-done</code> để chạy tiếp.</li></ul>
+    <h4>Phát hiện</h4><ul><li>Ba lỗi đều làm robot trông như "kẹt" dù thật ra không phải (xem <a href="#loi">Lỗi điển hình</a>).</li><li>Ảnh quỹ đạo cho thấy InternVLA kết thúc cách điểm xuất phát dưới 1 m trong 17/41 episode. Đây là câu hỏi mở.</li></ul>
+    <h4>Cổng kiểm tra &amp; bằng chứng</h4><p>41/41 episode × 4 policy, 0 episode <code>error</code>, oracle 40/41.</p>
+    <h4>File</h4><p class="small"><code>results/step1_8_benchmark/</code>, <code>results/summary.md</code>, <code>results/failure_labels.csv</code>, <code>results/review.html</code></p>
+  </div></details>
+</section>
+
+<!-- ============================================================ -->
+<section id="model">
+  <h2>Ba model</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Model</th><th>Đầu vào</th><th>Đầu ra</th><th>Nhịp gọi trong benchmark</th><th class="num">Latency</th><th class="num">VRAM/bản</th></tr></thead>
+    <tbody>
+      <tr><td><b>InternVLA-N1</b> DualVLN</td><td>RGB + depth + ảnh cúi 30°, instruction, lịch sử frame lấy mẫu trải đều</td><td>lệnh rời rạc (← → ↑ STOP) hoặc pixel goal → quỹ đạo S1</td><td>≥ 1 s, và chỉ sau khi đã làm xong chuỗi lệnh xoay trước</td><td class="num">0.93 s</td><td class="num">~21 GB</td></tr>
+      <tr><td><b>StreamVLN</b></td><td>RGB (depth/pose bị upstream bỏ qua), KV cache, reset mỗi 32 action</td><td>lệnh rời rạc: ↑ 25 cm, ←/→ 15°, STOP</td><td>khi hàng đợi lệnh rỗng (đếm theo action, không theo bước sim)</td><td class="num">0.10 s</td><td class="num">~18 GB, KV tăng dần</td></tr>
+      <tr><td><b>TIC-VLA</b></td><td>tối đa 4 ảnh cách 3 s, dịch chuyển thật mỗi 1 s, trạng thái robot, <code>robot_type="legged robot"</code></td><td>văn bản (3 waypoint 3/6/9 s) + tensor action-expert 30×(dx, dy)</td><td>mỗi 1 s mô phỏng; lái theo action-expert</td><td class="num">2.55 s</td><td class="num">5 → 27 GB</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Mô phỏng chạy đồng bộ: simulator chờ model trả lời. Vì thế latency làm chậm thời gian chạy thật, không làm thay đổi kết quả. Latency vẫn được báo cáo để dùng khi triển khai lên robot thật.</p>
+</section>
+
+<!-- ============================================================ -->
+<section id="dulieu">
+  <h2>Dữ liệu: layout, episode, quan sát</h2>
+  <div class="grid g3">
+    <div class="stat"><div class="k">Layout</div><div class="v">8</div><div class="d">seed 0–1 train · seed 2–7 test (giữ riêng)</div></div>
+    <div class="stat"><div class="k">Episode test</div><div class="v">41</div><div class="d">6 layout × 7 (seed4 chỉ có 6 cặp hợp lệ)</div></div>
+    <div class="stat"><div class="k">Geodesic</div><div class="v">5.0–13.7 m</div><div class="d">trung bình 8.9 m · tortuosity 1.17–2.37</div></div>
+  </div>
+  <div class="grid g2">
+    <figure><img src="assets/stage1/layout_seed6.jpg" alt="Bản đồ layout văn phòng office_seed6: hành lang thẳng, các phòng hai bên, bàn và tủ"><figcaption>Layout <code>office_seed6</code>: một hành lang 2 m, các phòng 3–5 m có cửa 1 m, nội thất gồm bàn và tủ. Lưới occupancy được dựng từ model MuJoCo đã compile, nên không thể lệch khỏi thứ simulator thật sự nạp.</figcaption></figure>
+    <figure><img src="assets/stage1/episodes_seed3.jpg" alt="Bảy tuyến A* trên office_seed3, mỗi tuyến một màu, điểm xuất phát tròn, đích hình sao"><figcaption>7 episode test trên <code>office_seed3</code>. Tuyến tham chiếu là A* trên lưới 0.05 m, phình 0.35 m. Loại bỏ các cặp gần như đường thẳng (tortuosity &lt; 1.15). Mỗi đích được dùng tối đa 2 lần.</figcaption></figure>
+  </div>
+  <h3>Một episode trông như thế nào</h3>
+  <pre><code>{"episode_id": "office_seed3_ep2", "layout_id": "office_seed3", "split": "test",
+ "start": {"position_xy": [8.25, -3.155], "yaw_rad": 1.456, "room": "reception"},
+ "goal":  {"position_xy": [3.0, 2.595], "success_radius_m": 2.0,
+           "target_kind": "object", "target_name": "room_0_desk_0",
+           "target_room": "storage_room", "target_object_type": "desk"},
+ "reference_path": {"waypoints_xy": [/* 13 điểm */], "optimal_length_m": 10.21,
+                    "geodesic_length_m": 9.13, "tortuosity": 1.31},
+ "instruction": "Leave the reception, follow the corridor, then go into the storage room
+                 and stop next to the desk."}</code></pre>
+  <p class="small">Instruction hiện vẫn sinh từ template (0/41 câu đã sửa tay). Đích dạng vật thể chỉ được chọn khi loại vật đó là duy nhất trong phòng; nếu không, "stop next to the desk" sẽ mơ hồ khi phòng có hai bàn cách nhau hơn bán kính thành công.</p>
+  <h3>Quan sát của model</h3>
+  <figure><img src="assets/stage1/ego_strip.jpg" alt="Bốn frame camera đầu của robot dọc một hành lang"><figcaption>Camera đầu của G1, 640×480, HFOV 79°, cao 1.25 m, mỗi frame cách nhau 1.6 s. Cảnh không có trần, nên phần phía trên là nền đen; đây là một khoảng cách miền đã biết so với ảnh quét Matterport mà các model được train.</figcaption></figure>
+</section>
+
+<!-- ============================================================ -->
+<section id="chay">
+  <h2>Cách chạy</h2>
+  <p>Mọi lệnh chạy từ gốc repo. Mỗi script nhận <code>--seed</code> và config YAML, ghi <code>provenance.json</code> và <code>config.used.yaml</code> cạnh kết quả.</p>
+<pre><code># 1. layout và episode (CPU)
+envs/vln-base/bin/python layouts/generate_layout.py --config configs/layout_office.yaml
+envs/vln-base/bin/python episodes/generate_episodes.py --config configs/episodes.yaml --seed 0 --freeze
+envs/vln-base/bin/python scripts/verify_manifest.py --config configs/episodes.yaml \
+    --manifest episodes/manifest_test.jsonl            # phải in "FROZEN TEST SET: OK"
+
+# 2. chọn checkpoint đi bộ trên TẬP TRAIN, ghim vào configs/benchmark.yaml
+envs/mjlab/bin/python benchmark/select_locomotion.py --every 1000 --episodes 6
+
+# 3. smoke 3–6 episode TRƯỚC khi chạy full (luôn luôn)
+envs/mjlab/bin/python scripts/smoke_test_adapter.py --models internvla streamvln ticvla \
+    --manifest episodes/manifest_train.jsonl --episodes 4 --seed 0
+
+# 4. benchmark: N bản model mỗi loại, chia episode round-robin, chạy tiếp từ chỗ dừng
+benchmark/run_all_sharded.sh /tmp/logs 0 oracle=4 internvla=2 ticvla=3
+benchmark/run_all_sharded.sh /tmp/logs 0 streamvln=3
+
+# 5. tổng hợp, phân loại lỗi, trang xem video
+envs/vln-base/bin/python benchmark/aggregate.py          # → results/summary.md
+envs/vln-base/bin/python benchmark/classify_failures.py  # → results/failure_labels.csv
+envs/vln-base/bin/python scripts/make_review.py          # → results/review.html</code></pre>
+  <div class="callout warn"><b>Ngân sách GPU (đã đo):</b> InternVLA khoảng 21 GB, StreamVLN khoảng 18 GB và tăng dần theo KV cache, TIC-VLA từ 5 GB lên tới 27 GB theo thời gian, mỗi tiến trình sim khoảng 1.7 GB. Luôn chừa ít nhất 10 GB. Nhồi tới 96/98 GB từng khiến StreamVLN OOM giữa episode và ghi ra các kết quả <code>error</code> giả. Toàn bộ benchmark (4 policy × 41 episode) mất khoảng 45 phút khi chạy song song.</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="ketqua">
+  <h2>Kết quả</h2>
+  <p class="muted">41 episode, 6 layout giữ riêng, cùng checkpoint đi bộ. Trong ngoặc là khoảng tin cậy bootstrap 95% (10 000 lần lấy mẫu lại).</p>
+
+  <div class="grid g2">
+    <div class="chart" role="figure" aria-labelledby="c-sr">
+      <h4 id="c-sr">Tỉ lệ thành công (SR)</h4>
+      <p class="sub">Phải tự báo STOP trong bán kính 2 m. Thanh xám là oracle, mốc trên.</p>
+      <div class="hrow" title="oracle: SR 98% [93, 100] — 40/41"><span class="lab">oracle</span><div class="track"><div class="fill ref" style="width:98%"></div><div class="ci" style="left:93%;width:7%"></div></div><span class="val">98% [93–100]</span></div>
+      <div class="hrow" title="InternVLA: SR 2% [0, 7] — 1/41"><span class="lab">InternVLA</span><div class="track"><div class="fill" style="width:2%"></div><div class="ci" style="left:0%;width:7%"></div></div><span class="val">2% [0–7]</span></div>
+      <div class="hrow" title="StreamVLN: SR 5% [0, 12] — 2/41"><span class="lab">StreamVLN</span><div class="track"><div class="fill" style="width:5%"></div><div class="ci" style="left:0%;width:12%"></div></div><span class="val">5% [0–12]</span></div>
+      <div class="hrow" title="TIC-VLA: SR 0% — 0/41"><span class="lab">TIC-VLA</span><div class="track"><div class="fill" style="width:0%"></div></div><span class="val">0% [0–0]</span></div>
+      <div class="axis"><span></span><div class="ticks"><span>0%</span><span>50%</span><span>100%</span></div><span></span></div>
+    </div>
+    <div class="chart" role="figure" aria-labelledby="c-ne">
+      <h4 id="c-ne">Sai số điều hướng (NE, m)</h4>
+      <p class="sub">Khoảng cách từ điểm kết thúc tới đích; càng thấp càng tốt. Lúc xuất phát, robot cách đích trung bình 6.8 m.</p>
+      <div class="hrow" title="oracle: NE 0.76 m [0.70, 0.85]"><span class="lab">oracle</span><div class="track"><div class="fill ref" style="width:10.9%"></div><div class="ci" style="left:10%;width:2.1%"></div></div><span class="val">0.76 [0.70–0.85]</span></div>
+      <div class="hrow" title="InternVLA: NE 5.88 m [5.21, 6.54]"><span class="lab">InternVLA</span><div class="track"><div class="fill" style="width:84%"></div><div class="ci" style="left:74.4%;width:19%"></div></div><span class="val">5.88 [5.21–6.54]</span></div>
+      <div class="hrow" title="StreamVLN: NE 5.10 m [4.39, 5.85]"><span class="lab">StreamVLN</span><div class="track"><div class="fill" style="width:72.9%"></div><div class="ci" style="left:62.7%;width:20.9%"></div></div><span class="val">5.10 [4.39–5.85]</span></div>
+      <div class="hrow" title="TIC-VLA: NE 4.84 m [4.28, 5.43]"><span class="lab">TIC-VLA</span><div class="track"><div class="fill" style="width:69.1%"></div><div class="ci" style="left:61.1%;width:16.4%"></div></div><span class="val">4.84 [4.28–5.43]</span></div>
+      <div class="axis"><span></span><div class="ticks"><span>0</span><span>3.5</span><span>7 m</span></div><span></span></div>
+    </div>
+  </div>
+
+  <div class="tbl"><table>
+    <thead><tr><th>Policy</th><th class="num">SR</th><th class="num">SPL</th><th class="num">NE (m)</th><th class="num">Va chạm/ep</th><th class="num">Ngã</th><th class="num">Bước</th><th class="num">Inference</th><th>Kết thúc (stop / hết bước / kẹt)</th></tr></thead>
+    <tbody>
+      <tr><td><b>oracle</b></td><td class="num">98%</td><td class="num">0.976</td><td class="num">0.76</td><td class="num">1.1</td><td class="num">0%</td><td class="num">1243</td><td class="num">–</td><td>40 / 0 / 1</td></tr>
+      <tr><td>InternVLA-N1</td><td class="num">2%</td><td class="num">0.024</td><td class="num">5.88</td><td class="num">1.0</td><td class="num">0%</td><td class="num">2203</td><td class="num">0.93 s</td><td>19 / 16 / 6</td></tr>
+      <tr><td>StreamVLN</td><td class="num">5%</td><td class="num">0.049</td><td class="num">5.10</td><td class="num">2.3</td><td class="num">0%</td><td class="num">2135</td><td class="num">0.10 s</td><td>26 / 12 / 3</td></tr>
+      <tr><td>TIC-VLA</td><td class="num">0%</td><td class="num">0.000</td><td class="num">4.84</td><td class="num">2.4</td><td class="num">0%</td><td class="num">1006</td><td class="num">2.55 s</td><td>24 / 2 / 15</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Va chạm là một <i>proxy</i>: số lần thân robot đi vào vùng cách tường hoặc nội thất dưới 0.25 m. Đếm tiếp xúc thật bị nhiễu vì bàn chân chạm sàn ở mọi bước. Bảng đầy đủ theo từng episode: <a href="../results/summary.md">results/summary.md</a>.</p>
+
+  <div class="chart" role="figure" aria-labelledby="c-tax">
+    <h4 id="c-tax">Phân loại lỗi tự động: các episode thất bại</h4>
+    <p class="sub">Mỗi thất bại nhận một nhãn, theo thứ tự ưu tiên: ngã → tới đích mà không dừng → kẹt → va chạm nhiều → lệch tuyến → dừng sai → hết giờ.</p>
+    <div class="legend">
+      <span><i class="c1"></i>dừng sai chỗ</span><span><i class="c2"></i>hết giờ</span><span><i class="c3"></i>kẹt</span>
+      <span><i class="c4"></i>va chạm nhiều (≥3)</span><span><i class="c5"></i>lệch tuyến (&gt;2.5 m)</span><span><i class="c6"></i>tới đích, không dừng</span>
+    </div>
+    <div class="hrow"><span class="lab">InternVLA</span><div class="stack" aria-label="InternVLA: dừng sai 12, hết giờ 14, kẹt 6, va chạm 3, lệch tuyến 4, tới đích không dừng 1">
+      <span class="c1" style="flex:12" title="dừng sai chỗ: 12"></span><span class="c2" style="flex:14" title="hết giờ: 14"></span><span class="c3" style="flex:6" title="kẹt: 6"></span><span class="c4" style="flex:3" title="va chạm nhiều: 3"></span><span class="c5" style="flex:4" title="lệch tuyến: 4"></span><span class="c6" style="flex:1" title="tới đích, không dừng: 1"></span></div><span class="val">40 thất bại</span></div>
+    <div class="hrow"><span class="lab">StreamVLN</span><div class="stack" aria-label="StreamVLN: dừng sai 12, hết giờ 5, kẹt 3, va chạm 11, lệch tuyến 7, tới đích không dừng 1">
+      <span class="c1" style="flex:12" title="dừng sai chỗ: 12"></span><span class="c2" style="flex:5" title="hết giờ: 5"></span><span class="c3" style="flex:3" title="kẹt: 3"></span><span class="c4" style="flex:11" title="va chạm nhiều: 11"></span><span class="c5" style="flex:7" title="lệch tuyến: 7"></span><span class="c6" style="flex:1" title="tới đích, không dừng: 1"></span></div><span class="val">39 thất bại</span></div>
+    <div class="hrow"><span class="lab">TIC-VLA</span><div class="stack" aria-label="TIC-VLA: dừng sai 18, kẹt 15, va chạm 8">
+      <span class="c1" style="flex:18" title="dừng sai chỗ: 18"></span><span class="c3" style="flex:15" title="kẹt: 15"></span><span class="c4" style="flex:8" title="va chạm nhiều: 8"></span></div><span class="val">41 thất bại</span></div>
+    <div class="tbl" style="margin-bottom:0"><table>
+      <thead><tr><th>Model</th><th class="num">dừng sai</th><th class="num">hết giờ</th><th class="num">kẹt</th><th class="num">va chạm</th><th class="num">lệch tuyến</th><th class="num">tới đích, không dừng</th></tr></thead>
+      <tbody>
+        <tr><td>InternVLA</td><td class="num">12</td><td class="num">14</td><td class="num">6</td><td class="num">3</td><td class="num">4</td><td class="num">1</td></tr>
+        <tr><td>StreamVLN</td><td class="num">12</td><td class="num">5</td><td class="num">3</td><td class="num">11</td><td class="num">7</td><td class="num">1</td></tr>
+        <tr><td>TIC-VLA</td><td class="num">18</td><td class="num">0</td><td class="num">15</td><td class="num">8</td><td class="num">0</td><td class="num">0</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <figure><img src="assets/stage1/bench_seed3_ep2.jpg" alt="Bốn ảnh nhìn từ trên xuống ở cuối episode office_seed3_ep2, mỗi ảnh một policy"><figcaption>Cùng một episode (<code>office_seed3_ep2</code>: "…go into the storage room and stop next to the desk"), frame cuối của mỗi policy. Oracle dừng cạnh bàn trong storage room (NE 0.8 m). StreamVLN ra hành lang, đi quá về phía đông rồi quay lại, hết bước khi còn cách 3.7 m. InternVLA quanh quẩn trong phòng xuất phát (reception) tới hết bước. TIC-VLA đi một vòng nhỏ trong reception rồi tự dừng (NE 7.4 m). Camera bám theo robot, nên ảnh tĩnh này dễ gây hiểu nhầm; xem quỹ đạo ở mục <a href="#video">Video &amp; quỹ đạo</a>. Video của cả 41 episode, 4 policy đặt cạnh nhau: <a href="../results/review.html">results/review.html</a>.</figcaption></figure>
+</section>
+
+
+<!-- ============================================================ -->
+<section id="video">
+  <h2>Video &amp; quỹ đạo từng episode</h2>
+  <p>Chọn một episode để xem <b>video gốc của 4 policy</b> (camera nhìn từ trên xuống, bám theo robot) và <b>quỹ đạo</b> của cả 4 vẽ chồng trên bản đồ: nét đứt là tuyến A* tham chiếu, vòng vàng là bán kính thành công 2 m, chấm tròn là điểm kết thúc.</p>
+  <div class="card" style="padding:14px 16px">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px">
+      <label for="ep-sel" class="small">Episode</label>
+      <select id="ep-sel" style="font:inherit;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--text);max-width:100%"></select>
+      <button id="ep-prev" class="pill" style="cursor:pointer">← trước</button><button id="ep-next" class="pill" style="cursor:pointer">sau →</button>
+      <button id="ep-play" class="pill" style="cursor:pointer">▶ phát cả 4</button>
+    </div>
+    <p id="ep-instr" class="muted" style="margin:0 0 10px"></p>
+    <div class="grid g4" id="ep-videos"></div>
+    <figure style="margin-top:14px"><img id="ep-traj" alt="Quỹ đạo của 4 policy trên bản đồ layout"><figcaption>Quỹ đạo: <span style="color:#8a8984">■</span> oracle · <span style="color:var(--s1)">■</span> InternVLA · <span style="color:var(--s2)">■</span> StreamVLN · <span style="color:var(--s3)">■</span> TIC-VLA.</figcaption></figure>
+    <p class="small" style="margin:6px 0 0">Video (mp4, ~360 MB) nằm trong <code>results/step1_8_benchmark/&lt;model&gt;/videos/</code> và bị <code>.gitignore</code>, nên chỉ phát được trên máy đã chạy benchmark. Ảnh quỹ đạo nằm trong <code>docs/assets/stage1/traj/</code> và luôn xem được.</p>
+  </div>
+</section>
+<script id="ep-data" type="application/json">[{"id": "office_seed2_ep0", "instruction": "Walk along the corridor, then go into the manager office and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.79, "col": 0, "steps": 587}, "internvla": {"success": false, "term": "stuck", "ne": 4.13, "col": 3, "steps": 1400}, "streamvln": {"success": false, "term": "stop", "ne": 4.5, "col": 2, "steps": 1152}, "ticvla": {"success": false, "term": "stop", "ne": 3.39, "col": 8, "steps": 1051}}}, {"id": "office_seed2_ep1", "instruction": "Leave the kitchen, follow the corridor, then go to the reception and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.77, "col": 0, "steps": 1318}, "internvla": {"success": false, "term": "max_steps", "ne": 6.55, "col": 0, "steps": 3000}, "streamvln": {"success": false, "term": "stop", "ne": 7.12, "col": 2, "steps": 2012}, "ticvla": {"success": false, "term": "stuck", "ne": 7.2, "col": 2, "steps": 1330}}}, {"id": "office_seed2_ep2", "instruction": "Walk along the corridor, then go to the reception and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.77, "col": 1, "steps": 934}, "internvla": {"success": false, "term": "stop", "ne": 4.72, "col": 0, "steps": 1096}, "streamvln": {"success": false, "term": "stop", "ne": 5.68, "col": 1, "steps": 2410}, "ticvla": {"success": false, "term": "stop", "ne": 4.57, "col": 0, "steps": 601}}}, {"id": "office_seed2_ep3", "instruction": "Walk along the corridor, then go to the manager office and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.78, "col": 0, "steps": 600}, "internvla": {"success": false, "term": "max_steps", "ne": 3.11, "col": 2, "steps": 3000}, "streamvln": {"success": false, "term": "stop", "ne": 2.43, "col": 8, "steps": 2857}, "ticvla": {"success": false, "term": "stop", "ne": 3.31, "col": 0, "steps": 401}}}, {"id": "office_seed2_ep4", "instruction": "Walk along the corridor, then go into the manager office and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.76, "col": 0, "steps": 910}, "internvla": {"success": false, "term": "max_steps", "ne": 5.31, "col": 2, "steps": 3000}, "streamvln": {"success": false, "term": "stop", "ne": 2.25, "col": 2, "steps": 961}, "ticvla": {"success": false, "term": "stop", "ne": 3.93, "col": 0, "steps": 651}}}, {"id": "office_seed2_ep5", "instruction": "Walk along the corridor, then go to the manager office and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.8, "col": 0, "steps": 1008}, "internvla": {"success": false, "term": "stop", "ne": 6.3, "col": 1, "steps": 1478}, "streamvln": {"success": false, "term": "stop", "ne": 10.26, "col": 1, "steps": 1407}, "ticvla": {"success": false, "term": "stop", "ne": 4.38, "col": 0, "steps": 551}}}, {"id": "office_seed2_ep6", "instruction": "Leave the manager office, follow the corridor, then go to the kitchen and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.79, "col": 3, "steps": 1039}, "internvla": {"success": false, "term": "stop", "ne": 7.2, "col": 0, "steps": 1132}, "streamvln": {"success": true, "term": "stop", "ne": 1.66, "col": 3, "steps": 2061}, "ticvla": {"success": false, "term": "stop", "ne": 5.53, "col": 0, "steps": 751}}}, {"id": "office_seed3_ep0", "instruction": "Walk along the corridor, then go to the reception and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.74, "col": 0, "steps": 992}, "internvla": {"success": false, "term": "stop", "ne": 5.52, "col": 0, "steps": 1457}, "streamvln": {"success": false, "term": "stop", "ne": 5.94, "col": 0, "steps": 1317}, "ticvla": {"success": false, "term": "stop", "ne": 3.9, "col": 5, "steps": 801}}}, {"id": "office_seed3_ep1", "instruction": "Leave the reception, follow the corridor, then go to the storage room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.7, "col": 0, "steps": 1220}, "internvla": {"success": false, "term": "stop", "ne": 8.01, "col": 0, "steps": 947}, "streamvln": {"success": false, "term": "stop", "ne": 8.91, "col": 3, "steps": 2635}, "ticvla": {"success": false, "term": "stop", "ne": 6.95, "col": 0, "steps": 851}}}, {"id": "office_seed3_ep2", "instruction": "Leave the reception, follow the corridor, then go into the storage room and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.8, "col": 0, "steps": 1371}, "internvla": {"success": false, "term": "max_steps", "ne": 7.89, "col": 0, "steps": 3000}, "streamvln": {"success": false, "term": "max_steps", "ne": 3.66, "col": 2, "steps": 3000}, "ticvla": {"success": false, "term": "stop", "ne": 7.4, "col": 0, "steps": 751}}}, {"id": "office_seed3_ep3", "instruction": "Walk along the corridor, then go to the meeting room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.8, "col": 1, "steps": 1153}, "internvla": {"success": false, "term": "stuck", "ne": 6.65, "col": 2, "steps": 2100}, "streamvln": {"success": false, "term": "stop", "ne": 6.53, "col": 4, "steps": 1738}, "ticvla": {"success": false, "term": "stop", "ne": 2.98, "col": 2, "steps": 651}}}, {"id": "office_seed3_ep4", "instruction": "Leave the reception, follow the corridor, then go to the storage room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.7, "col": 0, "steps": 1381}, "internvla": {"success": false, "term": "stop", "ne": 5.01, "col": 3, "steps": 1336}, "streamvln": {"success": false, "term": "stop", "ne": 5.52, "col": 2, "steps": 934}, "ticvla": {"success": false, "term": "stop", "ne": 4.23, "col": 2, "steps": 951}}}, {"id": "office_seed3_ep5", "instruction": "Walk along the corridor, then go to the meeting room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.79, "col": 2, "steps": 1592}, "internvla": {"success": false, "term": "stuck", "ne": 6.68, "col": 1, "steps": 2650}, "streamvln": {"success": false, "term": "stop", "ne": 3.14, "col": 1, "steps": 1260}, "ticvla": {"success": false, "term": "stop", "ne": 2.87, "col": 0, "steps": 951}}}, {"id": "office_seed3_ep6", "instruction": "Leave the reception, follow the corridor, then go into the storage room and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.79, "col": 2, "steps": 1234}, "internvla": {"success": false, "term": "stop", "ne": 11.66, "col": 0, "steps": 1971}, "streamvln": {"success": false, "term": "stop", "ne": 12.07, "col": 0, "steps": 2935}, "ticvla": {"success": false, "term": "stuck", "ne": 6.62, "col": 1, "steps": 950}}}, {"id": "office_seed4_ep0", "instruction": "Walk along the corridor, then go into the lounge and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.61, "col": 0, "steps": 1004}, "internvla": {"success": false, "term": "stop", "ne": 5.1, "col": 2, "steps": 1301}, "streamvln": {"success": false, "term": "stop", "ne": 5.01, "col": 1, "steps": 1599}, "ticvla": {"success": false, "term": "stop", "ne": 2.17, "col": 6, "steps": 901}}}, {"id": "office_seed4_ep1", "instruction": "Walk along the corridor, then go into the lounge and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.61, "col": 0, "steps": 1088}, "internvla": {"success": false, "term": "max_steps", "ne": 7.19, "col": 0, "steps": 3000}, "streamvln": {"success": false, "term": "stop", "ne": 5.14, "col": 7, "steps": 1866}, "ticvla": {"success": false, "term": "stop", "ne": 3.63, "col": 6, "steps": 951}}}, {"id": "office_seed4_ep2", "instruction": "Walk along the corridor, then go to the reception and stop inside it.", "m": {"oracle": {"success": false, "term": "stuck", "ne": 2.33, "col": 2, "steps": 1180}, "internvla": {"success": false, "term": "stop", "ne": 2.19, "col": 1, "steps": 2840}, "streamvln": {"success": false, "term": "max_steps", "ne": 8.29, "col": 3, "steps": 3000}, "ticvla": {"success": false, "term": "stop", "ne": 3.53, "col": 0, "steps": 501}}}, {"id": "office_seed4_ep3", "instruction": "Walk along the corridor, then go to the reception and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.62, "col": 3, "steps": 1721}, "internvla": {"success": false, "term": "stop", "ne": 5.25, "col": 4, "steps": 1656}, "streamvln": {"success": false, "term": "max_steps", "ne": 2.37, "col": 2, "steps": 3000}, "ticvla": {"success": false, "term": "stop", "ne": 3.01, "col": 0, "steps": 851}}}, {"id": "office_seed4_ep4", "instruction": "Leave the reception, follow the corridor, then go to the lounge and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.61, "col": 4, "steps": 1584}, "internvla": {"success": false, "term": "max_steps", "ne": 6.64, "col": 1, "steps": 3000}, "streamvln": {"success": false, "term": "max_steps", "ne": 6.62, "col": 7, "steps": 3000}, "ticvla": {"success": false, "term": "stuck", "ne": 6.64, "col": 5, "steps": 1210}}}, {"id": "office_seed4_ep5", "instruction": "Leave the reception, follow the corridor, then go to the lounge and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.61, "col": 0, "steps": 1472}, "internvla": {"success": false, "term": "stuck", "ne": 6.98, "col": 0, "steps": 1760}, "streamvln": {"success": false, "term": "max_steps", "ne": 5.72, "col": 8, "steps": 3000}, "ticvla": {"success": false, "term": "stuck", "ne": 6.69, "col": 0, "steps": 730}}}, {"id": "office_seed5_ep0", "instruction": "Walk along the corridor, then go to the lab room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.49, "col": 1, "steps": 1386}, "internvla": {"success": false, "term": "stop", "ne": 4.25, "col": 0, "steps": 1719}, "streamvln": {"success": false, "term": "stop", "ne": 2.15, "col": 2, "steps": 1260}, "ticvla": {"success": false, "term": "stop", "ne": 3.43, "col": 0, "steps": 601}}}, {"id": "office_seed5_ep1", "instruction": "Walk along the corridor, then go to the lab room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.48, "col": 3, "steps": 1899}, "internvla": {"success": false, "term": "max_steps", "ne": 6.68, "col": 0, "steps": 3000}, "streamvln": {"success": false, "term": "stop", "ne": 4.49, "col": 1, "steps": 1941}, "ticvla": {"success": false, "term": "stop", "ne": 4.57, "col": 8, "steps": 901}}}, {"id": "office_seed5_ep2", "instruction": "Leave the storage room, follow the corridor, then go to the lounge and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.75, "col": 1, "steps": 1347}, "internvla": {"success": false, "term": "max_steps", "ne": 5.85, "col": 1, "steps": 3000}, "streamvln": {"success": false, "term": "stuck", "ne": 6.22, "col": 2, "steps": 1010}, "ticvla": {"success": false, "term": "stuck", "ne": 8.21, "col": 1, "steps": 1276}}}, {"id": "office_seed5_ep3", "instruction": "Leave the lounge, follow the corridor, then go to the storage room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.79, "col": 3, "steps": 1182}, "internvla": {"success": true, "term": "stop", "ne": 1.24, "col": 0, "steps": 2878}, "streamvln": {"success": false, "term": "stop", "ne": 4.83, "col": 6, "steps": 2326}, "ticvla": {"success": false, "term": "stuck", "ne": 5.57, "col": 1, "steps": 650}}}, {"id": "office_seed5_ep4", "instruction": "Leave the lab room, follow the corridor, then go into the lounge and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.79, "col": 2, "steps": 1587}, "internvla": {"success": false, "term": "max_steps", "ne": 6.64, "col": 0, "steps": 3000}, "streamvln": {"success": false, "term": "max_steps", "ne": 5.73, "col": 3, "steps": 3000}, "ticvla": {"success": false, "term": "stuck", "ne": 5.03, "col": 1, "steps": 1000}}}, {"id": "office_seed5_ep5", "instruction": "Leave the lounge, follow the corridor, then go into the kitchen and stop next to the cabinet.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.8, "col": 5, "steps": 1320}, "internvla": {"success": false, "term": "stuck", "ne": 5.84, "col": 1, "steps": 2560}, "streamvln": {"success": false, "term": "stuck", "ne": 5.58, "col": 2, "steps": 2700}, "ticvla": {"success": false, "term": "stuck", "ne": 4.58, "col": 1, "steps": 820}}}, {"id": "office_seed5_ep6", "instruction": "Leave the kitchen, follow the corridor, then go into the lab room and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.49, "col": 2, "steps": 1439}, "internvla": {"success": false, "term": "max_steps", "ne": 2.05, "col": 3, "steps": 3000}, "streamvln": {"success": false, "term": "max_steps", "ne": 4.75, "col": 2, "steps": 3000}, "ticvla": {"success": false, "term": "stuck", "ne": 8.15, "col": 0, "steps": 610}}}, {"id": "office_seed6_ep0", "instruction": "Leave the copy room, follow the corridor, then go into the storage room and stop next to the cabinet.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.79, "col": 0, "steps": 1153}, "internvla": {"success": false, "term": "max_steps", "ne": 6.54, "col": 0, "steps": 3000}, "streamvln": {"success": false, "term": "max_steps", "ne": 5.26, "col": 1, "steps": 3000}, "ticvla": {"success": false, "term": "stuck", "ne": 6.18, "col": 0, "steps": 401}}}, {"id": "office_seed6_ep1", "instruction": "Walk along the corridor, then go to the kitchen and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.66, "col": 2, "steps": 1307}, "internvla": {"success": false, "term": "stop", "ne": 6.65, "col": 0, "steps": 1558}, "streamvln": {"success": false, "term": "stop", "ne": 5.25, "col": 0, "steps": 2246}, "ticvla": {"success": false, "term": "stop", "ne": 4.01, "col": 5, "steps": 901}}}, {"id": "office_seed6_ep2", "instruction": "Leave the lab room, follow the corridor, then go to the server room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.74, "col": 0, "steps": 786}, "internvla": {"success": false, "term": "max_steps", "ne": 4.96, "col": 0, "steps": 3000}, "streamvln": {"success": true, "term": "stop", "ne": 1.73, "col": 1, "steps": 1159}, "ticvla": {"success": false, "term": "stuck", "ne": 4.47, "col": 0, "steps": 1000}}}, {"id": "office_seed6_ep3", "instruction": "Walk along the corridor, then go to the storage room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.72, "col": 1, "steps": 1389}, "internvla": {"success": false, "term": "stuck", "ne": 4.63, "col": 0, "steps": 1238}, "streamvln": {"success": false, "term": "stop", "ne": 2.76, "col": 0, "steps": 1247}, "ticvla": {"success": false, "term": "stop", "ne": 3.67, "col": 0, "steps": 1001}}}, {"id": "office_seed6_ep4", "instruction": "Walk along the corridor, then go into the copy room and stop next to the cabinet.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.6, "col": 0, "steps": 1075}, "internvla": {"success": false, "term": "stop", "ne": 2.03, "col": 1, "steps": 951}, "streamvln": {"success": false, "term": "stop", "ne": 3.75, "col": 1, "steps": 1336}, "ticvla": {"success": false, "term": "stop", "ne": 3.31, "col": 0, "steps": 851}}}, {"id": "office_seed6_ep5", "instruction": "Walk along the corridor, then go to the kitchen and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.66, "col": 3, "steps": 1285}, "internvla": {"success": false, "term": "max_steps", "ne": 5.44, "col": 0, "steps": 3000}, "streamvln": {"success": false, "term": "max_steps", "ne": 5.59, "col": 1, "steps": 3000}, "ticvla": {"success": false, "term": "stuck", "ne": 4.12, "col": 9, "steps": 1320}}}, {"id": "office_seed6_ep6", "instruction": "Leave the lab room, follow the corridor, then go to the server room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.8, "col": 2, "steps": 1372}, "internvla": {"success": false, "term": "max_steps", "ne": 8.37, "col": 4, "steps": 3000}, "streamvln": {"success": false, "term": "max_steps", "ne": 6.97, "col": 4, "steps": 3000}, "ticvla": {"success": false, "term": "stuck", "ne": 6.87, "col": 3, "steps": 2492}}}, {"id": "office_seed7_ep0", "instruction": "Walk along the corridor, then go into the open office and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.8, "col": 0, "steps": 1586}, "internvla": {"success": false, "term": "stop", "ne": 4.92, "col": 1, "steps": 1251}, "streamvln": {"success": false, "term": "stop", "ne": 2.69, "col": 1, "steps": 1883}, "ticvla": {"success": false, "term": "stop", "ne": 2.82, "col": 2, "steps": 1001}}}, {"id": "office_seed7_ep1", "instruction": "Walk along the corridor, then go to the open office and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.79, "col": 0, "steps": 954}, "internvla": {"success": false, "term": "stop", "ne": 3.57, "col": 2, "steps": 1849}, "streamvln": {"success": false, "term": "max_steps", "ne": 1.96, "col": 1, "steps": 3000}, "ticvla": {"success": false, "term": "stop", "ne": 2.21, "col": 0, "steps": 851}}}, {"id": "office_seed7_ep2", "instruction": "Walk along the corridor, then go into the lab room and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.79, "col": 0, "steps": 756}, "internvla": {"success": false, "term": "stop", "ne": 8.16, "col": 1, "steps": 1378}, "streamvln": {"success": false, "term": "stop", "ne": 6.27, "col": 1, "steps": 1793}, "ticvla": {"success": false, "term": "max_steps", "ne": 6.65, "col": 20, "steps": 3000}}}, {"id": "office_seed7_ep3", "instruction": "Leave the open office, follow the corridor, then go to the lab room and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.75, "col": 0, "steps": 1390}, "internvla": {"success": false, "term": "stop", "ne": 9.25, "col": 1, "steps": 2465}, "streamvln": {"success": false, "term": "max_steps", "ne": 7.64, "col": 4, "steps": 3000}, "ticvla": {"success": false, "term": "stuck", "ne": 8.19, "col": 3, "steps": 1020}}}, {"id": "office_seed7_ep4", "instruction": "Walk along the corridor, then go to the open office and stop inside it.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.72, "col": 0, "steps": 1515}, "internvla": {"success": false, "term": "stop", "ne": 3.87, "col": 2, "steps": 1351}, "streamvln": {"success": false, "term": "stuck", "ne": 2.42, "col": 0, "steps": 1990}, "ticvla": {"success": false, "term": "stop", "ne": 2.59, "col": 2, "steps": 1151}}}, {"id": "office_seed7_ep5", "instruction": "Walk along the corridor, then go into the open office and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.8, "col": 1, "steps": 1677}, "internvla": {"success": false, "term": "max_steps", "ne": 10.26, "col": 0, "steps": 3000}, "streamvln": {"success": false, "term": "stop", "ne": 2.76, "col": 2, "steps": 1805}, "ticvla": {"success": false, "term": "max_steps", "ne": 2.18, "col": 5, "steps": 3000}}}, {"id": "office_seed7_ep6", "instruction": "Leave the lab room, follow the corridor, then go into the copy room and stop next to the desk.", "m": {"oracle": {"success": true, "term": "stop", "ne": 0.7, "col": 0, "steps": 1158}, "internvla": {"success": false, "term": "max_steps", "ne": 7.63, "col": 1, "steps": 3000}, "streamvln": {"success": false, "term": "stop", "ne": 7.47, "col": 0, "steps": 1683}, "ticvla": {"success": false, "term": "stuck", "ne": 8.66, "col": 2, "steps": 1030}}}]</script>
+<script>
+(function(){
+  var eps=JSON.parse(document.getElementById('ep-data').textContent);
+  var models=[["oracle","oracle"],["internvla","InternVLA"],["streamvln","StreamVLN"],["ticvla","TIC-VLA"]];
+  var sel=document.getElementById('ep-sel'), vids=document.getElementById('ep-videos');
+  eps.forEach(function(e,i){var o=document.createElement('option');o.value=i;
+    var ok=models.slice(1).filter(function(m){return e.m[m[0]].success}).map(function(m){return m[1]});
+    o.textContent=e.id+(ok.length?'  ✓ '+ok.join(', '):'');sel.appendChild(o);});
+  function show(i){
+    var e=eps[i]; sel.value=i;
+    document.getElementById('ep-instr').textContent='“'+e.instruction+'”';
+    document.getElementById('ep-traj').src='assets/stage1/traj/'+e.id+'.png';
+    vids.innerHTML='';
+    models.forEach(function(m){
+      var r=e.m[m[0]], d=document.createElement('div');
+      d.className='stat'; d.style.padding='10px';
+      d.innerHTML='<div class="k">'+m[1]+'</div>'+
+        '<video controls muted playsinline preload="metadata" style="width:100%;border-radius:8px;margin:6px 0;background:#000" src="../results/step1_8_benchmark/'+m[0]+'/videos/'+e.id+'.mp4"></video>'+
+        '<div class="d"><span class="pill '+(r.success?'good':'bad')+'">'+(r.success?'thành công':'thất bại')+'</span> '+r.term+' · NE '+r.ne.toFixed(2)+' m · va chạm '+r.col+' · '+r.steps+' bước</div>';
+      vids.appendChild(d);
+    });
+    try{history.replaceState(null,'','#ep='+e.id)}catch(x){}
+  }
+  sel.onchange=function(){show(+sel.value)};
+  document.getElementById('ep-prev').onclick=function(){show((+sel.value-1+eps.length)%eps.length)};
+  document.getElementById('ep-next').onclick=function(){show((+sel.value+1)%eps.length)};
+  document.getElementById('ep-play').onclick=function(){vids.querySelectorAll('video').forEach(function(v){v.currentTime=0;v.play()})};
+  var start=0, m=location.hash.match(/ep=([\w]+)/);
+  if(m){eps.forEach(function(e,i){if(e.id===m[1])start=i})}
+  else{eps.forEach(function(e,i){if(e.id==='office_seed3_ep2')start=i})}
+  show(start);
+})();
+</script>
+
+<!-- ============================================================ -->
+<section id="phantich">
+  <h2>Phân tích kết quả</h2>
+  <div class="grid g3">
+    <div class="card"><h3 style="margin-top:0">InternVLA-N1</h3><p>Hay <b>lang thang tới hết giờ</b> (14) hoặc <b>tự dừng sai chỗ</b> (12). Trung bình chỉ tiến về phía đích khoảng 0.9 m (từ 6.8 m còn 5.9 m). <b>17/41 episode kết thúc cách điểm xuất phát dưới 1 m</b> (oracle 0, StreamVLN 5): nó chủ yếu ra pixel goal sát mép dưới ảnh cúi, nên mỗi quỹ đạo S1 rất ngắn. <span class="pill">câu hỏi mở</span> Đây là hành vi thật của model hay lỗi quy đổi pixel → quỹ đạo (intrinsics hoặc độ cao của camera cúi) trong adapter? Cần kiểm tra trước Stage 4, vì đây là model sẽ được fine-tune.</p></div>
+    <div class="card"><h3 style="margin-top:0">StreamVLN</h3><p>Model duy nhất <b>thành công 2 lần</b>. Nó đi xa và quyết đoán nhất, nhưng <b>va chạm nhiều nhất</b> (11 episode có ≥3 va chạm) và hay lệch tuyến. Có trường hợp tới cửa phòng đích rồi hết bước. Model nhanh nhất (0.1 s/lần) nên phù hợp nhất cho vòng lặp thời gian thực.</p></div>
+    <div class="card"><h3 style="margin-top:0">TIC-VLA</h3><p><b>NE thấp nhất (4.84 m)</b>: nó thường đi đúng hướng. Nhưng nó <b>dừng sớm</b> (18) hoặc <b>đứng yên</b> khi kế hoạch cạn (15). Đây là model 1B, được train cho robot chạy 1–1.5 m/s, nên nhịp kế hoạch 3 s không khớp với G1 ở 0.5 m/s. Nó cũng không có token STOP, nên tín hiệu dừng phải tự suy ra.</p></div>
+  </div>
+  <h3>Vì sao tin đây là khoảng cách miền, không phải pipeline hỏng</h3>
+  <ul>
+    <li><b>Oracle 98%</b> trên cùng controller, layout, episode và cách chấm điểm. Nếu tầng nào trong số đó hỏng, oracle cũng phải thất bại.</li>
+    <li><b>Không ngã lần nào</b> trên 164 lượt chạy. Va chạm 1–2.4 lần/episode, tức robot không đâm tường hàng loạt.</li>
+    <li><b>Các mẫu "pipeline hỏng" đã biến mất:</b> không còn kẹt đúng ở 401 bước, không còn 100% stuck, không còn episode <code>error</code>. Mỗi model thất bại theo kiểu riêng, nhất quán với thiết kế của nó.</li>
+    <li><b>Adapter được đối chiếu với code upstream</b>, có trích dẫn file:dòng (xem <a href="internvla_io.md">internvla_io</a>, <a href="streamvln_io.md">streamvln_io</a>, <a href="ticvla_io.md">ticvla_io</a>).</li>
+  </ul>
+  <h3>Khoảng cách miền cụ thể</h3>
+  <ul>
+    <li><b>Hình ảnh:</b> văn phòng sinh bằng thủ tục, không có trần, texture đơn giản, chỉ có bàn và tủ. Ảnh train là quét Matterport thật với nội thất phong phú.</li>
+    <li><b>Hiện thân:</b> camera humanoid lắc theo dáng đi, khác với camera Habitat cố định.</li>
+    <li><b>Ngôn ngữ:</b> instruction theo template, gọi tên phòng/vật mà ảnh không có nhãn để nhận ra (một "storage room" trông giống hệt "kitchen").</li>
+    <li><b>Hành động:</b> lệnh rời rạc 15° hay 25 cm được thực thi bằng một robot thật, chậm và có trôi, chứ không dịch chuyển tức thời như trong Habitat.</li>
+  </ul>
+  <div class="callout"><b>Hệ quả cho Stage 2–4:</b> dữ liệu đúng miền (cùng layout, camera và robot), cùng với ảnh render chân thực hơn từ Cosmos, nhắm thẳng vào các khoảng cách ở trên. Vì SR baseline gần 0, nên ở Stage 4 cần theo dõi thêm NE, tỉ lệ từng vào bán kính 2 m và phân bố nhãn lỗi. Các chỉ số này nhạy hơn SR khi SR còn thấp.</div>
+</section>
+
+<!-- ============================================================ -->
+<section id="loi">
+  <h2>Một số lỗi sai điển hình</h2>
+  <p>Phần lớn thời gian của Stage 1 dành cho việc tìm các lỗi <b>âm thầm</b>: lỗi không làm văng chương trình mà chỉ cho ra con số sai. Dưới đây là những lỗi có tính chất điển hình, mỗi lỗi kèm triệu chứng giúp phát hiện nó.</p>
+
+  <h3>Mô phỏng và điều khiển</h3>
+  <details><summary>Điểm xuất phát bị bỏ qua: mọi episode bắt đầu ở gốc toạ độ</summary><p>Ghi <code>pose_range</code> vào <code>env_cfg</code> sau khi env đã dựng thì không có tác dụng, vì event manager giữ bản sao riêng. Phải ghi qua <code>event_manager.get_term_cfg("reset_base")</code>. Đã thêm kiểm tra: robot sinh ra lệch quá 0.25 m so với điểm start thì dừng ngay.</p></details>
+  <details><summary>Robot đứng im 6 s: "dải chết" của bộ điều khiển</summary><p>Dưới khoảng 0.3 m/s, policy đi bộ không tịnh tiến mà cũng không xoay. Bộ điều khiển tỉ lệ phát <code>vx=0.01, ωz=−0.51</code> và robot đứng yên. Sửa: mọi bước còn quãng đường đều chạy ít nhất ở mức tốc độ sàn.</p></details>
+  <details><summary>Quay 15° bằng cung tròn làm trôi 0.16 m, trong khi model tưởng robot đã quay tại chỗ</summary><p>Policy cũ không xoay tại chỗ được. Đã train lại một task mjlab có dạy xoay tại chỗ: độ trôi giảm 10–26 lần, còn 0.006–0.015 m mỗi 15°. Chất lượng policy <b>không tăng đơn điệu</b> theo iteration (bản cuối chỉ đạt 17%, iteration 5000 đạt 100%), nên checkpoint phải được chọn trên tập train.</p></details>
+  <details><summary>Robot không xoay phải được khi đang đứng yên</summary><p>Spin check: xoay phải tại chỗ chỉ được 24.6°, xoay trái 63.5°. Adapter chờ một lệnh xoay không bao giờ hoàn tất, nên không hỏi model nữa. Sửa: khi xoay thì nhích tới 0.1 m/s (độ trôi 0.023 m/15°) và đặt giới hạn 4 s cho mỗi lệnh xoay.</p></details>
+
+  <h3>Giao tiếp với model</h3>
+  <details><summary>InternVLA xoay vòng tại chỗ: bị gọi lại trước khi làm xong lệnh</summary><p>Model ra lệnh xoay 60°, adapter hỏi lại sau 1 s khi robot mới xoay được khoảng 15°. Model thấy gần như cùng một cảnh và tiếp tục ra lệnh xoay. Triệu chứng: chuỗi <code>←←←← ←←←← ←←←←</code> trong log. Sửa: chỉ gọi model khi hàng đợi lệnh rời rạc đã rỗng. StreamVLN gặp đúng lỗi này từ trước và đã được sửa bằng <code>call_when_idle</code>.</p></details>
+  <details><summary>TIC-VLA: adapter dựng theo script mẫu thay vì driver vòng lặp đóng của upstream</summary><p>Script vòng lặp đóng của chính upstream cho robot chân (<code>spot_test_ticvla.py</code>) cho thấy adapter cũ sai ở bốn chỗ: phải lái theo tensor action-expert chứ không theo waypoint văn bản; phải dùng 4 ảnh cách 3 s; lịch sử phải là dịch chuyển thật mỗi 1 s (adapter cũ nhét lại chính kế hoạch của model); và <code>robot_type</code> phải là "legged robot". Trước khi sửa: 10/10 stuck. Sau khi sửa: model đi và tự dừng.</p></details>
+  <details><summary>TIC-VLA: <code>(-100, -100)</code> bị hiểu là kế hoạch dài 141 m</summary><p>Trong dữ liệu train, <code>-100</code> nghĩa là "còn dưới 9 s quỹ đạo". Lần đầu nó bị dùng thẳng làm STOP, khiến robot dừng sớm 3–5 m vì tốc độ train của model cao hơn G1. Giờ robot chỉ dừng khi có sentinel <b>và</b> kế hoạch action-expert gần như đứng yên.</p></details>
+  <details><summary>Dò chữ "stop" trong văn bản: dừng ngay ở bước 0</summary><p>Chính instruction đã chứa chữ "…and stop inside it". Không bao giờ dò chuỗi trên văn bản tự do để ra quyết định điều khiển.</p></details>
+  <details><summary>Server mồ côi trả lời thay server mới</summary><p>Server cũ còn giữ cổng, nên client nhận được <code>/health</code> hợp lệ và 6 episode đã chạy trên cấu hình cũ. Sửa: mỗi server sinh một token ngẫu nhiên, và client bắt buộc kiểm tra token khớp.</p></details>
+
+  <h3>Chỉ số và bộ đo</h3>
+  <details><summary>Bộ phát hiện kẹt gán nhãn "kẹt" cho robot đang quay đúng ý</summary><p>Phiên bản 1 chỉ đo tịnh tiến, nên mọi episode InternVLA dừng ở đúng 401 bước (cửa sổ 400 + 1). Phiên bản 2 đo hiệu số góc đầu và cuối cửa sổ, nên xoay trái 60° rồi phải 60° bị coi là đứng yên. Phiên bản 3 cộng dồn |Δyaw| mỗi 0.2 s, đủ để lọc dao động do dáng đi.</p></details>
+  <details><summary>SPL bị kẹp ở 1.0 vì chiều dài tham chiếu bị phóng đại</summary><p>A* 8 hướng, phình 0.35 m, dài hơn đường ngắn nhất thật 4–10%. Giờ SPL dùng geodesic any-angle (phình 0.25 m bằng ngưỡng va chạm). Kiểm tra: quãng oracle đi cộng NE khớp với geodesic trong khoảng 2%.</p></details>
+  <details><summary>Trần số bước tự tạo ra thất bại</summary><p>Rút <code>max_steps</code> từ 3000 xuống 2000 làm oracle tụt từ 100% xuống 80%: hai episode hết bước khi chỉ còn cách đích 0.8–1.2 m. Mọi giới hạn phải được kiểm chứng bằng oracle.</p></details>
+
+  <h3>Hạ tầng</h3>
+  <details><summary>Nhồi GPU tới 96/98 GB: StreamVLN OOM giữa episode</summary><p>KV cache tăng dần, nên một episode chạy được ở phút đầu có thể OOM ở phút thứ 30. Kết quả bị ghi thành <code>error</code>, mà <code>error</code> không phải là thất bại của model. Sửa: chia shard theo VRAM đo thật, chừa ít nhất 10 GB, thêm <code>--skip-done</code> để chạy tiếp, và xoá mọi kết quả <code>error</code> trước khi tổng hợp.</p></details>
+  <details><summary><code>pkill -f &lt;pattern&gt;</code> tự kill chính shell</summary><p>Dòng lệnh của shell chứa chính pattern đó. Kill theo PID lấy từ <code>ps</code>, lọc theo tên tiến trình (<code>python</code>), và loại trừ chuỗi tiến trình cha của chính mình.</p></details>
+</section>
+
+<!-- ============================================================ -->
+<section id="baihoc">
+  <h2>Bài học</h2>
+  <div class="card">
+    <div class="lesson"><b class="n">1</b><div><b>Một baseline oracle chạy qua đúng pipeline là công cụ debug mạnh nhất.</b> Nó tách được "robot không đi được" khỏi "model không biết đi đâu", và kiểm chứng mọi ngưỡng (max_steps, lookahead, bán kính).</div></div>
+    <div class="lesson"><b class="n">2</b><div><b>Hầu hết lỗi là lỗi âm thầm, và có hình dạng nhận ra được.</b> Mọi episode cùng dừng ở một số bước, 100% cùng một loại kết thúc, một số lần va chạm không đổi, một chuỗi lệnh lặp lại. Thấy mẫu đồng đều thì nghi pipeline trước, nghi model sau.</div></div>
+    <div class="lesson"><b class="n">3</b><div><b>Đọc driver vòng lặp đóng của upstream, không chỉ đọc script demo.</b> Demo một frame không cho biết định dạng lịch sử, nhịp gọi, ý nghĩa của sentinel hay nguồn waypoint thật. Cả bốn lỗi của TIC-VLA đều nằm ở đó.</div></div>
+    <div class="lesson"><b class="n">4</b><div><b>Ngữ nghĩa thời gian của action phải khớp.</b> Model được train trên môi trường "action thực thi tức thời". Trên robot thật, hỏi lại quá sớm, cắt ngang lệnh, hay đếm bước theo control step thay vì theo action đều đẩy model ra ngoài phân phối train.</div></div>
+    <div class="lesson"><b class="n">5</b><div><b>Smoke 3–6 episode trước mọi lượt chạy full.</b> Hai lượt chạy full đã phải bỏ vì một lỗi quy tắc dừng và vì OOM. Cả hai đều lộ ra ngay trong vài episode đầu nếu kiểm tra số liệu trước.</div></div>
+    <div class="lesson"><b class="n">6</b><div><b>Tinh chỉnh adapter trên tập train, không bao giờ trên tập test.</b> Mọi thay đổi ngưỡng hay quy tắc đều được kiểm trên episode train trước, và dừng khi hết lý do dựa trên upstream, không tối ưu tiếp theo điểm số.</div></div>
+    <div class="lesson"><b class="n">7</b><div><b>Chỉ số phải được đọc cùng định nghĩa của nó.</b> Với bán kính thành công 2 m, SPL gần như bằng SR. Khi SR gần 0, NE và phân bố lỗi mới là tín hiệu.</div></div>
+    <div class="lesson"><b class="n">8</b><div><b>Provenance từ ngày đầu.</b> Commit hash, config, SHA của tập test và checkpoint được ghim trong mọi file kết quả là thứ cho phép phát hiện việc "6 episode chạy trên cấu hình cũ".</div></div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="tiep">
+  <h2>Hạn chế &amp; bước tiếp theo</h2>
+  <div class="grid g2">
+    <div class="card"><h3 style="margin-top:0">Hạn chế đã biết</h3><ul>
+      <li>n = 41: ba model chưa được xếp hạng đáng tin với nhau, vì khoảng tin cậy SR chồng nhau.</li>
+      <li>Instruction viết theo template, chưa có câu nào sửa tay.</li>
+      <li>Va chạm là proxy theo khoảng cách, không phải tiếp xúc thật.</li>
+      <li>Hai nhãn lỗi cần xem video (hiểu sai instruction, nhận thức sai) chưa được gắn: <a href="../results/failure_labels.csv">failure_labels.csv</a>.</li>
+      <li>Cảnh không có trần, và nội thất chỉ gồm 2 loại vật thể.</li>
+      <li><b>Câu hỏi mở:</b> InternVLA kết thúc cách điểm xuất phát dưới 1 m trong 17/41 episode. Cần kiểm tra phần quy đổi pixel goal → quỹ đạo S1 (camera cúi) trước khi dùng làm mốc "trước fine-tune".</li>
+    </ul></div>
+    <div class="card"><h3 style="margin-top:0">Tiếp theo</h3><ul>
+      <li><b>Kiểm chứng trên đúng miền của model (đề xuất):</b> chạy 3 model qua chính server và adapter của ta trên R2R val_unseen trong Habitat. Dữ liệu đã có sẵn ở <code>stage2/Matterport3D/</code>: 90 scene định dạng Habitat và bộ R2R VLN-CE. Nếu SR gần mức đã công bố (~50%) thì adapter đúng và con số 0–5% trên G1 là do khoảng cách miền. Đây cũng là hàng baseline cho thí nghiệm ở Stage 4.</li>
+      <li><b>Stage 2 (luồng đã thông trên 1 clip):</b> 292 quỹ đạo trên 10 layout train; Cosmos 3 Nano render lại (480p với 3 control mất khoảng 14 phút/clip, 256p mất khoảng 1 phút); ViPE so pose (clip thử: ATE 1.8 cm, RPE 0.11°); Qwen viết lại instruction.</li>
+      <li><b>Stage 4:</b> fine-tune trên dữ liệu sim thô và trên dữ liệu đã render bằng Cosmos (cùng quỹ đạo); đánh giá trên 41 episode này và trên MP3D. Câu hỏi: dữ liệu Cosmos có giữ hoặc tăng năng lực trên ảnh thật tốt hơn dữ liệu sim thô không?</li>
+    </ul></div>
+  </div>
+</section>
+
+
+<!-- ============================================================ -->
+<section id="phuluc">
+  <h2>Phụ lục: bản đồ file</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Đường dẫn</th><th>Vai trò</th></tr></thead>
+    <tbody>
+      <tr><td><code>configs/</code></td><td>Mọi tham số: <code>benchmark.yaml</code> (chỉ số, ngưỡng, checkpoint đi bộ), <code>adapters.yaml</code> (camera, điều khiển, từng model), <code>episodes.yaml</code>, <code>layout_office.yaml</code></td></tr>
+      <tr><td><code>layouts/generate_layout.py</code> → <code>layouts/generated/office_seed*/</code></td><td>Sinh layout: <code>office.xml</code>, <code>labels.json</code>, <code>map.png</code></td></tr>
+      <tr><td><code>episodes/generate_episodes.py</code> → <code>episodes/manifest_*.jsonl</code></td><td>Occupancy, A*, geodesic, instruction, tập test đóng băng (<code>manifest_test.sha256</code>)</td></tr>
+      <tr><td><code>src/g1_vln/stage1_benchmark/spin_task.py</code></td><td>Task mjlab dạy xoay tại chỗ (Bước 1.10)</td></tr>
+      <tr><td><code>adapters/model_server.py</code>, <code>adapters/backends/*.py</code></td><td>Server HTTP chạy trong env của từng model; backend gọi model đúng như upstream</td></tr>
+      <tr><td><code>adapters/client.py</code>, <code>adapters/base.py</code>, <code>adapters/oracle.py</code></td><td>Phía simulator: nhịp gọi, thực thi lệnh rời rạc, pure pursuit, quy tắc dừng, oracle</td></tr>
+      <tr><td><code>benchmark/runner.py</code></td><td>Chạy một episode, định nghĩa mọi chỉ số (một chỗ duy nhất)</td></tr>
+      <tr><td><code>benchmark/run_benchmark.py</code>, <code>run_all_sharded.sh</code></td><td>Chạy cả tập test, chia shard, chạy tiếp từ chỗ dừng, kiểm tra SHA của tập test</td></tr>
+      <tr><td><code>benchmark/aggregate.py</code>, <code>classify_failures.py</code>, <code>scripts/make_review.py</code></td><td>Bảng tổng hợp, nhãn lỗi, trang xem video</td></tr>
+      <tr><td><code>results/step1_8_benchmark/&lt;model&gt;/*.json</code></td><td>Kết quả từng episode, kèm commit, SHA manifest và checkpoint; video trong <code>videos/</code> (không đưa vào git)</td></tr>
+      <tr><td><code>results/summary.md</code>, <code>failure_labels.csv</code>, <code>review.html</code></td><td>Sản phẩm của Stage 1</td></tr>
+      <tr><td><code>docs/NOTES.md</code>, <code>docs/*_io.md</code></td><td>Nhật ký quyết định/phát hiện; hợp đồng I/O của từng model, có trích dẫn mã nguồn</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Lịch sử commit chính</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Commit</th><th>Nội dung</th></tr></thead>
+    <tbody>
+      <tr><td><code>0687284</code></td><td>Bước 1.0: khung repo, kiểm tra GPU</td></tr>
+      <tr><td><code>5f841db</code></td><td>Bước 1.1: env mjlab, train policy đi bộ G1</td></tr>
+      <tr><td><code>7a30909</code></td><td>Bước 1.2: layout văn phòng, G1 đi trong đó</td></tr>
+      <tr><td><code>71a0dbe</code></td><td>Bước 1.3–1.4: camera RGB-D, episode, tập test đóng băng</td></tr>
+      <tr><td><code>db9930f</code></td><td>Bước 1.5: InternVLA-N1 và hợp đồng I/O</td></tr>
+      <tr><td><code>a01ef1e</code></td><td>Bước 1.6–1.7: hợp đồng I/O 3 model, adapter, policy server</td></tr>
+      <tr><td><code>2c43cb1</code></td><td>Bước 1.8–1.9: benchmark với oracle A*, phân loại lỗi</td></tr>
+      <tr><td><code>92bf7eb</code></td><td>Sửa lỗi lệnh bị cắt ngang (StreamVLN)</td></tr>
+      <tr><td><code>95f1812</code></td><td>Bước 1.10: task G1 xoay tại chỗ</td></tr>
+      <tr><td><i>chưa commit</i></td><td>Bước 1.11: tập test 41 episode, sửa TIC-VLA/InternVLA/bộ phát hiện kẹt/SPL, lượt chạy chính thức, trang báo cáo này</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  Nguồn số liệu: <code>results/step1_8_benchmark/*/*.json</code> (một file mỗi episode, kèm commit và SHA của manifest) · tổng hợp bởi <code>benchmark/aggregate.py</code> và <code>benchmark/classify_failures.py</code> · nhật ký quyết định và phát hiện: <a href="NOTES.md">docs/NOTES.md</a> · README: <a href="../README.md">README.md</a>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "episodes": 300,
+  "kept": 300,
+  "dropped": 0,
+  "dropped_reasons": {},
+  "replanned_minus_r2r_m": {
+    "mean": 0.217,
+    "max": 0.495
+  }
+}

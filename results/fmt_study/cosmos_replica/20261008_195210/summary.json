@@ -1,0 +1,1986 @@
+{
+  "dry_run": false,
+  "gate_passed": true,
+  "checks": {
+    "all_requests_succeeded": true,
+    "frame_counts_match": true,
+    "sizes_match_bucket": true,
+    "no_invalid_clips": true
+  },
+  "results": [
+    {
+      "clip_id": "zsNo4HB9uLZ_r000_c00",
+      "variant": "home_daylight",
+      "seed": 1826701614,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c00",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r000_c00/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c00/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "1826701614"
+      },
+      "timing": {
+        "wall_s": 48.26,
+        "server_inference_s": "48.257"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195105",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000_c01",
+      "variant": "home_daylight",
+      "seed": 1367864806,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c01",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r000_c01/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c01/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "1367864806"
+      },
+      "timing": {
+        "wall_s": 48.41,
+        "server_inference_s": "48.410"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000_c02",
+      "variant": "home_daylight",
+      "seed": 1097657231,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c02",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r000_c02/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c02/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "1097657231"
+      },
+      "timing": {
+        "wall_s": 49.24,
+        "server_inference_s": "49.235"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000_c03",
+      "variant": "home_daylight",
+      "seed": 579362555,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c03",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r000_c03/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c03/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "579362555"
+      },
+      "timing": {
+        "wall_s": 49.67,
+        "server_inference_s": "49.672"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000_c04",
+      "variant": "home_daylight",
+      "seed": 661058651,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c04",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r000_c04/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c04/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "661058651"
+      },
+      "timing": {
+        "wall_s": 49.83,
+        "server_inference_s": "49.826"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000_c05",
+      "variant": "home_daylight",
+      "seed": 87989972,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c05",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r000_c05/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.",
+        "temporal_caption": "Over 3.667 seconds the camera walks through the house following a route (Go straight through the hallway past the wall clock on your left and the plant on your right. Continue until you reach the family room with the large tv monitor, and stop when you are directly in front of the picture with the city names.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "3.667s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r000_c05/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 88
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "88",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "87989972"
+      },
+      "timing": {
+        "wall_s": 49.6,
+        "server_inference_s": "49.597"
+      },
+      "output_probe": {
+        "frames": 88,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 88,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r001_c00",
+      "variant": "home_daylight",
+      "seed": 161576974,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r001_c00",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r001_c00/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r001_c00/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "161576974"
+      },
+      "timing": {
+        "wall_s": 54.12,
+        "server_inference_s": "54.119"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r001_c01",
+      "variant": "home_daylight",
+      "seed": 35492826,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r001_c01",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r001_c01/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r001_c01/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "35492826"
+      },
+      "timing": {
+        "wall_s": 53.36,
+        "server_inference_s": "53.358"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r002_c00",
+      "variant": "home_daylight",
+      "seed": 376383645,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c00",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r002_c00/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c00/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "376383645"
+      },
+      "timing": {
+        "wall_s": 53.96,
+        "server_inference_s": "53.961"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r002_c01",
+      "variant": "home_daylight",
+      "seed": 1746484539,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c01",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r002_c01/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c01/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "1746484539"
+      },
+      "timing": {
+        "wall_s": 57.5,
+        "server_inference_s": "57.501"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r002_c02",
+      "variant": "home_daylight",
+      "seed": 1394609702,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c02",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r002_c02/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c02/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "1394609702"
+      },
+      "timing": {
+        "wall_s": 56.67,
+        "server_inference_s": "56.666"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r002_c03",
+      "variant": "home_daylight",
+      "seed": 1960127675,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c03",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r002_c03/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c03/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "1960127675"
+      },
+      "timing": {
+        "wall_s": 58.24,
+        "server_inference_s": "58.235"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r002_c04",
+      "variant": "home_daylight",
+      "seed": 1081530686,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c04",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r002_c04/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c04/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "1081530686"
+      },
+      "timing": {
+        "wall_s": 57.52,
+        "server_inference_s": "57.519"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r002_c05",
+      "variant": "home_daylight",
+      "seed": 1302740407,
+      "source_clip": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c05",
+      "output": "/home/ubuntu/github/robotics project/data/fmt_study/R3_cosmos/zsNo4HB9uLZ_r002_c05/home_daylight.mp4",
+      "prompt": {
+        "subjects": [
+          {
+            "description": "The interior of a furnished family house as seen from the head camera of a walking humanoid robot",
+            "appearance_details": "Sofas, tables, chairs, cabinets, framed pictures and doorways; light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets",
+            "relationship": "The camera wearer moves through the rooms; nothing else moves",
+            "location": "Whole frame",
+            "relative_size": "Fills the frame",
+            "action": "Static furniture while the viewpoint walks and turns"
+          }
+        ],
+        "background_setting": "An indoor house with hallways, a family room, a dining room and an office, with walls, ceilings, doors and furniture. Surfaces: light wooden floor, off-white painted walls and ceiling, fabric sofas, wooden tables and cabinets.",
+        "lighting": {
+          "conditions": "Soft daylight through windows plus warm ceiling lights",
+          "direction": "Side light from windows, soft ambient fill",
+          "shadows": "Soft, low-contrast shadows",
+          "illumination_effect": "Even, natural light with neutral white balance"
+        },
+        "aesthetics": {
+          "composition": "First-person egocentric view from a humanoid robot head camera, level horizon",
+          "mood_atmosphere": "Calm, lived-in family home"
+        },
+        "cinematography": {
+          "camera_motion": "Smooth forward walking motion with gentle turns, slight gait bob",
+          "framing": "Wide first-person view",
+          "camera_angle": "Eye level, looking straight ahead",
+          "depth_of_field": "Deep",
+          "focus": "Sharp throughout",
+          "lens_focal_length": "Wide-angle, about 79 degrees horizontal field of view"
+        },
+        "style_medium": "Live-action video",
+        "artistic_style": "Photorealistic, documentary realism",
+        "context": "Egocentric robot navigation footage. Task: Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.",
+        "temporal_caption": "Over 5.042 seconds the camera walks through the house following a route (Turn left and walk down the hallway past the picture on the wall. Stop when you reach the end of the hallway.), passing furniture and doorways; geometry stays rigid and consistent while the viewpoint moves.",
+        "resolution": {
+          "W": 320,
+          "H": 256
+        },
+        "aspect_ratio": "4,3",
+        "duration": "5.042s",
+        "fps": 24
+      },
+      "control_weights": {
+        "depth": 1.0
+      },
+      "extra_params": {
+        "use_resolution_template": false,
+        "use_duration_template": false,
+        "guardrails": false,
+        "depth": {
+          "control_path": "/home/ubuntu/github/robotics project/data/fmt_study/R2_clips_raw/zsNo4HB9uLZ_r002_c05/depth.mp4",
+          "control_weight": 1.0
+        },
+        "resolution": "256",
+        "control_guidance": 1.5,
+        "num_video_frames_per_chunk": 121,
+        "num_conditional_frames": 1,
+        "num_first_chunk_conditional_frames": 0,
+        "share_vision_temporal_positions": true,
+        "emphasize_control_in_prompt": false,
+        "max_frames": 121
+      },
+      "form_scalars": {
+        "size": "320x256",
+        "num_frames": "121",
+        "fps": "24",
+        "num_inference_steps": "50",
+        "guidance_scale": "3.0",
+        "flow_shift": "10.0",
+        "seed": "1302740407"
+      },
+      "timing": {
+        "wall_s": 56.65,
+        "server_inference_s": "56.643"
+      },
+      "output_probe": {
+        "frames": 121,
+        "fps": 24.0,
+        "height": 256,
+        "width": 320
+      },
+      "expected": {
+        "frames": 121,
+        "height": 256,
+        "width": 320
+      },
+      "pixel_mapping": {
+        "scale": 0.5333333333333333,
+        "resized_hw": [
+          256,
+          342
+        ],
+        "crop_top": 0,
+        "crop_left": 11,
+        "output_hw": [
+          256,
+          320
+        ],
+        "note": "out_px = src_px * scale - [crop_left, crop_top]; source rows/cols outside the crop are lost (upstream resize_center_crop_uint8_cthw)"
+      },
+      "run_id": "20261008_195210",
+      "git": {
+        "available": true,
+        "commit": "7509c0379f9157be4b641184b4fd05cf3a8764ba",
+        "commit_short": "7509c0379f91",
+        "branch": "main",
+        "dirty": true,
+        "dirty_files": [
+          "mt_study/manifest.json",
+          "configs/fmt_study/cosmos_replica.yaml",
+          "configs/fmt_study/g1_to_streamvln.yaml",
+          "configs/fmt_study/instructions.yaml",
+          "configs/fmt_study/record_replica.yaml",
+          "configs/fmt_study/replica.yaml",
+          "configs/fmt_study/routes.yaml",
+          "fmt_study/build_replica.py",
+          "fmt_study/eval/",
+          "fmt_study/freeze_eval.py",
+          "fmt_study/g1_to_streamvln.py",
+          "fmt_study/make_routes.py",
+          "fmt_study/routes_to_g1.py",
+          "fmt_study/write_instructions.py",
+          "logs/",
+          "results/fmt_study/cosmos_replica/",
+          "results/fmt_study/g1_to_streamvln/",
+          "results/fmt_study/instructions/",
+          "results/fmt_study/record_replica/",
+          "results/fmt_study/render_habitat/20261008_192509/",
+          "results/fmt_study/render_habitat/20261008_194330/",
+          "results/fmt_study/replica/",
+          "results/fmt_study/routes/"
+        ],
+        "note": null
+      }
+    }
+  ]
+}

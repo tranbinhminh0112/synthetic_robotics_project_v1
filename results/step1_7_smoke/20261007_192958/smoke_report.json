@@ -1,0 +1,102 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "all_models_ran": true,
+    "no_adapter_errors": true,
+    "robot_moved": true,
+    "videos_written": true,
+    "latency_recorded": true
+  },
+  "episodes": [
+    {
+      "episode_id": "office_seed2_ep0",
+      "model": "oracle",
+      "seed": 0,
+      "success": false,
+      "spl": 0.0,
+      "navigation_error_m": 5.051528391354308,
+      "collision_events": 0,
+      "fell": false,
+      "steps": 994,
+      "duration_s": 19.88,
+      "path_length_m": 4.118399680121023,
+      "optimal_length_m": 10.642,
+      "termination": "stuck",
+      "stop_distance_m": 5.051528391354308,
+      "min_wall_clearance_m": 0.3421510457992553,
+      "max_tilt_deg": 4.752172639924711,
+      "latency": {
+        "model_calls": 0,
+        "latency_mean_s": null,
+        "latency_p95_s": null,
+        "latency_max_s": null,
+        "arc_turns": 0,
+        "arc_forward_cost_m_mean": null,
+        "arc_forward_cost_m_total": 0.0
+      },
+      "video": "/home/ubuntu/github/robotics project/results/step1_7_smoke/20261007_192958/videos/oracle_office_seed2_ep0.mp4",
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "error": null
+    },
+    {
+      "episode_id": "office_seed2_ep1",
+      "model": "oracle",
+      "seed": 0,
+      "success": false,
+      "spl": 0.0,
+      "navigation_error_m": 5.273159558562899,
+      "collision_events": 0,
+      "fell": false,
+      "steps": 715,
+      "duration_s": 14.3,
+      "path_length_m": 3.4582867260490877,
+      "optimal_length_m": 10.1113,
+      "termination": "stuck",
+      "stop_distance_m": 5.273159558562899,
+      "min_wall_clearance_m": 0.3317807702073925,
+      "max_tilt_deg": 1.7737648302552516,
+      "latency": {
+        "model_calls": 0,
+        "latency_mean_s": null,
+        "latency_p95_s": null,
+        "latency_max_s": null,
+        "arc_turns": 0,
+        "arc_forward_cost_m_mean": null,
+        "arc_forward_cost_m_total": 0.0
+      },
+      "video": "/home/ubuntu/github/robotics project/results/step1_7_smoke/20261007_192958/videos/oracle_office_seed2_ep1.mp4",
+      "instruction": "Leave the manager office, follow the corridor, then go into the reception and stop next to the desk.",
+      "error": null
+    },
+    {
+      "episode_id": "office_seed2_ep2",
+      "model": "oracle",
+      "seed": 0,
+      "success": false,
+      "spl": 0.0,
+      "navigation_error_m": 6.159737524464114,
+      "collision_events": 0,
+      "fell": false,
+      "steps": 811,
+      "duration_s": 16.22,
+      "path_length_m": 1.450898878049426,
+      "optimal_length_m": 8.5684,
+      "termination": "stuck",
+      "stop_distance_m": 6.159737524464114,
+      "min_wall_clearance_m": 0.994706346164893,
+      "max_tilt_deg": 5.614088119435916,
+      "latency": {
+        "model_calls": 0,
+        "latency_mean_s": null,
+        "latency_p95_s": null,
+        "latency_max_s": null,
+        "arc_turns": 0,
+        "arc_forward_cost_m_mean": null,
+        "arc_forward_cost_m_total": 0.0
+      },
+      "video": "/home/ubuntu/github/robotics project/results/step1_7_smoke/20261007_192958/videos/oracle_office_seed2_ep2.mp4",
+      "instruction": "Leave the manager office, follow the corridor, then go into the reception and stop next to the cabinet.",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[ticvla] loading...
+FlashAttention2 is not installed.
+[INIT] Initializing kv_cache_proj with feat_dim=128 (kv_num_heads=2, kv_head_dim=64)
+[INIT] Using num_action_chunks=30
+[ticvla] ready: {'model': 'tic_vla', 'robot_type': 'legged robot', 'replan_every': 50, 'max_waypoints': 30, 'plan_source': 'action-expert waypoints[0] (body frame, metres); stop from text 9 s plan', 'stop_radius_m': 0.25, 'stop_confirmations': 3}
+[ticvla] listening on 127.0.0.1:8803

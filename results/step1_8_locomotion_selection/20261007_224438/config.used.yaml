@@ -1,0 +1,65 @@
+# Steps 1.7-1.9: episode runner, metrics, benchmark.
+# Metric definitions live here and are applied identically to every model and
+# to the oracle; nothing is defined per model.
+
+seed: 0
+task_id: VlnG1-Velocity-Flat-Unitree-G1-Spin
+device: cuda:0
+log_root: results/locomotion          # where the walking checkpoint is found
+
+# PIN the locomotion checkpoint. Leaving this null picks whatever is newest,
+# which silently gives each model a different walking policy while training is
+# still running -- the comparison then measures the checkpoint, not the model.
+locomotion_checkpoint: null
+
+smoke_subdir: step1_7_smoke
+benchmark_subdir: step1_8_benchmark
+failures_subdir: step1_9_failures
+
+sim:
+  njmax: 3000
+  nconmax: 6000
+
+# Camera comes from configs/adapters.yaml so the adapter and the runner cannot
+# disagree about what the model is being shown.
+
+episode:
+  # 50 Hz control. This limit MUST be validated against the oracle, which is
+  # the fastest anything here can be. At 2000 steps two oracle episodes hit the
+  # limit while 0.82 m and 1.24 m from the goal -- failures manufactured by the
+  # budget rather than by the policy. 3000 steps = 60 s, and the oracle's
+  # longest episode fits inside it. The stuck detector ends genuinely hopeless
+  # episodes long before this.
+  max_steps: 3000
+  # "No progress" means the robot has not moved this far within this window.
+  stuck_window: 400            # 8 s
+  stuck_min_progress_m: 0.30
+
+metrics:
+  # Success: the model signals STOP within this radius of the goal.
+  success_radius_m: 2.0
+  # Collision proxy. True contact counting is confounded by the feet, which are
+  # in contact with the floor every step, so a collision is recorded when the
+  # robot's root comes within this distance of a wall or furniture box. It
+  # counts entries into contact, not steps spent there. This is a PROXY and is
+  # reported as such.
+  collision_clearance_m: 0.25
+
+video:
+  every: 4                     # render every n-th control step
+  camera:
+    distance: 11.0
+    elevation: -68.0
+    azimuth: 90.0
+
+bootstrap:
+  iterations: 10000
+  confidence: 0.95
+
+# Step 1.9 thresholds for automatic failure labels.
+failures:
+  stuck_window: 400
+  stuck_min_progress_m: 0.30
+  high_collision_rate: 3           # collision events per episode
+  path_deviation_m: 2.5            # max distance from the A* route
+  stop_far_m: 2.0                  # stopped outside the success radius

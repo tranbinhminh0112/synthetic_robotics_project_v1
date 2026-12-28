@@ -1,0 +1,53 @@
+[20:17:37] run thin: routes=3 steps=100 eval=thin seed=0 stages instructions..summary  -> data/fmt_study/runs/thin
+[20:17:37] instructions: starting Qwen on :8001
+
+accepted 6/6 needed; 6 generations (0 rejected)
+commit: 7509c0379f91 (main, dirty)
+[20:18:34] render_r1
+dataset: data/fmt_study/runs/thin/R1_scan
+commit: 7509c0379f91 (main, dirty)
+[20:18:38] replica: exists (data/fmt_study/replica/zsNo4HB9uLZ)
+[20:18:38] record: 1 shard(s)
+3 episodes -> data/fmt_study/runs/thin/routes/g1_manifest.jsonl
+[20:20:14] record: 15 clips
+[20:20:14] r2
+  zsNo4HB9uLZ_r000: 60 frames  pos err mean 0.08 m (max 0.46)  heading err mean 4.1 deg  violations 4 (7%)  kept
+  zsNo4HB9uLZ_r001: 29 frames  pos err mean 0.12 m (max 0.84)  heading err mean 4.5 deg  violations 5 (17%)  DROPPED
+  zsNo4HB9uLZ_r002: 56 frames  pos err mean 0.11 m (max 0.44)  heading err mean 3.7 deg  violations 3 (5%)  kept
+2/3 routes kept -> data/fmt_study/runs/thin/R2_replica_raw
+[20:20:19] cosmos: starting server on :8000
+GATE: PASSED
+[20:33:08] vipe
+[20:38:56] pose QC: 13/15 clips accepted
+[20:38:56] r3
+pose QC: 2/15 clips rejected
+  zsNo4HB9uLZ_r000: 60 frames  pos err mean 0.08 m (max 0.46)  heading err mean 4.1 deg  violations 4 (7%)  kept
+  zsNo4HB9uLZ_r001: 29 frames  pos err mean 0.12 m (max 0.84)  heading err mean 4.5 deg  violations 5 (17%)  DROPPED
+  zsNo4HB9uLZ_r002: 56 frames  pos err mean 0.21 m (max 1.49)  heading err mean 3.8 deg  violations 10 (18%)  DROPPED
+1/3 routes kept -> data/fmt_study/runs/thin/R3_replica_cosmos
+[20:38:59] common
+  R1: 1/3 routes, 2 instructions
+  R2: 1/2 routes, 2 instructions
+  R3: 1/1 routes, 2 instructions
+1 common routes -> data/fmt_study/runs/thin/train
+[20:38:59] train R1 (100 steps)
+[20:41:31] train R2 (100 steps)
+[20:44:01] train R3 (100 steps)
+10 episodes, instructions deranged (seed 0) -> data/fmt_study/runs/thin/eval_sets/episodes_thin_shuffled.json.gz
+[20:46:32] eval: 8 runs x 10 episodes, 2 at a time
+eval R0 original: 32/10 episodes
+eval R2 original: done
+eval R2 shuffled: done
+eval R3 original: done
+eval R3 shuffled: done
+eval R1 original: 35/10 episodes
+[20:49:19] summary
+| condition | set | n | SR | SPL | OSR | NE (m) |
+|---|---|---|---|---|---|---|
+| R3 | shuffled | 35 | 0.46 | 0.42 | 0.57 | 4.77 |
+
+SR drop when instructions are shuffled (language use): 
+train routes: 1/3
+[20:49:19] done: data/fmt_study/runs/thin
+eval R1 shuffled: 36/10 episodes
+eval R0 shuffled: 37/10 episodes

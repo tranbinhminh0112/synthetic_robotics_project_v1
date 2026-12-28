@@ -1,0 +1,16 @@
+{
+  "model": "/home/ubuntu/github/robotics project/data/raw/stage1/streamvln",
+  "image": "/home/ubuntu/github/robotics project/results/step1_3_camera/20261007_175030/frames/frame_04_rgb.png",
+  "instruction": "Walk past the sofa and stop next to the plant.",
+  "attention": "flash_attention_2",
+  "load_seconds": 2.109049819991924,
+  "elapsed_seconds": 0.6407937460171524,
+  "generate_seconds": 0.5892488956451416,
+  "output_action": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "llm_text": "<|im_start|>assistant\n\u2190\u2190\u2190\u2190<|im_end|>"
+}

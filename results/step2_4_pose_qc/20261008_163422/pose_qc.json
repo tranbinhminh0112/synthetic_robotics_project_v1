@@ -1,0 +1,27 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "clips_checked": true,
+    "rejection_accounting_complete": true,
+    "manifest_written": true
+  },
+  "reasons": {
+    "accepted": 1
+  },
+  "clips": [
+    {
+      "clip_id": "office_seed0_ep1_full",
+      "gt_frames": 605,
+      "matched_frames": 605,
+      "coverage": 1.0,
+      "convention": "as_given",
+      "ate_rmse_m": 0.05052,
+      "scale": 0.92583,
+      "rpe_trans_m": 0.00836,
+      "rpe_rot_deg": 0.12552,
+      "frames": 603,
+      "accepted": true,
+      "reason": "accepted"
+    }
+  ]
+}

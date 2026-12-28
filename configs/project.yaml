@@ -1,0 +1,15 @@
+project:
+  name: g1-vln-lab
+  robot: unitree_g1
+  workflow_stages: [stage1_benchmark, stage2_synthetic, stage3_simulation, stage4_training]
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  outputs: outputs
+evaluation:
+  held_out_split: held_out
+  save_video: true
+  record_model_revision: true
+  record_scene_revision: true
+

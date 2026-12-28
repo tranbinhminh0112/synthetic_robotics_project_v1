@@ -1,0 +1,114 @@
+{
+  "gate_passed": true,
+  "layouts": [
+    {
+      "layout_id": "office_seed0",
+      "seed": 0,
+      "dir": "/home/ubuntu/github/robotics project/layouts/generated/office_seed0",
+      "corridor_length_m": 17.03181761176121,
+      "corridor_width_m": 2.0,
+      "num_rooms": 4,
+      "num_objects": 11,
+      "num_walls": 20,
+      "rooms": [
+        "kitchen",
+        "server_room",
+        "manager_office",
+        "lab_room"
+      ],
+      "checks": {
+        "mjcf_compiles": true,
+        "ngeom": 31,
+        "corridor_clear": true,
+        "corridor_intruders": [],
+        "rooms_disjoint": true,
+        "overlapping_rooms": [],
+        "doors_in_room_span": true,
+        "bad_doors": [],
+        "every_room_has_furniture": true
+      },
+      "ok": true
+    },
+    {
+      "layout_id": "office_seed1",
+      "seed": 1,
+      "dir": "/home/ubuntu/github/robotics project/layouts/generated/office_seed1",
+      "corridor_length_m": 16.276815499288848,
+      "corridor_width_m": 2.0,
+      "num_rooms": 3,
+      "num_objects": 9,
+      "num_walls": 16,
+      "rooms": [
+        "open_office",
+        "kitchen",
+        "lounge"
+      ],
+      "checks": {
+        "mjcf_compiles": true,
+        "ngeom": 25,
+        "corridor_clear": true,
+        "corridor_intruders": [],
+        "rooms_disjoint": true,
+        "overlapping_rooms": [],
+        "doors_in_room_span": true,
+        "bad_doors": [],
+        "every_room_has_furniture": true
+      },
+      "ok": true
+    },
+    {
+      "layout_id": "office_seed2",
+      "seed": 2,
+      "dir": "/home/ubuntu/github/robotics project/layouts/generated/office_seed2",
+      "corridor_length_m": 14.366339149620295,
+      "corridor_width_m": 2.0,
+      "num_rooms": 3,
+      "num_objects": 7,
+      "num_walls": 16,
+      "rooms": [
+        "kitchen",
+        "reception",
+        "manager_office"
+      ],
+      "checks": {
+        "mjcf_compiles": true,
+        "ngeom": 23,
+        "corridor_clear": true,
+        "corridor_intruders": [],
+        "rooms_disjoint": true,
+        "overlapping_rooms": [],
+        "doors_in_room_span": true,
+        "bad_doors": [],
+        "every_room_has_furniture": true
+      },
+      "ok": true
+    },
+    {
+      "layout_id": "office_seed3",
+      "seed": 3,
+      "dir": "/home/ubuntu/github/robotics project/layouts/generated/office_seed3",
+      "corridor_length_m": 16.370563642508664,
+      "corridor_width_m": 2.0,
+      "num_rooms": 3,
+      "num_objects": 6,
+      "num_walls": 16,
+      "rooms": [
+        "storage_room",
+        "meeting_room",
+        "reception"
+      ],
+      "checks": {
+        "mjcf_compiles": true,
+        "ngeom": 22,
+        "corridor_clear": true,
+        "corridor_intruders": [],
+        "rooms_disjoint": true,
+        "overlapping_rooms": [],
+        "doors_in_room_span": true,
+        "bad_doors": [],
+        "every_room_has_furniture": true
+      },
+      "ok": true
+    }
+  ]
+}

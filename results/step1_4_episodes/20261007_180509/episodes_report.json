@@ -1,0 +1,193 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "test_episode_count": true,
+    "all_have_reference_path": true,
+    "lengths_in_band": true,
+    "not_straight_lines": true,
+    "all_have_instructions": true,
+    "test_layouts_disjoint_from_train": true
+  },
+  "manifests": {
+    "train": {
+      "path": "episodes/manifest_train.jsonl",
+      "count": 18,
+      "sha256": "b265653e2f51b630ccbf68dd9ad1f86b480e1c99ed1ed2ddbf3da609fd0e40bc"
+    },
+    "test": {
+      "path": "episodes/manifest_test.jsonl",
+      "count": 10,
+      "sha256": "e7f16b6e068b6c4f3d736c168301fc724b032c6cca3d7e23f19924ba53b01460"
+    }
+  },
+  "layouts": [
+    {
+      "layout_id": "office_seed0",
+      "split": "train",
+      "episodes": 8,
+      "requested": 10,
+      "grid_shape": [
+        255,
+        388
+      ],
+      "grid_free_fraction": 0.6234081261370528,
+      "lengths_m": [
+        5.4536,
+        7.6092,
+        10.2092,
+        9.0192,
+        5.6728,
+        5.5935,
+        5.6506,
+        5.4592
+      ],
+      "tortuosity": [
+        1.4614,
+        1.2462,
+        1.3964,
+        1.2803,
+        1.2805,
+        1.3463,
+        1.1645,
+        1.2305
+      ]
+    },
+    {
+      "layout_id": "office_seed1",
+      "split": "train",
+      "episodes": 10,
+      "requested": 10,
+      "grid_shape": [
+        240,
+        373
+      ],
+      "grid_free_fraction": 0.6511617515638963,
+      "lengths_m": [
+        7.4278,
+        10.2763,
+        8.7663,
+        8.1406,
+        8.0728,
+        8.6971,
+        13.7278,
+        9.8213,
+        11.2991,
+        9.687
+      ],
+      "tortuosity": [
+        1.8213,
+        1.6,
+        2.3587,
+        1.4876,
+        1.91,
+        1.5256,
+        1.7682,
+        1.539,
+        2.8354,
+        1.6318
+      ]
+    },
+    {
+      "layout_id": "office_seed2",
+      "split": "test",
+      "episodes": 5,
+      "requested": 5,
+      "grid_shape": [
+        269,
+        335
+      ],
+      "grid_free_fraction": 0.6765577317871608,
+      "lengths_m": [
+        10.642,
+        10.1113,
+        8.5684,
+        12.2299,
+        11.6906
+      ],
+      "tortuosity": [
+        1.2394,
+        1.188,
+        1.1935,
+        1.3016,
+        1.9654
+      ]
+    },
+    {
+      "layout_id": "office_seed3",
+      "split": "test",
+      "episodes": 5,
+      "requested": 5,
+      "grid_shape": [
+        235,
+        375
+      ],
+      "grid_free_fraction": 0.6700028368794326,
+      "lengths_m": [
+        11.4962,
+        13.0056,
+        10.5985,
+        12.6527,
+        7.8542
+      ],
+      "tortuosity": [
+        1.5574,
+        1.5314,
+        1.3597,
+        1.5024,
+        1.2196
+      ]
+    }
+  ],
+  "test_instructions": [
+    {
+      "episode_id": "office_seed2_ep0",
+      "instruction": "Walk from the corridor along the corridor, go to the manager office and stop inside it.",
+      "source": "template"
+    },
+    {
+      "episode_id": "office_seed2_ep1",
+      "instruction": "Walk from the manager office along the corridor, go into the reception and stop next to the desk.",
+      "source": "template"
+    },
+    {
+      "episode_id": "office_seed2_ep2",
+      "instruction": "Walk from the manager office along the corridor, go into the reception and stop next to the cabinet.",
+      "source": "template"
+    },
+    {
+      "episode_id": "office_seed2_ep3",
+      "instruction": "Walk from the corridor along the corridor, go into the manager office and stop next to the desk.",
+      "source": "template"
+    },
+    {
+      "episode_id": "office_seed2_ep4",
+      "instruction": "Walk from the kitchen along the corridor, go into the reception and stop next to the desk.",
+      "source": "template"
+    },
+    {
+      "episode_id": "office_seed3_ep0",
+      "instruction": "Walk from the reception along the corridor, go into the meeting room and stop next to the desk.",
+      "source": "template"
+    },
+    {
+      "episode_id": "office_seed3_ep1",
+      "instruction": "Walk from the meeting room along the corridor, go to the storage room and stop inside it.",
+      "source": "template"
+    },
+    {
+      "episode_id": "office_seed3_ep2",
+      "instruction": "Walk from the corridor along the corridor, go to the reception and stop inside it.",
+      "source": "template"
+    },
+    {
+      "episode_id": "office_seed3_ep3",
+      "instruction": "Walk from the reception along the corridor, go to the meeting room and stop inside it.",
+      "source": "template"
+    },
+    {
+      "episode_id": "office_seed3_ep4",
+      "instruction": "Walk from the corridor along the corridor, go into the meeting room and stop next to the desk.",
+      "source": "template"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "clips": 2,
+  "judged": 2,
+  "accepted": 2,
+  "rejected": 0,
+  "rejection_rate": 0.0,
+  "by_primary_reason": {},
+  "by_any_reason": {},
+  "oov_tokens": [],
+  "mode": "vlm",
+  "model": "Qwen3.8-27B-FP8"
+}

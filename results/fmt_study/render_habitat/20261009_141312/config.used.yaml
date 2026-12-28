@@ -1,0 +1,17 @@
+# Data-format study: render routes in Habitat as StreamVLN trajectories (R1).
+seed: 0
+results_subdir: fmt_study/render_habitat
+scene_root: data/mp3d/scene_datasets      # route "scene" fields are relative to this
+camera:
+  # The G1 head camera chosen in Stage 1 IS the VLN-CE camera: 640x480,
+  # HFOV 79 deg, 1.25 m above the floor (configs/adapters.yaml).
+  width: 640
+  height: 480
+  hfov_deg: 79
+  height_m: 1.25
+actions:
+  forward_m: 0.25     # VLN-CE / StreamVLN prompt: 25 cm
+  turn_deg: 15        # 15 degrees
+  waypoint_radius_m: 0.5
+  max_steps: 500
+  max_end_error_m: 1.0

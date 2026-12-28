@@ -1,0 +1,139 @@
+{
+  "base_model": "/home/ubuntu/github/robotics project/data/raw/stage1/internvl3_1b",
+  "checkpoint": "/home/ubuntu/github/robotics project/data/raw/stage1/tic_vla_release/TIC-VLA-model.ckpt",
+  "image": "/home/ubuntu/github/robotics project/third_party/stage1/InternNav/assets/realworld_sample_data1/debug_raw_0000.jpg",
+  "instruction": "Turn around and walk out of this office. Turn towards your slight right at the chair. Move forward to the walkway and go near the red bin. You can see an open door on your right side, go inside the open door. Stop at the computer monitor.",
+  "robot_type": "wheeled robot",
+  "seed": 0,
+  "load_seconds": 4.068457613000646,
+  "elapsed_seconds": 2.2893049150006846,
+  "kv_cache_available": true,
+  "vlm_text": "<think>\nI am beside an office wall with a potted plant and a quiet doorway, currently stationary. The closest obstacle is the wall and plant at my right-front. They are static. I have not begun the wrap-around step. I should now turn around and proceed with a gentle right toward the chair, moving near the potted plant with wide clearance.\n</think>\n<answer>(-0.15, -0.30, -2.04), (-0.59, -0.77, -2.20), (-1.40, -1.69, -2.28)</answer>",
+  "waypoints_shape": [
+    1,
+    30,
+    2
+  ],
+  "waypoints": [
+    [
+      -0.07373046875,
+      0.01220703125
+    ],
+    [
+      -0.07861328125,
+      -0.0074462890625
+    ],
+    [
+      -0.08837890625,
+      0.01202392578125
+    ],
+    [
+      -0.0810546875,
+      -0.0103759765625
+    ],
+    [
+      -0.0625,
+      -0.00927734375
+    ],
+    [
+      -0.06494140625,
+      -0.006378173828125
+    ],
+    [
+      -0.0294189453125,
+      -0.0218505859375
+    ],
+    [
+      -0.0198974609375,
+      -0.0198974609375
+    ],
+    [
+      -0.0203857421875,
+      -0.025390625
+    ],
+    [
+      -0.0157470703125,
+      -0.048828125
+    ],
+    [
+      0.00872802734375,
+      -0.042724609375
+    ],
+    [
+      -0.004241943359375,
+      -0.052978515625
+    ],
+    [
+      0.0079345703125,
+      -0.08203125
+    ],
+    [
+      -0.0142822265625,
+      -0.061279296875
+    ],
+    [
+      0.040771484375,
+      -0.080078125
+    ],
+    [
+      -0.026611328125,
+      -0.051513671875
+    ],
+    [
+      -0.00506591796875,
+      -0.07275390625
+    ],
+    [
+      -0.00141143798828125,
+      -0.05908203125
+    ],
+    [
+      0.0147705078125,
+      -0.07275390625
+    ],
+    [
+      0.0101318359375,
+      -0.0771484375
+    ],
+    [
+      -0.01513671875,
+      -0.0498046875
+    ],
+    [
+      0.0128173828125,
+      -0.07958984375
+    ],
+    [
+      0.0208740234375,
+      -0.1044921875
+    ],
+    [
+      -0.0084228515625,
+      -0.125
+    ],
+    [
+      0.00970458984375,
+      -0.1513671875
+    ],
+    [
+      -0.0478515625,
+      -0.028564453125
+    ],
+    [
+      -0.02392578125,
+      -0.0908203125
+    ],
+    [
+      -0.0218505859375,
+      -0.10986328125
+    ],
+    [
+      -0.0390625,
+      -0.10888671875
+    ],
+    [
+      -0.04541015625,
+      -0.115234375
+    ]
+  ]
+}

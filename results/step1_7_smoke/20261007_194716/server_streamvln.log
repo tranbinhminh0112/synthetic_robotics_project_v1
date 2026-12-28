@@ -1,0 +1,61 @@
+[streamvln] loading...
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Please install petrel_client to Client.
+The checkpoint seems to contain `vision_tower` weights: `mm_tunable_parts` contains `mm_vision_tower`.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.56it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  9.22it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  8.78it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  9.15it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  9.05it/s]
+num_frames: 32, num_future_steps: 4, num_history: 8
+[streamvln] ready: {'model': 'streamvln', 'num_frames': 32, 'num_history': 8, 'num_future_steps': 4, 'attention': 'flash_attention_2', 'uses_depth': False}
+[streamvln] listening on 127.0.0.1:8802
+/home/ubuntu/github/robotics project/stage1/envs/streamvln-blackwell/lib/python3.9/site-packages/transformers/generation/configuration_utils.py:601: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/streamvln-blackwell/lib/python3.9/site-packages/transformers/generation/configuration_utils.py:606: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/streamvln-blackwell/lib/python3.9/site-packages/transformers/generation/configuration_utils.py:623: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+From v4.47 onwards, when a model cache is to be returned, `generate` will return a `Cache` instance instead by default (as opposed to the legacy tuple of tuples format). If you want to keep returning the legacy format, please set `return_legacy_cache=True`.
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the manager office and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.7715773582458496
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.25721216201782227
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.26083850860595703
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.2550826072692871
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.2619788646697998
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.2610137462615967
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.26282286643981934
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.26494312286376953
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the manager office and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.4790046215057373
+<|im_start|>assistant
+↑↑→→<|im_end|>
+promt you can see <image>
+generate: 0.26821398735046387
+<|im_start|>assistant
+↑↑↑STOP<|im_end|>

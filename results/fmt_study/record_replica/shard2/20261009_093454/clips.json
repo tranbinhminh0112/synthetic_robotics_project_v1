@@ -1,0 +1,650 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "enough_clips": true,
+    "frames_per_clip": true,
+    "all_modalities_present": true,
+    "pose_log_present": true,
+    "depth_metres_written": true
+  },
+  "clips": [
+    {
+      "clip_id": "zsNo4HB9uLZ_r001_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r001",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.",
+      "goal": {
+        "position_xy": [
+          15.608894348144531,
+          -0.19392341375350952
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "dining room",
+        "target_room": "dining room"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 2.101,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r001_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r001",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight across the family room past the table and the pictures on the wall. Continue past the large window with the plants until you reach the dining room.",
+      "goal": {
+        "position_xy": [
+          15.608894348144531,
+          -0.19392341375350952
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "dining room",
+        "target_room": "dining room"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 1.808,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r003_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r003",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the doorway into the office, passing the shelving unit on your right. Stop in front of the three windows.",
+      "goal": {
+        "position_xy": [
+          3.633310317993164,
+          4.869399070739746
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "office",
+        "target_room": "office"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 2.118,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r003_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r003",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the doorway into the office, passing the shelving unit on your right. Stop in front of the three windows.",
+      "goal": {
+        "position_xy": [
+          3.633310317993164,
+          4.869399070739746
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "office",
+        "target_room": "office"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 2.213,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r003_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r003",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the doorway into the office, passing the shelving unit on your right. Stop in front of the three windows.",
+      "goal": {
+        "position_xy": [
+          3.633310317993164,
+          4.869399070739746
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "office",
+        "target_room": "office"
+      },
+      "frames": 58,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 2.417,
+      "t_start_s": 10.68,
+      "t_end_s": 12.96,
+      "trajectory_length_m": 1.177,
+      "termination": "goal",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r005_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r005",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the hallway past the large mirrored wall on your left until you enter the family room. Stop when you reach the seating area with the tv monitor and the picture on the wall.",
+      "goal": {
+        "position_xy": [
+          10.168845176696777,
+          -3.4367809295654297
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "family room",
+        "target_room": "family room"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 1.503,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r005_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r005",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the hallway past the large mirrored wall on your left until you enter the family room. Stop when you reach the seating area with the tv monitor and the picture on the wall.",
+      "goal": {
+        "position_xy": [
+          10.168845176696777,
+          -3.4367809295654297
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "family room",
+        "target_room": "family room"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 1.562,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r005_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r005",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the hallway past the large mirrored wall on your left until you enter the family room. Stop when you reach the seating area with the tv monitor and the picture on the wall.",
+      "goal": {
+        "position_xy": [
+          10.168845176696777,
+          -3.4367809295654297
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "family room",
+        "target_room": "family room"
+      },
+      "frames": 112,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 4.667,
+      "t_start_s": 10.68,
+      "t_end_s": 15.12,
+      "trajectory_length_m": 1.483,
+      "termination": "goal",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r007_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r007",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the family room past the seating and pictures on the wall. Continue into the hallway and stop when you see the large clock hanging on the wall to your right.",
+      "goal": {
+        "position_xy": [
+          8.99305248260498,
+          0.2003737837076187
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 1.137,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r007_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r007",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the family room past the seating and pictures on the wall. Continue into the hallway and stop when you see the large clock hanging on the wall to your right.",
+      "goal": {
+        "position_xy": [
+          8.99305248260498,
+          0.2003737837076187
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 1.44,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r007_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r007",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the family room past the seating and pictures on the wall. Continue into the hallway and stop when you see the large clock hanging on the wall to your right.",
+      "goal": {
+        "position_xy": [
+          8.99305248260498,
+          0.2003737837076187
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 83,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 3.458,
+      "t_start_s": 10.68,
+      "t_end_s": 13.96,
+      "trajectory_length_m": 1.657,
+      "termination": "goal",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    }
+  ]
+}

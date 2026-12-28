@@ -1,0 +1,24 @@
+{
+  "scene": "zsNo4HB9uLZ",
+  "source": "data/raw/stage1/eval/datasets/r2r/val_unseen/val_unseen.json.gz",
+  "episodes": 300,
+  "trajectories": 100,
+  "thin_episodes": 10,
+  "thin_ids": [
+    385,
+    87,
+    145,
+    73,
+    910,
+    163,
+    15,
+    1686,
+    1734,
+    968
+  ],
+  "sha256": {
+    "episodes.json.gz": "1390a7d20c7928e4a961dc108739fc55e35d61a10164c5045258e92891807da1",
+    "episodes_thin.json.gz": "f1d3631bc9efd97b1b568574334689a39054c6e864926d8271e9c498a89b4e57",
+    "forbidden_pairs.json": "5692fa717517c649cae939e4797e1671a3255113859e02dc4e8430b1d9d5daa6"
+  }
+}

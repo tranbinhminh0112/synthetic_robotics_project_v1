@@ -1,0 +1,35 @@
+{
+  "routes": [
+    {
+      "id": "zsNo4HB9uLZ_r000",
+      "frames": 60,
+      "pos_err_m_mean": 0.082,
+      "pos_err_m_max": 0.458,
+      "heading_err_deg_mean": 4.06,
+      "violations": 5,
+      "violation_fraction": 0.083,
+      "kept": true
+    },
+    {
+      "id": "zsNo4HB9uLZ_r001",
+      "frames": 29,
+      "pos_err_m_mean": 0.118,
+      "pos_err_m_max": 0.844,
+      "heading_err_deg_mean": 4.5,
+      "violations": 5,
+      "violation_fraction": 0.172,
+      "kept": false
+    },
+    {
+      "id": "zsNo4HB9uLZ_r002",
+      "frames": 56,
+      "pos_err_m_mean": 0.107,
+      "pos_err_m_max": 0.439,
+      "heading_err_deg_mean": 3.17,
+      "violations": 4,
+      "violation_fraction": 0.071,
+      "kept": true
+    }
+  ],
+  "kept": 2
+}

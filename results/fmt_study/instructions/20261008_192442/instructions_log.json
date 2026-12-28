@@ -1,0 +1,64 @@
+{
+  "style_examples": [
+    "Turn around and enter the archway. Go down the hallway. Cross to the left hall and turn right and then turn right at the thermostat again.",
+    "Exit the bathroom then turn left. Go past the bed and wait near the small round table with the chairs.",
+    "Walk through the bedroom past the desk and bed. Walk out of the door ahead into the hallway. Stop at the first closed door in the hall that is opposite a cabinet area.",
+    "Walk across work room to table with yellow chairs. Stop at the yellow chairs.",
+    "Turn to your left and go down the hallway on your right. Walking past the water dispense. Continue down that hallway until you hit a set of wooden doors with glass panes. Enter through those doors and wait right before the large column in the center."
+  ],
+  "routes": [
+    {
+      "id": "zsNo4HB9uLZ_r000",
+      "accepted": [
+        "Turn right and head down the hallway past the office with the letter wall. Continue into the kitchen and stop at the island counter.",
+        "Turn right and walk down the hallway past the office. Continue into the kitchen and stop at the counter."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right and head down the hallway past the office with the letter wall. Continue into the kitchen and stop at the island counter.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and walk down the hallway past the office. Continue into the kitchen and stop at the counter.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r001",
+      "accepted": [
+        "Turn left into the office and walk past the shelving unit and desk. Turn left again into the bedroom and stop near the bed.",
+        "Turn left into the office, then turn left again to enter the bedroom. Stop near the bed."
+      ],
+      "attempts": [
+        {
+          "text": "Turn left into the office and walk past the shelving unit and desk. Turn left again into the bedroom and stop near the bed.",
+          "rejected": []
+        },
+        {
+          "text": "Turn left into the office, then turn left again to enter the bedroom. Stop near the bed.",
+          "rejected": []
+        }
+      ]
+    },
+    {
+      "id": "zsNo4HB9uLZ_r002",
+      "accepted": [
+        "Turn right and walk past the cabinet and the framed pictures on the wall. Continue into the dining room and stop next to the table.",
+        "Turn right and walk toward the dining table. Stop at the table in the dining room."
+      ],
+      "attempts": [
+        {
+          "text": "Turn right and walk past the cabinet and the framed pictures on the wall. Continue into the dining room and stop next to the table.",
+          "rejected": []
+        },
+        {
+          "text": "Turn right and walk toward the dining table. Stop at the table in the dining room.",
+          "rejected": []
+        }
+      ]
+    }
+  ],
+  "attempts": 6,
+  "accepted": 6
+}

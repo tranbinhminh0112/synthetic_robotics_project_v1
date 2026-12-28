@@ -1,0 +1,873 @@
+[ticvla] loading...
+FlashAttention2 is not installed.
+[INIT] Initializing kv_cache_proj with feat_dim=128 (kv_num_heads=2, kv_head_dim=64)
+[INIT] Using num_action_chunks=30
+[ticvla] ready: {'model': 'tic_vla', 'robot_type': 'legged robot', 'replan_every': 50, 'max_waypoints': 30, 'plan_source': 'action-expert waypoints[0] (body frame, metres); stop from text 9 s plan', 'stop_radius_m': 0.25, 'stop_confirmations': 3}
+[ticvla] listening on 127.0.0.1:8823
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 0.0s. No waypoints available.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=0, completed_at_step=0, step_delay=0, latency=2.527s
+[ticvla-adapter] step=0 imgs=1 text=[(0.55, 0.3), (1.49, 1.03), (2.63, 1.71)] expert_end=(0.74, 0.32) expert_reach=0.83 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 1.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=50, completed_at_step=50, step_delay=0, latency=2.156s
+[ticvla-adapter] step=50 imgs=1 text=[(1.32, 0.26), (2.59, 0.73), (3.87, 1.24)] expert_end=(1.12, 0.34) expert_reach=1.17 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 2.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=100, completed_at_step=100, step_delay=0, latency=2.338s
+[ticvla-adapter] step=100 imgs=1 text=[(1.32, 0.29), (2.62, 0.65), (3.93, 0.98)] expert_end=(1.3, 0.26) expert_reach=1.32 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 3.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=150, completed_at_step=150, step_delay=0, latency=2.459s
+[ticvla-adapter] step=150 imgs=2 text=[(1.24, 0.35), (2.56, 0.65), (3.87, 0.99)] expert_end=(1.54, 0.25) expert_reach=1.56 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 4.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00), (0.38, 0.05, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=200, completed_at_step=200, step_delay=0, latency=2.550s
+[ticvla-adapter] step=200 imgs=2 text=[(1.26, 0.09), (2.62, 0.15), (3.98, 0.05)] expert_end=(1.64, 0.04) expert_reach=1.64 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 5.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00), (0.38, 0.05, 0.00), (0.49, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=250, completed_at_step=250, step_delay=0, latency=2.725s
+[ticvla-adapter] step=250 imgs=2 text=[(1.32, -0.03), (2.65, -0.39), (3.97, -0.6)] expert_end=(1.51, -0.13) expert_reach=1.51 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 6.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00), (0.38, 0.05, 0.00), (0.49, 0.02, 0.00), (0.44, -0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=300, completed_at_step=300, step_delay=0, latency=2.936s
+[ticvla-adapter] step=300 imgs=3 text=[(1.32, 0.25), (2.65, 0.49), (3.98, 0.59)] expert_end=(1.39, 0.02) expert_reach=1.39 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 7.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00), (0.38, 0.05, 0.00), (0.49, 0.02, 0.00), (0.44, -0.01, 0.00), (0.48, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=350, completed_at_step=350, step_delay=0, latency=2.905s
+[ticvla-adapter] step=350 imgs=3 text=[(1.34, 0.15), (2.7, 0.25), (4.05, 0.11)] expert_end=(1.58, 0.07) expert_reach=1.58 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 8.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00), (0.38, 0.05, 0.00), (0.49, 0.02, 0.00), (0.44, -0.01, 0.00), (0.48, 0.01, 0.00), (0.52, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=400, completed_at_step=400, step_delay=0, latency=3.277s
+[ticvla-adapter] step=400 imgs=3 text=[] expert_end=(0.89, 0.04) expert_reach=0.89 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 9.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00), (0.38, 0.05, 0.00), (0.49, 0.02, 0.00), (0.44, -0.01, 0.00), (0.48, 0.01, 0.00), (0.52, 0.02, 0.00), (0.38, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=450, completed_at_step=450, step_delay=0, latency=3.887s
+[ticvla-adapter] step=450 imgs=4 text=[(1.32, 0.19), (2.65, 0.46), (3.97, 0.7)] expert_end=(1.19, 0.1) expert_reach=1.19 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 10.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00), (0.38, 0.05, 0.00), (0.49, 0.02, 0.00), (0.44, -0.01, 0.00), (0.48, 0.01, 0.00), (0.52, 0.02, 0.00), (0.38, 0.03, 0.00), (0.40, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=500, completed_at_step=500, step_delay=0, latency=3.685s
+[ticvla-adapter] step=500 imgs=4 text=[] expert_end=(0.72, -0.01) expert_reach=0.72 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 11.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00), (0.38, 0.05, 0.00), (0.49, 0.02, 0.00), (0.44, -0.01, 0.00), (0.48, 0.01, 0.00), (0.52, 0.02, 0.00), (0.38, 0.03, 0.00), (0.40, 0.04, 0.00), (0.31, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=550, completed_at_step=550, step_delay=0, latency=3.797s
+[ticvla-adapter] step=550 imgs=4 text=[] expert_end=(0.23, 0.01) expert_reach=0.23 still=0 sentinel=1 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 12.0s. (a list of waypoints 1s in between): (0.17, 0.06, 0.00), (0.21, 0.04, 0.00), (0.32, 0.05, 0.00), (0.38, 0.05, 0.00), (0.49, 0.02, 0.00), (0.44, -0.01, 0.00), (0.48, 0.01, 0.00), (0.52, 0.02, 0.00), (0.38, 0.03, 0.00), (0.40, 0.04, 0.00), (0.31, 0.01, 0.00), (-0.01, -0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=600, completed_at_step=600, step_delay=0, latency=3.550s
+[ticvla-adapter] step=600 imgs=4 text=[] expert_end=(0.11, 0.01) expert_reach=0.14 still=0 sentinel=2 stop=True
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 0.0s. No waypoints available.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=0, completed_at_step=0, step_delay=0, latency=2.663s
+[ticvla-adapter] step=0 imgs=1 text=[(1.23, 0.05), (2.59, 0.15), (3.94, 0.19)] expert_end=(1.12, 0.02) expert_reach=1.13 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 1.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=50, completed_at_step=50, step_delay=0, latency=2.977s
+[ticvla-adapter] step=50 imgs=1 text=[(1.31, 0.29), (2.62, 0.55), (3.94, 0.75)] expert_end=(1.47, 0.2) expert_reach=1.48 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 2.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=100, completed_at_step=100, step_delay=0, latency=3.562s
+[ticvla-adapter] step=100 imgs=1 text=[(1.33, 0.15), (2.68, 0.15), (3.99, -0.09)] expert_end=(1.36, -0.0) expert_reach=1.36 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 3.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00), (0.50, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=150, completed_at_step=150, step_delay=0, latency=3.547s
+[ticvla-adapter] step=150 imgs=2 text=[(1.33, 0.15), (2.69, 0.03), (3.98, -0.37)] expert_end=(1.34, -0.04) expert_reach=1.34 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 4.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00), (0.50, 0.01, 0.00), (0.48, -0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=200, completed_at_step=200, step_delay=0, latency=3.594s
+[ticvla-adapter] step=200 imgs=2 text=[(1.33, 0.19), (2.65, 0.39), (3.97, 0.19)] expert_end=(1.28, 0.06) expert_reach=1.28 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 5.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00), (0.50, 0.01, 0.00), (0.48, -0.00, 0.00), (0.50, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=250, completed_at_step=250, step_delay=0, latency=3.400s
+[ticvla-adapter] step=250 imgs=2 text=[(1.34, -0.26), (2.69, -0.43), (3.92, -0.19)] expert_end=(1.3, -0.17) expert_reach=1.31 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 6.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00), (0.50, 0.01, 0.00), (0.48, -0.00, 0.00), (0.50, 0.01, 0.00), (0.40, -0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=300, completed_at_step=300, step_delay=0, latency=3.347s
+[ticvla-adapter] step=300 imgs=3 text=[(1.33, 0.19), (1.79, 0.63), (1.79, 1.39)] expert_end=(0.96, 0.37) expert_reach=1.03 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 7.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00), (0.50, 0.01, 0.00), (0.48, -0.00, 0.00), (0.50, 0.01, 0.00), (0.40, -0.01, 0.00), (0.24, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=350, completed_at_step=350, step_delay=0, latency=3.325s
+[ticvla-adapter] step=350 imgs=3 text=[(-0.35, -0.39), (-0.86, -0.52), (-1.39, -1.29)] expert_end=(0.52, -0.26) expert_reach=0.65 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 8.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00), (0.50, 0.01, 0.00), (0.48, -0.00, 0.00), (0.50, 0.01, 0.00), (0.40, -0.01, 0.00), (0.24, 0.03, 0.00), (0.16, -0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=400, completed_at_step=400, step_delay=0, latency=3.227s
+[ticvla-adapter] step=400 imgs=3 text=[(1.32, 0.15), (1.99, 0.63), (1.99, 1.39)] expert_end=(0.54, 0.04) expert_reach=0.56 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 9.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00), (0.50, 0.01, 0.00), (0.48, -0.00, 0.00), (0.50, 0.01, 0.00), (0.40, -0.01, 0.00), (0.24, 0.03, 0.00), (0.16, -0.01, 0.00), (0.04, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=450, completed_at_step=450, step_delay=0, latency=3.202s
+[ticvla-adapter] step=450 imgs=4 text=[(-0.35, 0.25), (-0.89, 0.67), (-1.39, 1.99)] expert_end=(0.33, 0.27) expert_reach=0.43 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 10.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00), (0.50, 0.01, 0.00), (0.48, -0.00, 0.00), (0.50, 0.01, 0.00), (0.40, -0.01, 0.00), (0.24, 0.03, 0.00), (0.16, -0.01, 0.00), (0.04, 0.02, 0.00), (0.06, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=500, completed_at_step=500, step_delay=0, latency=3.724s
+[ticvla-adapter] step=500 imgs=4 text=[] expert_end=(0.1, 0.03) expert_reach=0.10 still=0 sentinel=1 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the manager office and stop inside it.
+From 0.0s to current timestamp time is 11.0s. (a list of waypoints 1s in between): (0.37, -0.00, 0.00), (0.43, 0.04, 0.00), (0.50, 0.01, 0.00), (0.48, -0.00, 0.00), (0.50, 0.01, 0.00), (0.40, -0.01, 0.00), (0.24, 0.03, 0.00), (0.16, -0.01, 0.00), (0.04, 0.02, 0.00), (0.06, 0.03, 0.00), (0.01, -0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=550, completed_at_step=550, step_delay=0, latency=3.938s
+[ticvla-adapter] step=550 imgs=4 text=[] expert_end=(0.13, 0.03) expert_reach=0.14 still=0 sentinel=2 stop=True
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 0.0s. No waypoints available.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=0, completed_at_step=0, step_delay=0, latency=3.024s
+[ticvla-adapter] step=0 imgs=1 text=[(1.32, 0.15), (2.65, 0.35), (3.97, 0.25)] expert_end=(0.97, 0.04) expert_reach=0.97 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 1.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=50, completed_at_step=50, step_delay=0, latency=3.103s
+[ticvla-adapter] step=50 imgs=1 text=[(0.88, 0.29), (1.93, 0.65), (2.91, 1.17)] expert_end=(0.96, 0.21) expert_reach=0.99 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 2.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=100, completed_at_step=100, step_delay=0, latency=3.056s
+[ticvla-adapter] step=100 imgs=1 text=[(-0.11, -0.09), (-0.65, 0.17), (-0.99, 1.2)] expert_end=(0.16, 0.25) expert_reach=0.30 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 3.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=150, completed_at_step=150, step_delay=0, latency=3.192s
+[ticvla-adapter] step=150 imgs=2 text=[(-0.12, 0.11), (-0.12, 0.56), (0.76, 1.65)] expert_end=(0.36, 0.29) expert_reach=0.47 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 4.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=200, completed_at_step=200, step_delay=0, latency=3.224s
+[ticvla-adapter] step=200 imgs=2 text=[(-0.25, 0.25), (-0.85, 0.49), (-1.28, 1.73)] expert_end=(0.12, 0.32) expert_reach=0.34 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 5.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=250, completed_at_step=250, step_delay=0, latency=3.239s
+[ticvla-adapter] step=250 imgs=2 text=[(-0.07, 0.06), (-0.66, 0.29), (-1.02, 1.49)] expert_end=(0.22, 0.28) expert_reach=0.36 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 6.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=300, completed_at_step=300, step_delay=0, latency=3.333s
+[ticvla-adapter] step=300 imgs=3 text=[(-0.26, -0.27), (-0.86, -0.49), (-1.29, -1.49)] expert_end=(0.29, -0.3) expert_reach=0.47 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 7.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=350, completed_at_step=350, step_delay=0, latency=3.536s
+[ticvla-adapter] step=350 imgs=3 text=[(-0.15, 0.15), (-0.68, 0.37), (-1.0, 1.59)] expert_end=(0.09, 0.12) expert_reach=0.15 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 8.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=400, completed_at_step=400, step_delay=0, latency=3.765s
+[ticvla-adapter] step=400 imgs=3 text=[(-0.11, 0.05), (-0.12, 0.56), (0.68, 1.73)] expert_end=(0.15, 0.38) expert_reach=0.41 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 9.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00), (0.10, 0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=450, completed_at_step=450, step_delay=0, latency=3.117s
+[ticvla-adapter] step=450 imgs=4 text=[(-0.25, 0.25), (-0.82, 0.27), (-1.26, 1.55)] expert_end=(0.17, 0.41) expert_reach=0.45 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 10.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00), (0.10, 0.00, 0.00), (-0.00, 0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=500, completed_at_step=500, step_delay=0, latency=3.486s
+[ticvla-adapter] step=500 imgs=4 text=[(-0.15, -0.15), (-0.76, -0.38), (-1.28, -1.39)] expert_end=(0.39, -0.28) expert_reach=0.52 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 11.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00), (0.10, 0.00, 0.00), (-0.00, 0.00, 0.00), (0.17, -0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=550, completed_at_step=550, step_delay=0, latency=3.457s
+[ticvla-adapter] step=550 imgs=4 text=[(-0.15, -0.15), (-0.68, -0.47), (-1.06, -1.29)] expert_end=(0.31, -0.41) expert_reach=0.55 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 12.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00), (0.10, 0.00, 0.00), (-0.00, 0.00, 0.00), (0.17, -0.04, 0.00), (0.13, -0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=600, completed_at_step=600, step_delay=0, latency=3.434s
+[ticvla-adapter] step=600 imgs=4 text=[(-0.15, 0.25), (-0.75, 0.55), (-1.06, 1.79)] expert_end=(0.24, -0.03) expert_reach=0.25 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 13.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00), (0.10, 0.00, 0.00), (-0.00, 0.00, 0.00), (0.17, -0.04, 0.00), (0.13, -0.03, 0.00), (-0.03, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=650, completed_at_step=650, step_delay=0, latency=3.367s
+[ticvla-adapter] step=650 imgs=4 text=[(-0.49, 0.35), (-0.99, 1.19), (-1.29, 2.49)] expert_end=(0.36, 0.29) expert_reach=0.46 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 14.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00), (0.10, 0.00, 0.00), (-0.00, 0.00, 0.00), (0.17, -0.04, 0.00), (0.13, -0.03, 0.00), (-0.03, 0.02, 0.00), (0.04, 0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=700, completed_at_step=700, step_delay=0, latency=3.619s
+[ticvla-adapter] step=700 imgs=4 text=[(-0.15, 0.15), (-0.76, 0.37), (-1.15, 1.59)] expert_end=(0.24, 0.3) expert_reach=0.39 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 15.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00), (0.10, 0.00, 0.00), (-0.00, 0.00, 0.00), (0.17, -0.04, 0.00), (0.13, -0.03, 0.00), (-0.03, 0.02, 0.00), (0.04, 0.00, 0.00), (-0.01, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=750, completed_at_step=750, step_delay=0, latency=4.056s
+[ticvla-adapter] step=750 imgs=4 text=[(-0.49, 0.35), (-0.98, 1.5), (-1.39, 2.81)] expert_end=(0.39, 0.35) expert_reach=0.53 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 16.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00), (0.10, 0.00, 0.00), (-0.00, 0.00, 0.00), (0.17, -0.04, 0.00), (0.13, -0.03, 0.00), (-0.03, 0.02, 0.00), (0.04, 0.00, 0.00), (-0.01, 0.01, 0.00), (0.11, 0.05, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=800, completed_at_step=800, step_delay=0, latency=4.248s
+[ticvla-adapter] step=800 imgs=4 text=[] expert_end=(0.02, 0.01) expert_reach=0.07 still=0 sentinel=1 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 17.0s. (a list of waypoints 1s in between): (0.27, 0.02, 0.00), (0.22, 0.02, 0.00), (0.03, -0.01, 0.00), (0.00, -0.01, 0.00), (0.01, 0.01, 0.00), (0.04, 0.02, 0.00), (0.10, -0.02, 0.00), (-0.01, 0.00, 0.00), (0.10, 0.00, 0.00), (-0.00, 0.00, 0.00), (0.17, -0.04, 0.00), (0.13, -0.03, 0.00), (-0.03, 0.02, 0.00), (0.04, 0.00, 0.00), (-0.01, 0.01, 0.00), (0.11, 0.05, 0.00), (-0.02, -0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=850, completed_at_step=850, step_delay=0, latency=4.300s
+[ticvla-adapter] step=850 imgs=4 text=[] expert_end=(0.05, -0.02) expert_reach=0.06 still=0 sentinel=2 stop=True
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 0.0s. No waypoints available.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=0, completed_at_step=0, step_delay=0, latency=3.101s
+[ticvla-adapter] step=0 imgs=1 text=[(0.56, -0.09), (1.85, -0.4), (3.15, -0.5)] expert_end=(1.13, -0.1) expert_reach=1.14 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 1.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=50, completed_at_step=50, step_delay=0, latency=2.927s
+[ticvla-adapter] step=50 imgs=1 text=[(1.08, 0.05), (2.38, 0.29), (3.73, 0.45)] expert_end=(1.46, 0.12) expert_reach=1.47 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 2.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=100, completed_at_step=100, step_delay=0, latency=3.166s
+[ticvla-adapter] step=100 imgs=1 text=[(1.32, 0.25), (2.65, 0.5), (3.97, 0.33)] expert_end=(1.47, 0.15) expert_reach=1.48 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 3.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=150, completed_at_step=150, step_delay=0, latency=3.608s
+[ticvla-adapter] step=150 imgs=2 text=[(1.29, 0.09), (2.39, 0.78), (3.63, 1.39)] expert_end=(1.25, 0.22) expert_reach=1.27 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 4.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=200, completed_at_step=200, step_delay=0, latency=2.899s
+[ticvla-adapter] step=200 imgs=2 text=[(1.33, 0.15), (2.65, 0.35), (3.97, 0.19)] expert_end=(1.28, 0.26) expert_reach=1.31 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 5.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=250, completed_at_step=250, step_delay=0, latency=3.081s
+[ticvla-adapter] step=250 imgs=2 text=[(1.32, 0.2), (2.65, 0.45), (3.97, 0.51)] expert_end=(1.34, 0.29) expert_reach=1.37 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 6.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=300, completed_at_step=300, step_delay=0, latency=3.081s
+[ticvla-adapter] step=300 imgs=3 text=[(1.24, 0.25), (2.59, 0.5), (3.92, 0.46)] expert_end=(1.35, 0.26) expert_reach=1.38 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 7.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=350, completed_at_step=350, step_delay=0, latency=3.055s
+[ticvla-adapter] step=350 imgs=3 text=[(1.32, 0.15), (2.66, 0.34), (3.99, 0.19)] expert_end=(1.54, 0.26) expert_reach=1.56 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 8.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=400, completed_at_step=400, step_delay=0, latency=2.991s
+[ticvla-adapter] step=400 imgs=3 text=[(-0.4, 0.35), (-0.09, 1.49), (0.27, 2.79)] expert_end=(0.99, 0.64) expert_reach=1.18 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 9.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=450, completed_at_step=450, step_delay=0, latency=3.697s
+[ticvla-adapter] step=450 imgs=4 text=[(-0.07, -0.05), (-0.65, 0.29), (-1.05, 1.49)] expert_end=(0.31, 0.29) expert_reach=0.42 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 10.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=500, completed_at_step=500, step_delay=0, latency=3.428s
+[ticvla-adapter] step=500 imgs=4 text=[(1.22, -0.05), (1.99, 0.77), (2.59, 1.59)] expert_end=(0.84, 0.39) expert_reach=0.93 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 11.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00), (0.01, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=550, completed_at_step=550, step_delay=0, latency=3.528s
+[ticvla-adapter] step=550 imgs=4 text=[(-0.41, 0.35), (-0.79, 1.1), (-1.07, 2.4)] expert_end=(0.36, 0.22) expert_reach=0.42 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 12.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00), (0.01, 0.03, 0.00), (-0.01, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=600, completed_at_step=600, step_delay=0, latency=3.541s
+[ticvla-adapter] step=600 imgs=4 text=[(-0.45, 0.25), (-0.75, 1.2), (-1.06, 2.52)] expert_end=(0.27, 0.27) expert_reach=0.38 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 13.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00), (0.01, 0.03, 0.00), (-0.01, 0.03, 0.00), (0.03, 0.12, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=650, completed_at_step=650, step_delay=0, latency=3.773s
+[ticvla-adapter] step=650 imgs=4 text=[(1.28, 0.05), (2.59, 0.39), (3.92, 0.59)] expert_end=(0.84, 0.26) expert_reach=0.88 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 14.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00), (0.01, 0.03, 0.00), (-0.01, 0.03, 0.00), (0.03, 0.12, 0.00), (0.16, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=700, completed_at_step=700, step_delay=0, latency=3.674s
+[ticvla-adapter] step=700 imgs=4 text=[(1.29, 0.35), (2.62, 0.65), (3.94, 0.78)] expert_end=(1.02, 0.37) expert_reach=1.09 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 15.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00), (0.01, 0.03, 0.00), (-0.01, 0.03, 0.00), (0.03, 0.12, 0.00), (0.16, 0.04, 0.00), (0.19, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=750, completed_at_step=750, step_delay=0, latency=3.911s
+[ticvla-adapter] step=750 imgs=4 text=[] expert_end=(0.07, 0.02) expert_reach=0.12 still=0 sentinel=1 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 16.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00), (0.01, 0.03, 0.00), (-0.01, 0.03, 0.00), (0.03, 0.12, 0.00), (0.16, 0.04, 0.00), (0.19, 0.04, 0.00), (-0.02, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=800, completed_at_step=800, step_delay=0, latency=3.798s
+[ticvla-adapter] step=800 imgs=4 text=[(1.34, 0.09), (2.69, 0.02), (3.99, -0.35)] expert_end=(0.82, 0.11) expert_reach=0.83 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 17.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00), (0.01, 0.03, 0.00), (-0.01, 0.03, 0.00), (0.03, 0.12, 0.00), (0.16, 0.04, 0.00), (0.19, 0.04, 0.00), (-0.02, 0.01, 0.00), (0.18, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=850, completed_at_step=850, step_delay=0, latency=4.094s
+[ticvla-adapter] step=850 imgs=4 text=[(1.37, 0.09), (2.72, 0.02), (3.82, -0.88)] expert_end=(1.14, -0.06) expert_reach=1.14 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 18.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00), (0.01, 0.03, 0.00), (-0.01, 0.03, 0.00), (0.03, 0.12, 0.00), (0.16, 0.04, 0.00), (0.19, 0.04, 0.00), (-0.02, 0.01, 0.00), (0.18, 0.01, 0.00), (0.22, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=900, completed_at_step=900, step_delay=0, latency=4.196s
+[ticvla-adapter] step=900 imgs=4 text=[] expert_end=(0.09, 0.02) expert_reach=0.14 still=0 sentinel=1 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the reception, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 19.0s. (a list of waypoints 1s in between): (0.24, -0.00, 0.00), (0.45, 0.03, 0.00), (0.50, 0.03, 0.00), (0.36, 0.05, 0.00), (0.31, 0.04, 0.00), (0.29, 0.05, 0.00), (0.34, 0.04, 0.00), (0.31, 0.04, 0.00), (0.01, 0.02, 0.00), (0.00, 0.02, 0.00), (0.01, 0.03, 0.00), (-0.01, 0.03, 0.00), (0.03, 0.12, 0.00), (0.16, 0.04, 0.00), (0.19, 0.04, 0.00), (-0.02, 0.01, 0.00), (0.18, 0.01, 0.00), (0.22, 0.03, 0.00), (0.00, -0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=950, completed_at_step=950, step_delay=0, latency=4.511s
+[ticvla-adapter] step=950 imgs=4 text=[] expert_end=(0.02, 0.03) expert_reach=0.06 still=0 sentinel=2 stop=True
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 0.0s. No waypoints available.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=0, completed_at_step=0, step_delay=0, latency=2.837s
+[ticvla-adapter] step=0 imgs=1 text=[(1.24, 0.1), (2.6, 0.23), (4.02, 0.37)] expert_end=(1.07, 0.12) expert_reach=1.08 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 1.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=50, completed_at_step=50, step_delay=0, latency=2.993s
+[ticvla-adapter] step=50 imgs=1 text=[(1.32, 0.15), (2.65, 0.35), (4.02, 0.49)] expert_end=(1.58, 0.18) expert_reach=1.59 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 2.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=100, completed_at_step=100, step_delay=0, latency=2.931s
+[ticvla-adapter] step=100 imgs=1 text=[(1.33, -0.09), (2.67, -0.19), (3.99, -0.19)] expert_end=(1.53, -0.01) expert_reach=1.53 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 3.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=150, completed_at_step=150, step_delay=0, latency=3.298s
+[ticvla-adapter] step=150 imgs=2 text=[(1.33, 0.09), (2.67, -0.03), (3.99, -0.35)] expert_end=(1.59, -0.02) expert_reach=1.59 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 4.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=200, completed_at_step=200, step_delay=0, latency=3.088s
+[ticvla-adapter] step=200 imgs=2 text=[(1.34, 0.15), (2.68, 0.09), (4.06, -0.13)] expert_end=(1.72, 0.05) expert_reach=1.72 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 5.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=250, completed_at_step=250, step_delay=0, latency=3.109s
+[ticvla-adapter] step=250 imgs=2 text=[(1.34, -0.15), (2.67, -0.35), (4.02, -0.54)] expert_end=(1.77, -0.02) expert_reach=1.77 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 6.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=300, completed_at_step=300, step_delay=0, latency=3.330s
+[ticvla-adapter] step=300 imgs=3 text=[(3.4, -0.29), (7.63, -0.57), (11.8, -0.89)] expert_end=(2.84, 0.04) expert_reach=2.84 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 7.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=350, completed_at_step=350, step_delay=0, latency=3.219s
+[ticvla-adapter] step=350 imgs=3 text=[(1.36, -0.24), (2.69, -0.5), (3.99, -0.77)] expert_end=(1.52, -0.09) expert_reach=1.52 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 8.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=400, completed_at_step=400, step_delay=0, latency=3.781s
+[ticvla-adapter] step=400 imgs=3 text=[] expert_end=(0.77, -0.02) expert_reach=0.77 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 9.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00), (0.34, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=450, completed_at_step=450, step_delay=0, latency=3.477s
+[ticvla-adapter] step=450 imgs=4 text=[(1.33, 0.09), (2.68, -0.07), (4.02, -0.29)] expert_end=(1.35, -0.06) expert_reach=1.35 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 10.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00), (0.34, 0.01, 0.00), (0.38, 0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=500, completed_at_step=500, step_delay=0, latency=5.002s
+[ticvla-adapter] step=500 imgs=4 text=[] expert_end=(0.88, -0.06) expert_reach=0.88 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 11.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00), (0.34, 0.01, 0.00), (0.38, 0.00, 0.00), (0.36, -0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=550, completed_at_step=550, step_delay=0, latency=4.563s
+[ticvla-adapter] step=550 imgs=4 text=[] expert_end=(0.45, 0.02) expert_reach=0.45 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 12.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00), (0.34, 0.01, 0.00), (0.38, 0.00, 0.00), (0.36, -0.00, 0.00), (0.06, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=600, completed_at_step=600, step_delay=0, latency=3.831s
+[ticvla-adapter] step=600 imgs=4 text=[(1.33, -0.24), (2.66, -0.45), (4.02, -0.65)] expert_end=(1.28, -0.02) expert_reach=1.28 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 13.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00), (0.34, 0.01, 0.00), (0.38, 0.00, 0.00), (0.36, -0.00, 0.00), (0.06, 0.02, 0.00), (0.34, -0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=650, completed_at_step=650, step_delay=0, latency=3.825s
+[ticvla-adapter] step=650 imgs=4 text=[(1.33, -0.26), (2.65, -0.46), (3.98, -0.61)] expert_end=(1.48, -0.09) expert_reach=1.49 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 14.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00), (0.34, 0.01, 0.00), (0.38, 0.00, 0.00), (0.36, -0.00, 0.00), (0.06, 0.02, 0.00), (0.34, -0.00, 0.00), (0.45, -0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=700, completed_at_step=700, step_delay=0, latency=4.284s
+[ticvla-adapter] step=700 imgs=4 text=[] expert_end=(0.89, 0.07) expert_reach=0.89 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 15.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00), (0.34, 0.01, 0.00), (0.38, 0.00, 0.00), (0.36, -0.00, 0.00), (0.06, 0.02, 0.00), (0.34, -0.00, 0.00), (0.45, -0.00, 0.00), (0.36, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=750, completed_at_step=750, step_delay=0, latency=3.705s
+[ticvla-adapter] step=750 imgs=4 text=[] expert_end=(0.68, 0.02) expert_reach=0.68 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 16.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00), (0.34, 0.01, 0.00), (0.38, 0.00, 0.00), (0.36, -0.00, 0.00), (0.06, 0.02, 0.00), (0.34, -0.00, 0.00), (0.45, -0.00, 0.00), (0.36, 0.03, 0.00), (0.27, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=800, completed_at_step=800, step_delay=0, latency=3.932s
+[ticvla-adapter] step=800 imgs=4 text=[] expert_end=(0.18, -0.0) expert_reach=0.18 still=0 sentinel=1 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the reception and stop inside it.
+From 0.0s to current timestamp time is 17.0s. (a list of waypoints 1s in between): (0.29, 0.03, 0.00), (0.45, 0.04, 0.00), (0.51, 0.01, 0.00), (0.50, 0.00, 0.00), (0.51, 0.02, 0.00), (0.51, 0.01, 0.00), (0.49, 0.02, 0.00), (0.48, -0.00, 0.00), (0.34, 0.01, 0.00), (0.38, 0.00, 0.00), (0.36, -0.00, 0.00), (0.06, 0.02, 0.00), (0.34, -0.00, 0.00), (0.45, -0.00, 0.00), (0.36, 0.03, 0.00), (0.27, 0.03, 0.00), (0.01, -0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=850, completed_at_step=850, step_delay=0, latency=4.367s
+[ticvla-adapter] step=850 imgs=4 text=[] expert_end=(0.15, 0.01) expert_reach=0.16 still=0 sentinel=2 stop=True
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 0.0s. No waypoints available.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=0, completed_at_step=0, step_delay=0, latency=3.535s
+[ticvla-adapter] step=0 imgs=1 text=[(1.33, 0.15), (2.68, 0.31), (4.03, 0.45)] expert_end=(1.2, 0.12) expert_reach=1.21 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 1.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=50, completed_at_step=50, step_delay=0, latency=3.536s
+[ticvla-adapter] step=50 imgs=1 text=[(1.3, 0.19), (2.65, 0.37), (3.98, 0.37)] expert_end=(1.37, 0.15) expert_reach=1.38 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 2.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=100, completed_at_step=100, step_delay=0, latency=3.353s
+[ticvla-adapter] step=100 imgs=1 text=[(1.31, 0.15), (2.66, 0.25), (3.51, 1.3)] expert_end=(1.38, 0.17) expert_reach=1.39 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 3.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=150, completed_at_step=150, step_delay=0, latency=3.589s
+[ticvla-adapter] step=150 imgs=2 text=[(1.34, 0.15), (2.68, 0.07), (3.92, -0.44)] expert_end=(1.42, -0.1) expert_reach=1.43 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 4.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00), (0.44, -0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=200, completed_at_step=200, step_delay=0, latency=3.548s
+[ticvla-adapter] step=200 imgs=2 text=[(1.32, 0.18), (1.79, 1.37), (1.79, 2.7)] expert_end=(1.2, 0.51) expert_reach=1.31 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 5.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00), (0.44, -0.01, 0.00), (0.28, 0.05, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=250, completed_at_step=250, step_delay=0, latency=3.734s
+[ticvla-adapter] step=250 imgs=2 text=[(-0.16, -0.15), (-0.71, -0.47), (-1.16, -0.09)] expert_end=(0.37, -0.04) expert_reach=0.44 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 6.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00), (0.44, -0.01, 0.00), (0.28, 0.05, 0.00), (0.02, -0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=300, completed_at_step=300, step_delay=0, latency=3.582s
+[ticvla-adapter] step=300 imgs=3 text=[(-0.35, 0.25), (-0.98, 0.57), (-1.49, 1.79)] expert_end=(0.33, 0.05) expert_reach=0.35 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 7.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00), (0.44, -0.01, 0.00), (0.28, 0.05, 0.00), (0.02, -0.00, 0.00), (0.01, 0.00, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=350, completed_at_step=350, step_delay=0, latency=3.477s
+[ticvla-adapter] step=350 imgs=3 text=[(-0.35, 0.25), (-0.96, 0.47), (-1.29, 1.69)] expert_end=(0.24, 0.12) expert_reach=0.28 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 8.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00), (0.44, -0.01, 0.00), (0.28, 0.05, 0.00), (0.02, -0.00, 0.00), (0.01, 0.00, 0.00), (0.01, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=400, completed_at_step=400, step_delay=0, latency=3.587s
+[ticvla-adapter] step=400 imgs=3 text=[(-0.25, -0.15), (-0.86, -0.47), (-1.37, -1.29)] expert_end=(0.34, -0.21) expert_reach=0.48 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 9.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00), (0.44, -0.01, 0.00), (0.28, 0.05, 0.00), (0.02, -0.00, 0.00), (0.01, 0.00, 0.00), (0.01, 0.01, 0.00), (0.12, -0.03, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=450, completed_at_step=450, step_delay=0, latency=3.873s
+[ticvla-adapter] step=450 imgs=4 text=[(1.32, 0.16), (1.79, 1.3), (1.78, 2.65)] expert_end=(0.65, 0.28) expert_reach=0.71 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 10.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00), (0.44, -0.01, 0.00), (0.28, 0.05, 0.00), (0.02, -0.00, 0.00), (0.01, 0.00, 0.00), (0.01, 0.01, 0.00), (0.12, -0.03, 0.00), (0.15, 0.05, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=500, completed_at_step=500, step_delay=0, latency=4.102s
+[ticvla-adapter] step=500 imgs=4 text=[(1.32, -0.03), (1.99, -1.12), (1.76, -1.49)] expert_end=(0.76, -0.21) expert_reach=0.81 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 11.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00), (0.44, -0.01, 0.00), (0.28, 0.05, 0.00), (0.02, -0.00, 0.00), (0.01, 0.00, 0.00), (0.01, 0.01, 0.00), (0.12, -0.03, 0.00), (0.15, 0.05, 0.00), (0.17, -0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=550, completed_at_step=550, step_delay=0, latency=4.567s
+[ticvla-adapter] step=550 imgs=4 text=[] expert_end=(0.17, 0.01) expert_reach=0.18 still=0 sentinel=1 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Walk along the corridor, then go to the lab room and stop inside it.
+From 0.0s to current timestamp time is 12.0s. (a list of waypoints 1s in between): (0.30, 0.03, 0.00), (0.45, 0.04, 0.00), (0.44, 0.04, 0.00), (0.44, -0.01, 0.00), (0.28, 0.05, 0.00), (0.02, -0.00, 0.00), (0.01, 0.00, 0.00), (0.01, 0.01, 0.00), (0.12, -0.03, 0.00), (0.15, 0.05, 0.00), (0.17, -0.02, 0.00), (0.01, 0.02, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=600, completed_at_step=600, step_delay=0, latency=4.408s
+[ticvla-adapter] step=600 imgs=4 text=[] expert_end=(0.15, 0.02) expert_reach=0.15 still=0 sentinel=2 stop=True
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the lounge, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 0.0s. No waypoints available.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=0, completed_at_step=0, step_delay=0, latency=3.440s
+[ticvla-adapter] step=0 imgs=1 text=[(0.57, 0.3), (1.85, 0.73), (2.93, 1.35)] expert_end=(1.02, 0.15) expert_reach=1.04 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the lounge, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 1.0s. (a list of waypoints 1s in between): (0.26, 0.04, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=50, completed_at_step=50, step_delay=0, latency=3.559s
+[ticvla-adapter] step=50 imgs=1 text=[(-0.08, 0.18), (-0.61, 0.35), (-0.97, 1.59)] expert_end=(0.49, 0.36) expert_reach=0.60 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+[TIC-VLA] Full Prompt:
+The navigation instruction is: Leave the lounge, follow the corridor, then go to the storage room and stop inside it.
+From 0.0s to current timestamp time is 2.0s. (a list of waypoints 1s in between): (0.26, 0.04, 0.00), (0.14, 0.01, 0.00)
+Each waypoint (x, y, z) is the displacement over the previous 1.0s. x is forward, y is left, z is up.
+Use reasoning to predict future target waypoints for the next 3s, 6s, and 9s in format: (x, y, theta). Each waypoint represents the cumulative offset from the current position (total displacement over 3s, 6s, or 9s), where x is positive for forward, y is positive for left, and theta is the heading angle in radians.
+[TIC-VLA] End of Prompt
+[TIC-VLA] ✓ Sync generation completed: started_at_step=100, completed_at_step=100, step_delay=0, latency=3.618s
+[ticvla-adapter] step=100 imgs=1 text=[(0.99, 0.52), (2.29, 0.93), (3.63, 1.09)] expert_end=(0.81, 0.14) expert_reach=0.82 still=0 sentinel=0 stop=False
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.

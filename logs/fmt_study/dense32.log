@@ -1,0 +1,17 @@
+nohup: ignoring input
+[10-08 23:16:45] run dense32: routes=32 reverse=1 steps=600 seeds=[0 1 2] eval=full stages routes..summary -> data/fmt_study/runs/dense32
+[10-08 23:16:45] routes: exist
+[10-08 23:16:45] instructions: starting Qwen on :8001
+accepted 128/128 needed; 133 generations (5 rejected)
+100 episodes, one per trajectory -> data/fmt_study/runs/dense32/eval_sets/episodes_traj100.json.gz
+100 episodes, instruct[10-08 23:19:23] eval R0 started in the background (pid 1789893)
+[10-08 23:19:23] render_r1
+32/32 routes end within 1.0 m of their goal
+[10-08 23:19:33] replica: exists (data/fmt_study/replica/zsNo4HB9uLZ)
+[10-08 23:19:33] record: 4 shard(s)
+32 episodes -> data/fmt_study/runs/dense32/routes/g1_manifest.jsonl
+[10-08 23:30:43] record shard failed; see data/fmt_study/runs/dense32/logs/record_*.log
+[10-09 00:24:22]   eval R0 original: 600/300 episodes
+[10-09 00:48:58]   eval R0 shuffled: 198/100 episodes
+23:53]   eval R0 original: 597/300 episodes
+[10-09 00:48:20]   eval R0 shuffled: 194/100 episodes

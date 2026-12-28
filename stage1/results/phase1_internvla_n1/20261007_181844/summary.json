@@ -1,0 +1,23 @@
+{
+  "num_cases": 3,
+  "outcomes": {
+    "pixel_goal": 1,
+    "discrete": 2
+  },
+  "pixel_goal_rate": 0.3333333333333333,
+  "s2_latency_s": {
+    "mean": 0.4437274199881358,
+    "p95": 0.9899391157829084
+  },
+  "s1_latency_s_mean": 0.1617057190160267,
+  "trajectory_len_m_mean": 2.9790721924703343,
+  "trajectories_finite": true,
+  "pixel_goal_in_image_rate": 1.0,
+  "heading_error_deg_median": 1.6181690836028793,
+  "heading_error_swapped_deg_median": 16.233165970057968,
+  "endpoint_gap_m_median": 0.37324360687739083,
+  "model": "/home/ubuntu/github/robotics project/data/raw/stage1/internvla_n1_dualvln",
+  "attention": "flash_attention_2",
+  "cases_file": "/home/ubuntu/github/robotics project/stage1/configs/phase1_cases.yaml",
+  "frames_dir": "/home/ubuntu/github/robotics project/data/processed/stage1/phase1_frames"
+}

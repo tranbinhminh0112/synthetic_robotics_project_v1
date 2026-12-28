@@ -1,0 +1,425 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "enough_clips": true,
+    "frames_per_clip": true,
+    "all_modalities_present": true,
+    "pose_log_present": true,
+    "depth_metres_written": true
+  },
+  "clips": [
+    {
+      "clip_id": "office_seed0_ep0_c00",
+      "clip_index": 0,
+      "episode_id": "office_seed0_ep0",
+      "layout_id": "office_seed0",
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "goal": {
+        "position_xy": [
+          12.2,
+          2.5749
+        ],
+        "success_radius_m": 2.0,
+        "target_kind": "room",
+        "target_name": "manager_office",
+        "target_room": "manager_office",
+        "target_object_type": null
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 2.266,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "office_seed0_ep0_c01",
+      "clip_index": 1,
+      "episode_id": "office_seed0_ep0",
+      "layout_id": "office_seed0",
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "goal": {
+        "position_xy": [
+          12.2,
+          2.5749
+        ],
+        "success_radius_m": 2.0,
+        "target_kind": "room",
+        "target_name": "manager_office",
+        "target_room": "manager_office",
+        "target_object_type": null
+      },
+      "frames": 111,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 4.625,
+      "t_start_s": 5.84,
+      "t_end_s": 10.24,
+      "trajectory_length_m": 1.312,
+      "termination": "goal",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "office_seed0_ep1_c00",
+      "clip_index": 0,
+      "episode_id": "office_seed0_ep1",
+      "layout_id": "office_seed0",
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "goal": {
+        "position_xy": [
+          12.2,
+          2.5749
+        ],
+        "success_radius_m": 2.0,
+        "target_kind": "room",
+        "target_name": "manager_office",
+        "target_room": "manager_office",
+        "target_object_type": null
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 1.751,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "office_seed0_ep1_c01",
+      "clip_index": 1,
+      "episode_id": "office_seed0_ep1",
+      "layout_id": "office_seed0",
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "goal": {
+        "position_xy": [
+          12.2,
+          2.5749
+        ],
+        "success_radius_m": 2.0,
+        "target_kind": "room",
+        "target_name": "manager_office",
+        "target_room": "manager_office",
+        "target_object_type": null
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 2.265,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "office_seed0_ep1_c02",
+      "clip_index": 2,
+      "episode_id": "office_seed0_ep1",
+      "layout_id": "office_seed0",
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "goal": {
+        "position_xy": [
+          12.2,
+          2.5749
+        ],
+        "success_radius_m": 2.0,
+        "target_kind": "room",
+        "target_name": "manager_office",
+        "target_room": "manager_office",
+        "target_object_type": null
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 10.68,
+      "t_end_s": 15.48,
+      "trajectory_length_m": 2.467,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "office_seed0_ep1_c03",
+      "clip_index": 3,
+      "episode_id": "office_seed0_ep1",
+      "layout_id": "office_seed0",
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "goal": {
+        "position_xy": [
+          12.2,
+          2.5749
+        ],
+        "success_radius_m": 2.0,
+        "target_kind": "room",
+        "target_name": "manager_office",
+        "target_room": "manager_office",
+        "target_object_type": null
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 15.52,
+      "t_end_s": 20.32,
+      "trajectory_length_m": 2.453,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "office_seed0_ep1_c04",
+      "clip_index": 4,
+      "episode_id": "office_seed0_ep1",
+      "layout_id": "office_seed0",
+      "instruction": "Walk along the corridor, then go to the manager office and stop inside it.",
+      "goal": {
+        "position_xy": [
+          12.2,
+          2.5749
+        ],
+        "success_radius_m": 2.0,
+        "target_kind": "room",
+        "target_name": "manager_office",
+        "target_room": "manager_office",
+        "target_object_type": null
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 20.36,
+      "t_end_s": 25.16,
+      "trajectory_length_m": 1.403,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "layout_id": "office_seed3",
+  "seed": 3,
+  "units": "meters",
+  "frame": "MJCF world frame, z up, floor at z=0, corridor along +x",
+  "corridor": {
+    "length": 16.370563642508664,
+    "width": 2.0,
+    "x_range": [
+      0.0,
+      16.370563642508664
+    ],
+    "y_range": [
+      -1.0,
+      1.0
+    ],
+    "axis": "x"
+  },
+  "wall_height": 2.5,
+  "wall_thickness": 0.15,
+  "rooms": [
+    {
+      "name": "storage_room",
+      "id": "room_0",
+      "side": "left",
+      "x_range": [
+        2.6407793188767252,
+        6.967075866271222
+      ],
+      "y_range": [
+        1.15,
+        4.24829328885972
+      ],
+      "center": [
+        4.803927592573974,
+        2.6991466444298595
+      ],
+      "door": {
+        "center": [
+          5.134116925762217,
+          1.075
+        ],
+        "width": 1.0
+      }
+    },
+    {
+      "name": "meeting_room",
+      "id": "room_1",
+      "side": "left",
+      "x_range": [
+        9.02233997585831,
+        13.729784323631938
+      ],
+      "y_range": [
+        1.15,
+        4.539031021492011
+      ],
+      "center": [
+        11.376062149745124,
+        2.844515510746006
+      ],
+      "door": {
+        "center": [
+          10.37008895607501,
+          1.075
+        ],
+        "width": 1.0
+      }
+    },
+    {
+      "name": "reception",
+      "id": "room_2",
+      "side": "right",
+      "x_range": [
+        5.6892014692949155,
+        10.68136217321375
+      ],
+      "y_range": [
+        -4.855395261283672,
+        -1.15
+      ],
+      "center": [
+        8.185281821254332,
+        -3.002697630641836
+      ],
+      "door": {
+        "center": [
+          8.854656118242303,
+          -1.075
+        ],
+        "width": 1.0
+      }
+    }
+  ],
+  "objects": [
+    {
+      "name": "room_0_desk_0",
+      "type": "desk",
+      "room": "storage_room",
+      "pos": [
+        3.759820674102486,
+        3.3199190978866393,
+        0.375
+      ],
+      "half_extents": [
+        0.7,
+        0.35,
+        0.375
+      ]
+    },
+    {
+      "name": "room_0_cabinet_0",
+      "type": "cabinet",
+      "room": "storage_room",
+      "pos": [
+        6.11746178160667,
+        2.530751342526793,
+        0.9
+      ],
+      "half_extents": [
+        0.25,
+        0.45,
+        0.9
+      ]
+    },
+    {
+      "name": "room_1_desk_0",
+      "type": "desk",
+      "room": "meeting_room",
+      "pos": [
+        12.160665023846068,
+        2.7343650732935014,
+        0.375
+      ],
+      "half_extents": [
+        0.7,
+        0.35,
+        0.375
+      ]
+    },
+    {
+      "name": "room_1_desk_1",
+      "type": "desk",
+      "room": "meeting_room",
+      "pos": [
+        10.638121349317341,
+        3.770369946902942,
+        0.375
+      ],
+      "half_extents": [
+        0.7,
+        0.35,
+        0.375
+      ]
+    },
+    {
+      "name": "room_1_cabinet_0",
+      "type": "cabinet",
+      "room": "meeting_room",
+      "pos": [
+        10.54446801899912,
+        2.487189056613813,
+        0.9
+      ],
+      "half_extents": [
+        0.45,
+        0.25,
+        0.9
+      ]
+    },
+    {
+      "name": "room_2_desk_0",
+      "type": "desk",
+      "room": "reception",
+      "pos": [
+        9.948995529583154,
+        -2.7277358976708594,
+        0.375
+      ],
+      "half_extents": [
+        0.35,
+        0.7,
+        0.375
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "name": "room_0_far_wall",
+      "kind": "wall",
+      "center": [
+        4.803927592573974,
+        4.32329328885972,
+        1.25
+      ],
+      "half": [
+        2.3131482736972484,
+        0.075,
+        1.25
+      ],
+      "room": "storage_room"
+    },
+    {
+      "name": "room_0_side_wall_x0",
+      "kind": "wall",
+      "center": [
+        2.565779318876725,
+        2.6991466444298595,
+        1.25
+      ],
+      "half": [
+        0.075,
+        1.5491466444298598,
+        1.25
+      ],
+      "room": "storage_room"
+    },
+    {
+      "name": "room_0_side_wall_x1",
+      "kind": "wall",
+      "center": [
+        7.042075866271222,
+        2.6991466444298595,
+        1.25
+      ],
+      "half": [
+        0.075,
+        1.5491466444298598,
+        1.25
+      ],
+      "room": "storage_room"
+    },
+    {
+      "name": "room_1_far_wall",
+      "kind": "wall",
+      "center": [
+        11.376062149745124,
+        4.6140310214920115,
+        1.25
+      ],
+      "half": [
+        2.5037221738868136,
+        0.075,
+        1.25
+      ],
+      "room": "meeting_room"
+    },
+    {
+      "name": "room_1_side_wall_x0",
+      "kind": "wall",
+      "center": [
+        8.947339975858311,
+        2.844515510746006,
+        1.25
+      ],
+      "half": [
+        0.075,
+        1.6945155107460057,
+        1.25
+      ],
+      "room": "meeting_room"
+    },
+    {
+      "name": "room_1_side_wall_x1",
+      "kind": "wall",
+      "center": [
+        13.804784323631937,
+        2.844515510746006,
+        1.25
+      ],
+      "half": [
+        0.075,
+        1.6945155107460057,
+        1.25
+      ],
+      "room": "meeting_room"
+    },
+    {
+      "name": "room_2_far_wall",
+      "kind": "wall",
+      "center": [
+        8.185281821254332,
+        -4.930395261283672,
+        1.25
+      ],
+      "half": [
+        2.6460803519594167,
+        0.075,
+        1.25
+      ],
+      "room": "reception"
+    },
+    {
+      "name": "room_2_side_wall_x0",
+      "kind": "wall",
+      "center": [
+        5.614201469294915,
+        -3.002697630641836,
+        1.25
+      ],
+      "half": [
+        0.075,
+        1.852697630641836,
+        1.25
+      ],
+      "room": "reception"
+    },
+    {
+      "name": "room_2_side_wall_x1",
+      "kind": "wall",
+      "center": [
+        10.756362173213748,
+        -3.002697630641836,
+        1.25
+      ],
+      "half": [
+        0.075,
+        1.852697630641836,
+        1.25
+      ],
+      "room": "reception"
+    },
+    {
+      "name": "corridor_wall_left_0",
+      "kind": "wall",
+      "center": [
+        2.242058462881108,
+        1.075,
+        1.25
+      ],
+      "half": [
+        2.3920584628811086,
+        0.075,
+        1.25
+      ],
+      "room": null
+    },
+    {
+      "name": "corridor_wall_left_1",
+      "kind": "wall",
+      "center": [
+        7.752102940918613,
+        1.075,
+        1.25
+      ],
+      "half": [
+        2.1179860151563967,
+        0.075,
+        1.25
+      ],
+      "room": null
+    },
+    {
+      "name": "corridor_wall_left_2",
+      "kind": "wall",
+      "center": [
+        13.695326299291835,
+        1.075,
+        1.25
+      ],
+      "half": [
+        2.825237343216826,
+        0.075,
+        1.25
+      ],
+      "room": null
+    },
+    {
+      "name": "corridor_wall_right_0",
+      "kind": "wall",
+      "center": [
+        4.1023280591211515,
+        -1.075,
+        1.25
+      ],
+      "half": [
+        4.252328059121152,
+        0.075,
+        1.25
+      ],
+      "room": null
+    },
+    {
+      "name": "corridor_wall_right_1",
+      "kind": "wall",
+      "center": [
+        12.937609880375483,
+        -1.075,
+        1.25
+      ],
+      "half": [
+        3.5829537621331795,
+        0.075,
+        1.25
+      ],
+      "room": null
+    },
+    {
+      "name": "corridor_end_start",
+      "kind": "wall",
+      "center": [
+        -0.075,
+        0.0,
+        1.25
+      ],
+      "half": [
+        0.075,
+        1.15,
+        1.25
+      ],
+      "room": null
+    },
+    {
+      "name": "corridor_end_end",
+      "kind": "wall",
+      "center": [
+        16.445563642508663,
+        0.0,
+        1.25
+      ],
+      "half": [
+        0.075,
+        1.15,
+        1.25
+      ],
+      "room": null
+    },
+    {
+      "name": "room_0_desk_0",
+      "kind": "desk",
+      "center": [
+        3.759820674102486,
+        3.3199190978866393,
+        0.375
+      ],
+      "half": [
+        0.7,
+        0.35,
+        0.375
+      ],
+      "room": "storage_room"
+    },
+    {
+      "name": "room_0_cabinet_0",
+      "kind": "cabinet",
+      "center": [
+        6.11746178160667,
+        2.530751342526793,
+        0.9
+      ],
+      "half": [
+        0.25,
+        0.45,
+        0.9
+      ],
+      "room": "storage_room"
+    },
+    {
+      "name": "room_1_desk_0",
+      "kind": "desk",
+      "center": [
+        12.160665023846068,
+        2.7343650732935014,
+        0.375
+      ],
+      "half": [
+        0.7,
+        0.35,
+        0.375
+      ],
+      "room": "meeting_room"
+    },
+    {
+      "name": "room_1_desk_1",
+      "kind": "desk",
+      "center": [
+        10.638121349317341,
+        3.770369946902942,
+        0.375
+      ],
+      "half": [
+        0.7,
+        0.35,
+        0.375
+      ],
+      "room": "meeting_room"
+    },
+    {
+      "name": "room_1_cabinet_0",
+      "kind": "cabinet",
+      "center": [
+        10.54446801899912,
+        2.487189056613813,
+        0.9
+      ],
+      "half": [
+        0.45,
+        0.25,
+        0.9
+      ],
+      "room": "meeting_room"
+    },
+    {
+      "name": "room_2_desk_0",
+      "kind": "desk",
+      "center": [
+        9.948995529583154,
+        -2.7277358976708594,
+        0.375
+      ],
+      "half": [
+        0.35,
+        0.7,
+        0.375
+      ],
+      "room": "reception"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Format study, Stage 2a: training routes in the study house.
+scene: zsNo4HB9uLZ
+scene_root: data/mp3d/scene_datasets
+forbidden_pairs: fmt_study/eval/forbidden_pairs.json
+out_dir: data/fmt_study/routes
+results_subdir: fmt_study/routes
+keyframes: 4
+camera: {width: 640, height: 480, hfov_deg: 79, height_m: 1.25}
+sampling:
+  min_m: 5.0
+  max_m: 12.0
+  forbidden_clearance_m: 1.0   # from every start/goal of the frozen test trajectories
+  separation_m: 2.0            # between the ends of different routes
+  same_floor_tol_m: 0.3
+  require_named_rooms: true    # start and goal in two different, named rooms
+  attempts: 20000
+route_agent_radius_m: 0.40     # G1 footprint + pure-pursuit corner cutting (0.30 left 1 of 3 routes stuck on a sofa)
+route_agent_height_m: 1.30

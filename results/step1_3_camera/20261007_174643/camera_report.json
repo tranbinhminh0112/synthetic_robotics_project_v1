@@ -1,0 +1,462 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "enough_frames": true,
+    "camera_faces_heading": true,
+    "depth_in_metres_range": true,
+    "depth_mostly_valid": true,
+    "no_return_bounded": true,
+    "depth_matches_geometry": true
+  },
+  "seed": 0,
+  "far_plane_m": 225.0,
+  "camera": {
+    "name": "head_rgbd",
+    "mount_body": "torso_link",
+    "pos_in_body": [
+      0.1,
+      0.0,
+      0.33
+    ],
+    "quat_wxyz": [
+      -0.5,
+      -0.5,
+      0.5,
+      0.5
+    ],
+    "pitch_deg": 0.0,
+    "fovy_deg": 90.0,
+    "fovx_deg": 106.26020470831195,
+    "width": 640,
+    "height": 480,
+    "measured_height_m": {
+      "mean": 1.1433677308863772,
+      "min": 1.1415339310202994,
+      "max": 1.145147333433445
+    }
+  },
+  "layout_id": "office_seed0",
+  "frames": [
+    {
+      "index": 0,
+      "step": 100,
+      "t_s": 2.0,
+      "stem": "frame_00",
+      "robot_xy": [
+        1.589168667793274,
+        0.02296837419271469
+      ],
+      "robot_yaw_rad": 0.02196403592824936,
+      "camera_pos_w": [
+        1.6868097704195533,
+        0.024688670555776816,
+        1.1450242310582135
+      ],
+      "camera_forward_w": [
+        0.9965416455675333,
+        -0.08010255542517858,
+        0.022098173316127345
+      ],
+      "camera_height_m": 1.1450242310582135,
+      "camera_yaw_rad": -0.08020809411088087,
+      "heading_mismatch_deg": 5.854031835103981,
+      "depth_center_m": 12.530667304992676,
+      "depth_center_expected_m": 12.792209500892989,
+      "depth_center_error_m": 0.26154219590031325,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.150771484375,
+      "depth_min_m": 0.7125508189201355,
+      "depth_max_m": 15.398455619812012,
+      "depth_median_m": 1.260478138923645,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "index": 1,
+      "step": 200,
+      "t_s": 4.0,
+      "stem": "frame_01",
+      "robot_xy": [
+        2.4265947341918945,
+        -0.005142680369317532
+      ],
+      "robot_yaw_rad": 0.02611706592142582,
+      "camera_pos_w": [
+        2.513427266553667,
+        0.0004813125138063857,
+        1.1427934750851236
+      ],
+      "camera_forward_w": [
+        0.9976887938111336,
+        -0.046668969369371816,
+        0.04938702260398645
+      ],
+      "camera_height_m": 1.1427934750851236,
+      "camera_yaw_rad": -0.0467430079995988,
+      "heading_mismatch_deg": 4.174574730685905,
+      "depth_center_m": 14.550557136535645,
+      "depth_center_expected_m": 14.55202307098974,
+      "depth_center_error_m": 0.0014659344540959296,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.17722330729166666,
+      "depth_min_m": 0.7106841802597046,
+      "depth_max_m": 14.594433784484863,
+      "depth_median_m": 1.2510721683502197,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "index": 2,
+      "step": 300,
+      "t_s": 6.0,
+      "stem": "frame_02",
+      "robot_xy": [
+        3.2709200382232666,
+        -0.03695185109972954
+      ],
+      "robot_yaw_rad": 0.03522021695971489,
+      "camera_pos_w": [
+        3.3565760907290367,
+        -0.03341543518030623,
+        1.1422969182024723
+      ],
+      "camera_forward_w": [
+        0.9966395473490572,
+        0.06361419994663742,
+        0.051602773423677833
+      ],
+      "camera_height_m": 1.1422969182024723,
+      "camera_yaw_rad": 0.06374222298571529,
+      "heading_mismatch_deg": 1.6341905685365241,
+      "depth_center_m": 13.717399597167969,
+      "depth_center_expected_m": 13.721351472964011,
+      "depth_center_error_m": 0.003951875796042614,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.267724609375,
+      "depth_min_m": 0.7368307709693909,
+      "depth_max_m": 13.760765075683594,
+      "depth_median_m": 1.9581834077835083,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "index": 3,
+      "step": 400,
+      "t_s": 8.0,
+      "stem": "frame_03",
+      "robot_xy": [
+        4.108696937561035,
+        -0.06989307701587677
+      ],
+      "robot_yaw_rad": 0.031954575330019,
+      "camera_pos_w": [
+        4.200273988307569,
+        -0.06746205965049265,
+        1.1446959579905724
+      ],
+      "camera_forward_w": [
+        0.995528656123944,
+        0.08643383065319726,
+        0.03810364490003437
+      ],
+      "camera_height_m": 1.1446959579905724,
+      "camera_yaw_rad": 0.0866048664767915,
+      "heading_mismatch_deg": 3.131231031871232,
+      "depth_center_m": 12.566611289978027,
+      "depth_center_expected_m": 12.35004918309734,
+      "depth_center_error_m": 0.2165621068806871,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.19986653645833333,
+      "depth_min_m": 0.7407926917076111,
+      "depth_max_m": 12.912532806396484,
+      "depth_median_m": 1.500612735748291,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "index": 4,
+      "step": 500,
+      "t_s": 10.0,
+      "stem": "frame_04",
+      "robot_xy": [
+        4.946037292480469,
+        -0.0905938372015953
+      ],
+      "robot_yaw_rad": 0.032001346349716187,
+      "camera_pos_w": [
+        5.04606908837309,
+        -0.08853667462975068,
+        1.1415339310202994
+      ],
+      "camera_forward_w": [
+        0.9998938272045872,
+        -0.006794834817090312,
+        0.012890482456885816
+      ],
+      "camera_height_m": 1.1415339310202994,
+      "camera_yaw_rad": -0.006795451717874343,
+      "heading_mismatch_deg": 2.2228927878942453,
+      "depth_center_m": 11.986576080322266,
+      "depth_center_expected_m": 11.987021218939605,
+      "depth_center_error_m": 0.0004451386173389693,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.13975260416666666,
+      "depth_min_m": 0.6746776103973389,
+      "depth_max_m": 12.007524490356445,
+      "depth_median_m": 1.2607451677322388,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "index": 5,
+      "step": 600,
+      "t_s": 12.0,
+      "stem": "frame_05",
+      "robot_xy": [
+        5.780754089355469,
+        -0.10837944597005844
+      ],
+      "robot_yaw_rad": 0.032371263951063156,
+      "camera_pos_w": [
+        5.875790230531667,
+        -0.10446656778525865,
+        1.145147333433445
+      ],
+      "camera_forward_w": [
+        0.9965428716488192,
+        -0.07765427844149397,
+        0.029531644140749547
+      ],
+      "camera_height_m": 1.145147333433445,
+      "camera_yaw_rad": -0.07776652264074564,
+      "heading_mismatch_deg": 6.310430336623192,
+      "depth_center_m": 11.195005416870117,
+      "depth_center_expected_m": 11.194728996226182,
+      "depth_center_error_m": 0.0002764206439351824,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.14402994791666668,
+      "depth_min_m": 0.6215178370475769,
+      "depth_max_m": 11.22254753112793,
+      "depth_median_m": 1.2672169208526611,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "index": 6,
+      "step": 700,
+      "t_s": 14.0,
+      "stem": "frame_06",
+      "robot_xy": [
+        6.620954990386963,
+        -0.12638220191001892
+      ],
+      "robot_yaw_rad": 0.03733186051249504,
+      "camera_pos_w": [
+        6.707103970811252,
+        -0.1192011388559852,
+        1.142190749439417
+      ],
+      "camera_forward_w": [
+        0.9987360030909901,
+        -0.009298090341953946,
+        0.049395765464527286
+      ],
+      "camera_height_m": 1.142190749439417,
+      "camera_yaw_rad": -0.009309589015122539,
+      "heading_mismatch_deg": 2.6723582083049346,
+      "depth_center_m": 10.336081504821777,
+      "depth_center_expected_m": 10.337780563628407,
+      "depth_center_error_m": 0.001699058806629239,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.14958333333333335,
+      "depth_min_m": 0.6455727219581604,
+      "depth_max_m": 10.384725570678711,
+      "depth_median_m": 1.2697911262512207,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "index": 7,
+      "step": 800,
+      "t_s": 16.0,
+      "stem": "frame_07",
+      "robot_xy": [
+        7.464913845062256,
+        -0.14913970232009888
+      ],
+      "robot_yaw_rad": 0.04916604235768318,
+      "camera_pos_w": [
+        7.550741786359708,
+        -0.1443043052880029,
+        1.1442884810070448
+      ],
+      "camera_forward_w": [
+        0.9935740258690642,
+        0.0999856078168519,
+        0.05304275019110005
+      ],
+      "camera_height_m": 1.1442884810070448,
+      "camera_yaw_rad": 0.10029462131120588,
+      "heading_mismatch_deg": 2.929451786538258,
+      "depth_center_m": 9.539066314697266,
+      "depth_center_expected_m": 9.542395008875706,
+      "depth_center_error_m": 0.0033286941784407276,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.1526171875,
+      "depth_min_m": 0.6886725425720215,
+      "depth_max_m": 9.602834701538086,
+      "depth_median_m": 1.2754496335983276,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "index": 8,
+      "step": 900,
+      "t_s": 18.0,
+      "stem": "frame_08",
+      "robot_xy": [
+        8.302654266357422,
+        -0.16920562088489532
+      ],
+      "robot_yaw_rad": 0.046466365456581116,
+      "camera_pos_w": [
+        8.395901055959133,
+        -0.16515877003488433,
+        1.144015144674629
+      ],
+      "camera_forward_w": [
+        0.9955596690693718,
+        0.08846525382369047,
+        0.032168994208591706
+      ],
+      "camera_height_m": 1.144015144674629,
+      "camera_yaw_rad": 0.08862704161229189,
+      "heading_mismatch_deg": 2.415628805140072,
+      "depth_center_m": 8.672224044799805,
+      "depth_center_expected_m": 8.674433913011713,
+      "depth_center_error_m": 0.0022098682119082724,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.14835286458333333,
+      "depth_min_m": 0.6670839786529541,
+      "depth_max_m": 8.740850448608398,
+      "depth_median_m": 1.2680041790008545,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    },
+    {
+      "index": 9,
+      "step": 1000,
+      "t_s": 20.0,
+      "stem": "frame_09",
+      "robot_xy": [
+        9.139159202575684,
+        -0.17523930966854095
+      ],
+      "robot_yaw_rad": 0.04745914414525032,
+      "camera_pos_w": [
+        9.239904861506805,
+        -0.17101528930603246,
+        1.1416910869525554
+      ],
+      "camera_forward_w": [
+        0.9998675541423684,
+        -0.011848843073622994,
+        0.011157019815965785
+      ],
+      "camera_height_m": 1.1416910869525554,
+      "camera_yaw_rad": -0.011849857931603898,
+      "heading_mismatch_deg": 3.398155506136381,
+      "depth_center_m": 7.792765140533447,
+      "depth_center_expected_m": 7.792944893524303,
+      "depth_center_error_m": 0.00017975299085559726,
+      "far_plane_m": 225.0,
+      "no_return_fraction": 0.14873697916666667,
+      "depth_min_m": 0.6083345413208008,
+      "depth_max_m": 7.815671443939209,
+      "depth_median_m": 1.2525593042373657,
+      "valid_depth_fraction": 1.0,
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ]
+    }
+  ],
+  "frames_dir": "/home/ubuntu/github/robotics project/results/step1_3_camera/20261007_174643/frames"
+}

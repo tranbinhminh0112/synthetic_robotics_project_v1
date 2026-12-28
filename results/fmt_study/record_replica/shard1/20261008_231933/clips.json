@@ -1,0 +1,2680 @@
+{
+  "gate_passed": true,
+  "checks": {
+    "enough_clips": true,
+    "frames_per_clip": true,
+    "all_modalities_present": true,
+    "pose_log_present": true,
+    "depth_metres_written": true
+  },
+  "clips": [
+    {
+      "clip_id": "zsNo4HB9uLZ_r000b_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r000b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the family room past the seating and table. Continue down the hallway and stop at the far end near the closed door.",
+      "goal": {
+        "position_xy": [
+          6.051724433898926,
+          -0.006165146827697754
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 2.15,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000b_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r000b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the family room past the seating and table. Continue down the hallway and stop at the far end near the closed door.",
+      "goal": {
+        "position_xy": [
+          6.051724433898926,
+          -0.006165146827697754
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 1.8,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000b_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r000b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the family room past the seating and table. Continue down the hallway and stop at the far end near the closed door.",
+      "goal": {
+        "position_xy": [
+          6.051724433898926,
+          -0.006165146827697754
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 10.68,
+      "t_end_s": 15.48,
+      "trajectory_length_m": 0.679,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000b_c03",
+      "clip_index": 3,
+      "episode_id": "zsNo4HB9uLZ_r000b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the family room past the seating and table. Continue down the hallway and stop at the far end near the closed door.",
+      "goal": {
+        "position_xy": [
+          6.051724433898926,
+          -0.006165146827697754
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 15.52,
+      "t_end_s": 20.32,
+      "trajectory_length_m": 1.427,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000b_c04",
+      "clip_index": 4,
+      "episode_id": "zsNo4HB9uLZ_r000b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the family room past the seating and table. Continue down the hallway and stop at the far end near the closed door.",
+      "goal": {
+        "position_xy": [
+          6.051724433898926,
+          -0.006165146827697754
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 20.36,
+      "t_end_s": 25.16,
+      "trajectory_length_m": 2.456,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r000b_c05",
+      "clip_index": 5,
+      "episode_id": "zsNo4HB9uLZ_r000b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the family room past the seating and table. Continue down the hallway and stop at the far end near the closed door.",
+      "goal": {
+        "position_xy": [
+          6.051724433898926,
+          -0.006165146827697754
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 96,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 4.0,
+      "t_start_s": 25.2,
+      "t_end_s": 29.0,
+      "trajectory_length_m": 1.99,
+      "termination": "goal",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r002b_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r002b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the doorway into the office, passing the desk and shelving. Continue past the windows until you reach the hallway.",
+      "goal": {
+        "position_xy": [
+          3.1485226154327393,
+          4.169536590576172
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 1.907,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r002b_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r002b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Go straight through the doorway into the office, passing the desk and shelving. Continue past the windows until you reach the hallway.",
+      "goal": {
+        "position_xy": [
+          3.1485226154327393,
+          4.169536590576172
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 2.17,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r004b_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r004b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and head toward the kitchen counter, passing the doorway with the picture hanging on the wall. Continue forward until you reach the counter and built-in appliances in the kitchen.",
+      "goal": {
+        "position_xy": [
+          8.722752571105957,
+          2.5180599689483643
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "kitchen",
+        "target_room": "kitchen"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 2.393,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r004b_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r004b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and head toward the kitchen counter, passing the doorway with the picture hanging on the wall. Continue forward until you reach the counter and built-in appliances in the kitchen.",
+      "goal": {
+        "position_xy": [
+          8.722752571105957,
+          2.5180599689483643
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "kitchen",
+        "target_room": "kitchen"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 1.858,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r004b_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r004b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and head toward the kitchen counter, passing the doorway with the picture hanging on the wall. Continue forward until you reach the counter and built-in appliances in the kitchen.",
+      "goal": {
+        "position_xy": [
+          8.722752571105957,
+          2.5180599689483643
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "kitchen",
+        "target_room": "kitchen"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 10.68,
+      "t_end_s": 15.48,
+      "trajectory_length_m": 1.959,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r004b_c03",
+      "clip_index": 3,
+      "episode_id": "zsNo4HB9uLZ_r004b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and head toward the kitchen counter, passing the doorway with the picture hanging on the wall. Continue forward until you reach the counter and built-in appliances in the kitchen.",
+      "goal": {
+        "position_xy": [
+          8.722752571105957,
+          2.5180599689483643
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "kitchen",
+        "target_room": "kitchen"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 15.52,
+      "t_end_s": 20.32,
+      "trajectory_length_m": 1.56,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r004b_c04",
+      "clip_index": 4,
+      "episode_id": "zsNo4HB9uLZ_r004b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and head toward the kitchen counter, passing the doorway with the picture hanging on the wall. Continue forward until you reach the counter and built-in appliances in the kitchen.",
+      "goal": {
+        "position_xy": [
+          8.722752571105957,
+          2.5180599689483643
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "kitchen",
+        "target_room": "kitchen"
+      },
+      "frames": 60,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 2.5,
+      "t_start_s": 20.36,
+      "t_end_s": 22.72,
+      "trajectory_length_m": 1.246,
+      "termination": "goal",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r006b_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r006b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the picture frames and the wooden table. Turn right at the end of the hallway and stop in the hallway in front of the open doorway.",
+      "goal": {
+        "position_xy": [
+          4.895862102508545,
+          3.9905967712402344
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 2.513,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r006b_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r006b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the picture frames and the wooden table. Turn right at the end of the hallway and stop in the hallway in front of the open doorway.",
+      "goal": {
+        "position_xy": [
+          4.895862102508545,
+          3.9905967712402344
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 1.689,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r006b_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r006b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the picture frames and the wooden table. Turn right at the end of the hallway and stop in the hallway in front of the open doorway.",
+      "goal": {
+        "position_xy": [
+          4.895862102508545,
+          3.9905967712402344
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 10.68,
+      "t_end_s": 15.48,
+      "trajectory_length_m": 0.139,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r006b_c03",
+      "clip_index": 3,
+      "episode_id": "zsNo4HB9uLZ_r006b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the picture frames and the wooden table. Turn right at the end of the hallway and stop in the hallway in front of the open doorway.",
+      "goal": {
+        "position_xy": [
+          4.895862102508545,
+          3.9905967712402344
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 15.52,
+      "t_end_s": 20.32,
+      "trajectory_length_m": 0.03,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r006b_c04",
+      "clip_index": 4,
+      "episode_id": "zsNo4HB9uLZ_r006b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the picture frames and the wooden table. Turn right at the end of the hallway and stop in the hallway in front of the open doorway.",
+      "goal": {
+        "position_xy": [
+          4.895862102508545,
+          3.9905967712402344
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 20.36,
+      "t_end_s": 25.16,
+      "trajectory_length_m": 0.724,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r006b_c05",
+      "clip_index": 5,
+      "episode_id": "zsNo4HB9uLZ_r006b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the picture frames and the wooden table. Turn right at the end of the hallway and stop in the hallway in front of the open doorway.",
+      "goal": {
+        "position_xy": [
+          4.895862102508545,
+          3.9905967712402344
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 25.2,
+      "t_end_s": 30.0,
+      "trajectory_length_m": 2.164,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r008b_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r008b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the console table and pictures on the left. Continue straight through the archway until you reach the hallway opening in front of the dark shelving unit.",
+      "goal": {
+        "position_xy": [
+          4.077844142913818,
+          4.269499778747559
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 2.481,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r008b_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r008b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the console table and pictures on the left. Continue straight through the archway until you reach the hallway opening in front of the dark shelving unit.",
+      "goal": {
+        "position_xy": [
+          4.077844142913818,
+          4.269499778747559
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 1.778,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r008b_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r008b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the console table and pictures on the left. Continue straight through the archway until you reach the hallway opening in front of the dark shelving unit.",
+      "goal": {
+        "position_xy": [
+          4.077844142913818,
+          4.269499778747559
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 10.68,
+      "t_end_s": 15.48,
+      "trajectory_length_m": 0.181,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r008b_c03",
+      "clip_index": 3,
+      "episode_id": "zsNo4HB9uLZ_r008b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the console table and pictures on the left. Continue straight through the archway until you reach the hallway opening in front of the dark shelving unit.",
+      "goal": {
+        "position_xy": [
+          4.077844142913818,
+          4.269499778747559
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 15.52,
+      "t_end_s": 20.32,
+      "trajectory_length_m": 1.545,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r008b_c04",
+      "clip_index": 4,
+      "episode_id": "zsNo4HB9uLZ_r008b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the hallway past the console table and pictures on the left. Continue straight through the archway until you reach the hallway opening in front of the dark shelving unit.",
+      "goal": {
+        "position_xy": [
+          4.077844142913818,
+          4.269499778747559
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 64,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 2.667,
+      "t_start_s": 20.36,
+      "t_end_s": 22.88,
+      "trajectory_length_m": 1.329,
+      "termination": "goal",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r010b_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r010b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn right into the family room. Walk past the sofa and stop in front of the wall decorated with the framed pictures.",
+      "goal": {
+        "position_xy": [
+          10.234062194824219,
+          -2.394986152648926
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "family room",
+        "target_room": "family room"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 1.963,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r010b_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r010b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn right into the family room. Walk past the sofa and stop in front of the wall decorated with the framed pictures.",
+      "goal": {
+        "position_xy": [
+          10.234062194824219,
+          -2.394986152648926
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "family room",
+        "target_room": "family room"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 0.698,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r010b_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r010b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn right into the family room. Walk past the sofa and stop in front of the wall decorated with the framed pictures.",
+      "goal": {
+        "position_xy": [
+          10.234062194824219,
+          -2.394986152648926
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "family room",
+        "target_room": "family room"
+      },
+      "frames": 93,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 3.875,
+      "t_start_s": 10.68,
+      "t_end_s": 14.36,
+      "trajectory_length_m": 1.415,
+      "termination": "goal",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r012b_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r012b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left into the office, and stop in front of the desk with the world map picture hanging above it.",
+      "goal": {
+        "position_xy": [
+          2.4217441082000732,
+          5.532663822174072
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "office",
+        "target_room": "office"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 1.316,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r012b_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r012b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left into the office, and stop in front of the desk with the world map picture hanging above it.",
+      "goal": {
+        "position_xy": [
+          2.4217441082000732,
+          5.532663822174072
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "office",
+        "target_room": "office"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 2.029,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r012b_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r012b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left into the office, and stop in front of the desk with the world map picture hanging above it.",
+      "goal": {
+        "position_xy": [
+          2.4217441082000732,
+          5.532663822174072
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "office",
+        "target_room": "office"
+      },
+      "frames": 81,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 3.375,
+      "t_start_s": 10.68,
+      "t_end_s": 13.88,
+      "trajectory_length_m": 1.646,
+      "termination": "goal",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "goal"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c00",
+      "clip_index": 0,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 1.0,
+      "t_end_s": 5.8,
+      "trajectory_length_m": 2.041,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c01",
+      "clip_index": 1,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 5.84,
+      "t_end_s": 10.64,
+      "trajectory_length_m": 1.868,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c02",
+      "clip_index": 2,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 10.68,
+      "t_end_s": 15.48,
+      "trajectory_length_m": 0.01,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c03",
+      "clip_index": 3,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 15.52,
+      "t_end_s": 20.32,
+      "trajectory_length_m": 0.013,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c04",
+      "clip_index": 4,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 20.36,
+      "t_end_s": 25.16,
+      "trajectory_length_m": 0.007,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c05",
+      "clip_index": 5,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 25.2,
+      "t_end_s": 30.0,
+      "trajectory_length_m": 0.005,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c06",
+      "clip_index": 6,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 30.04,
+      "t_end_s": 34.84,
+      "trajectory_length_m": 0.005,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c07",
+      "clip_index": 7,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 34.88,
+      "t_end_s": 39.68,
+      "trajectory_length_m": 0.012,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c08",
+      "clip_index": 8,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 39.72,
+      "t_end_s": 44.52,
+      "trajectory_length_m": 0.028,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c09",
+      "clip_index": 9,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 44.56,
+      "t_end_s": 49.36,
+      "trajectory_length_m": 0.111,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c10",
+      "clip_index": 10,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 49.4,
+      "t_end_s": 54.2,
+      "trajectory_length_m": 0.033,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c11",
+      "clip_index": 11,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 54.24,
+      "t_end_s": 59.04,
+      "trajectory_length_m": 0.015,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c12",
+      "clip_index": 12,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 59.08,
+      "t_end_s": 63.88,
+      "trajectory_length_m": 0.011,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c13",
+      "clip_index": 13,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 63.92,
+      "t_end_s": 68.72,
+      "trajectory_length_m": 0.007,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c14",
+      "clip_index": 14,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 68.76,
+      "t_end_s": 73.56,
+      "trajectory_length_m": 0.162,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    },
+    {
+      "clip_id": "zsNo4HB9uLZ_r014b_c15",
+      "clip_index": 15,
+      "episode_id": "zsNo4HB9uLZ_r014b",
+      "layout_id": "zsNo4HB9uLZ_replica",
+      "instruction": "Turn left and walk down the kitchen aisle between the counter and the shelving. Continue past the sink until you reach the hallway, then stop just before the door to the bathroom.",
+      "goal": {
+        "position_xy": [
+          4.9253010749816895,
+          2.4521501064300537
+        ],
+        "success_radius_m": 1.0,
+        "target_kind": "room",
+        "target_name": "hallway",
+        "target_room": "hallway"
+      },
+      "frames": 121,
+      "fps": 24,
+      "record_every": 2,
+      "sim_hz": 50,
+      "duration_s": 5.042,
+      "t_start_s": 73.6,
+      "t_end_s": 78.4,
+      "trajectory_length_m": 0.022,
+      "termination": "frame_budget",
+      "camera": {
+        "width": 640,
+        "height": 480,
+        "fovx_deg": 79.0,
+        "fovy_deg": 63.453048374758716,
+        "intrinsics": [
+          [
+            388.19104130973847,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            388.19104130973847,
+            239.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "modalities": {
+        "rgb": true,
+        "depth": true,
+        "segmentation": true,
+        "edge": true
+      },
+      "depth_units": "metres, float32 in depth_m.npy; depth.mp4 is 0..10.0 m normalised to 0..255",
+      "pose_convention": "camera_T_world is 4x4 world-from-camera; a MuJoCo camera looks along its own -z with +y up",
+      "episode_termination": "max_steps"
+    }
+  ]
+}

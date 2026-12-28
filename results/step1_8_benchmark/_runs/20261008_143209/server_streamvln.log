@@ -1,0 +1,2321 @@
+[streamvln] loading...
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Please install petrel_client to Client.
+The checkpoint seems to contain `vision_tower` weights: `mm_tunable_parts` contains `mm_vision_tower`.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.87it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  9.03it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  8.37it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  8.41it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  8.50it/s]
+num_frames: 32, num_future_steps: 4, num_history: 8
+[streamvln] ready: {'model': 'streamvln', 'num_frames': 32, 'num_history': 8, 'num_future_steps': 4, 'attention': 'flash_attention_2', 'uses_depth': False}
+[streamvln] listening on 127.0.0.1:8802
+/home/ubuntu/github/robotics project/stage1/envs/streamvln-blackwell/lib/python3.9/site-packages/transformers/generation/configuration_utils.py:601: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/streamvln-blackwell/lib/python3.9/site-packages/transformers/generation/configuration_utils.py:606: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/ubuntu/github/robotics project/stage1/envs/streamvln-blackwell/lib/python3.9/site-packages/transformers/generation/configuration_utils.py:623: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+From v4.47 onwards, when a model cache is to be returned, `generate` will return a `Cache` instance instead by default (as opposed to the legacy tuple of tuples format). If you want to keep returning the legacy format, please set `return_legacy_cache=True`.
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the kitchen, follow the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.6337947845458984
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15372276306152344
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.1597280502319336
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.17112350463867188
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.1582937240600586
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1553053855895996
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.1531217098236084
+<|im_start|>assistant
+→↑→→<|im_end|>
+promt you can see <image>
+generate: 0.15532350540161133
+<|im_start|>assistant
+↑→→→<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the kitchen, follow the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.34334826469421387
+<|im_start|>assistant
+←←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15641117095947266
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15359711647033691
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.154144287109375
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15633440017700195
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15576577186584473
+<|im_start|>assistant
+↑←↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16295790672302246
+<|im_start|>assistant
+←←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15579795837402344
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1525437831878662
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15342378616333008
+<|im_start|>assistant
+↑→→→<|im_end|>
+promt you can see <image>
+generate: 0.15309500694274902
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.22828364372253418
+<|im_start|>assistant
+→↑←←<|im_end|>
+promt you can see <image>
+generate: 0.24125409126281738
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.24190831184387207
+<|im_start|>assistant
+←←←←<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.4391906261444092
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.2337956428527832
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.23727893829345703
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.2518937587738037
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.19369268417358398
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.15467166900634766
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.16111016273498535
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.10911417007446289
+<|im_start|>assistant
+STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the manager office and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16187500953674316
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15626740455627441
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15381407737731934
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.155656099319458
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1552262306213379
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1522688865661621
+<|im_start|>assistant
+→↑←←<|im_end|>
+promt you can see <image>
+generate: 0.1528186798095703
+<|im_start|>assistant
+↑←↑←<|im_end|>
+promt you can see <image>
+generate: 0.15195155143737793
+<|im_start|>assistant
+←↑→→<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the manager office and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33110642433166504
+<|im_start|>assistant
+↑←↑←<|im_end|>
+promt you can see <image>
+generate: 0.1532454490661621
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15323996543884277
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15404629707336426
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1534738540649414
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15562200546264648
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15506434440612793
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.1549210548400879
+<|im_start|>assistant
+→→↑↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the manager office and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3328416347503662
+<|im_start|>assistant
+↑→↑→<|im_end|>
+promt you can see <image>
+generate: 0.15282106399536133
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.1533510684967041
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.1558833122253418
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.1213979721069336
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the manager office and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16007113456726074
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15424036979675293
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15337681770324707
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1545252799987793
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15329861640930176
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.1514294147491455
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.153944730758667
+<|im_start|>assistant
+→↑→→<|im_end|>
+promt you can see <image>
+generate: 0.15327787399291992
+<|im_start|>assistant
+→↑←↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the manager office and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.30127596855163574
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the manager office and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16257953643798828
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15324020385742188
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15080666542053223
+<|im_start|>assistant
+←←←↑<|im_end|>
+promt you can see <image>
+generate: 0.15578246116638184
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.1506035327911377
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15273785591125488
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15228676795959473
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.15412139892578125
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the manager office and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33231282234191895
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.11966657638549805
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the manager office, follow the corridor, then go to the kitchen and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16185283660888672
+<|im_start|>assistant
+→→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15395784378051758
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15402436256408691
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15376520156860352
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15181493759155273
+<|im_start|>assistant
+→↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15094351768493652
+<|im_start|>assistant
+↑←←↑<|im_end|>
+promt you can see <image>
+generate: 0.1538248062133789
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15341782569885254
+<|im_start|>assistant
+↑→↑←<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the manager office, follow the corridor, then go to the kitchen and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33353257179260254
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15324854850769043
+<|im_start|>assistant
+↑←↑←<|im_end|>
+promt you can see <image>
+generate: 0.15346574783325195
+<|im_start|>assistant
+←↑→→<|im_end|>
+promt you can see <image>
+generate: 0.15182185173034668
+<|im_start|>assistant
+→↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15520215034484863
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.1557605266571045
+<|im_start|>assistant
+←←←↑<|im_end|>
+promt you can see <image>
+generate: 0.12367534637451172
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.1594841480255127
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15355467796325684
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.1522383689880371
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15363264083862305
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.15202617645263672
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15065765380859375
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15387296676635742
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15262079238891602
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33240222930908203
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1536545753479004
+<|im_start|>assistant
+↑→↑→<|im_end|>
+promt you can see <image>
+generate: 0.15270686149597168
+<|im_start|>assistant
+↑→↑→<|im_end|>
+promt you can see <image>
+generate: 0.15397143363952637
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15358948707580566
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15572738647460938
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15723347663879395
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15575361251831055
+<|im_start|>assistant
+↑→↑→<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33316588401794434
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15163207054138184
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1521317958831787
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.1526656150817871
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.10588812828063965
+<|im_start|>assistant
+STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go into the storage room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16141033172607422
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.1524825096130371
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15227007865905762
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.15460777282714844
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15291357040405273
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15466737747192383
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.15455293655395508
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1555337905883789
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go into the storage room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3327028751373291
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.15553736686706543
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15404129028320312
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15929341316223145
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15891742706298828
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.1611638069152832
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.17502737045288086
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15940141677856445
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go into the storage room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3327767848968506
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.245563268661499
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.239351511001587
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.241950273513794
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 1.238274097442627
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2561933994293213
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the meeting room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 1.251711130142212
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 1.240950107574463
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.1705639362335205
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 1.2940402030944824
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.286038875579834
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2754888534545898
+<|im_start|>assistant
+→↑→→<|im_end|>
+promt you can see <image>
+generate: 1.2975544929504395
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 1.2967076301574707
+<|im_start|>assistant
+→↑→→<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the meeting room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 1.7684147357940674
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 1.3021798133850098
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 1.261545181274414
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 1.1521472930908203
+<|im_start|>assistant
+←↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 1.302563190460205
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2490475177764893
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 1.293034553527832
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2916908264160156
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2968180179595947
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 1.297492504119873
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2971131801605225
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 1.2996599674224854
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 1.73347806930542
+<|im_start|>assistant
+↑↑↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the meeting room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 1.302649736404419
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2870652675628662
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2892775535583496
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 1.2941818237304688
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2928409576416016
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 1.2975726127624512
+<|im_start|>assistant
+←←←↑<|im_end|>
+promt you can see <image>
+generate: 1.297736406326294
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 1.2958719730377197
+<|im_start|>assistant
+→↑←↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the meeting room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 1.7722091674804688
+<|im_start|>assistant
+←↑↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go into the storage room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 1.2616159915924072
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 1.2900762557983398
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 1.2499046325683594
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.19295334815979004
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.15507078170776367
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15648365020751953
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.1541438102722168
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.16910934448242188
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go into the storage room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3410630226135254
+<|im_start|>assistant
+→↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.1564631462097168
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1557166576385498
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15468358993530273
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15407681465148926
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15720224380493164
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15730500221252441
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15694737434387207
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go into the storage room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33732008934020996
+<|im_start|>assistant
+↑→↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the lounge and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.1640338897705078
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.1524653434753418
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15435576438903809
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15523719787597656
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15232110023498535
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15527653694152832
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1528623104095459
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1527717113494873
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the lounge and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33513951301574707
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.1529529094696045
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15216922760009766
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15749001502990723
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15416264533996582
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.15656518936157227
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.15751361846923828
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.159346342086792
+<|im_start|>assistant
+↑←↑←<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the lounge and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33342409133911133
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.12165045738220215
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16275525093078613
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15266799926757812
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.1535346508026123
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.15152668952941895
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15493154525756836
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15371322631835938
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15384674072265625
+<|im_start|>assistant
+←↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15376806259155273
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3320746421813965
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.1557750701904297
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15581178665161133
+<|im_start|>assistant
+↑←←↑<|im_end|>
+promt you can see <image>
+generate: 0.1538088321685791
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15679621696472168
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15931367874145508
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.1550142765045166
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.1583247184753418
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33821749687194824
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.1586437225341797
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.15532374382019043
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.1531968116760254
+<|im_start|>assistant
+←↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.1618187427520752
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16350197792053223
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15333771705627441
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.16212725639343262
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.16231727600097656
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1752302646636963
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.1684422492980957
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.45686817169189453
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15314626693725586
+<|im_start|>assistant
+→→→→<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33393430709838867
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1560828685760498
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1541149616241455
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15363121032714844
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.25666093826293945
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15992212295532227
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.3690454959869385
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15829682350158691
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the reception and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.45035219192504883
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.19693851470947266
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15696501731872559
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1552422046661377
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.603503942489624
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.33849215507507324
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.1595137119293213
+<|im_start|>assistant
+←↑←←<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the lounge and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16477084159851074
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.36608386039733887
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.2769167423248291
+<|im_start|>assistant
+←←←↑<|im_end|>
+promt you can see <image>
+generate: 0.2688741683959961
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.259227991104126
+<|im_start|>assistant
+→↑←←<|im_end|>
+promt you can see <image>
+generate: 0.27503347396850586
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.2759056091308594
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15557599067687988
+<|im_start|>assistant
+←↑←←<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the lounge and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.4233531951904297
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15700840950012207
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.27274441719055176
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15641570091247559
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.24559855461120605
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.271228551864624
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.2772328853607178
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1588430404663086
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the lounge and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.40332722663879395
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.9950344562530518
+<|im_start|>assistant
+↑←←↑<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the lounge and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16657304763793945
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15690970420837402
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15972614288330078
+<|im_start|>assistant
+←←←↑<|im_end|>
+promt you can see <image>
+generate: 0.1582777500152588
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15701675415039062
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.15407156944274902
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15651416778564453
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15754222869873047
+<|im_start|>assistant
+←↑←←<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the lounge and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3333628177642822
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15393424034118652
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.1563279628753662
+<|im_start|>assistant
+→↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15628457069396973
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.15761590003967285
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15516114234924316
+<|im_start|>assistant
+→↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15964651107788086
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15958809852600098
+<|im_start|>assistant
+↑←↑→<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Leave the reception, follow the corridor, then go to the lounge and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33760547637939453
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.15587711334228516
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the lab room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16285014152526855
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15281891822814941
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15160012245178223
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15625786781311035
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.15177249908447266
+<|im_start|>assistant
+→→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15758442878723145
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15646934509277344
+<|im_start|>assistant
+↑→→↑<|im_end|>
+promt you can see <image>
+generate: 0.2229452133178711
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the lab room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3330192565917969
+<|im_start|>assistant
+→↑←←<|im_end|>
+promt you can see <image>
+generate: 0.1558692455291748
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.12466764450073242
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the storage room, follow the corridor, then go to the lounge and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16714000701904297
+<|im_start|>assistant
+←↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15192270278930664
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.1547694206237793
+<|im_start|>assistant
+↑←←↑<|im_end|>
+promt you can see <image>
+generate: 0.15372490882873535
+<|im_start|>assistant
+→↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.15556788444519043
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.153702974319458
+<|im_start|>assistant
+←←←←<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the lounge, follow the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16179990768432617
+<|im_start|>assistant
+→↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.1542055606842041
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.15252351760864258
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1530592441558838
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1530616283416748
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15617060661315918
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1567075252532959
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.15486955642700195
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the lounge, follow the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3323185443878174
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.15505528450012207
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15176916122436523
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1517326831817627
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1553351879119873
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.154677152633667
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.16018366813659668
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.15861082077026367
+<|im_start|>assistant
+↑→↑→<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Leave the lounge, follow the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33545351028442383
+<|im_start|>assistant
+←↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15830397605895996
+<|im_start|>assistant
+→↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15248417854309082
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1562197208404541
+<|im_start|>assistant
+↑→↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the lab room, follow the corridor, then go into the lounge and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16517996788024902
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.1651160717010498
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15895557403564453
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.15450072288513184
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.1549081802368164
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.1582024097442627
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.15575337409973145
+<|im_start|>assistant
+→↑→→<|im_end|>
+promt you can see <image>
+generate: 0.15300321578979492
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the lab room, follow the corridor, then go into the lounge and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3330197334289551
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15722060203552246
+<|im_start|>assistant
+→↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.15656208992004395
+<|im_start|>assistant
+←←←↑<|im_end|>
+promt you can see <image>
+generate: 0.33484458923339844
+<|im_start|>assistant
+←←←↑<|im_end|>
+promt you can see <image>
+generate: 0.15817594528198242
+<|im_start|>assistant
+←←↑←<|im_end|>
+promt you can see <image>
+generate: 0.15812087059020996
+<|im_start|>assistant
+←←↑←<|im_end|>
+promt you can see <image>
+generate: 0.15970945358276367
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.16052007675170898
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the lounge, follow the corridor, then go into the kitchen and stop next to the cabinet. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16508030891418457
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.2756500244140625
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.30960965156555176
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.1534895896911621
+<|im_start|>assistant
+→↑→→<|im_end|>
+promt you can see <image>
+generate: 0.2769434452056885
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.23621606826782227
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.27556490898132324
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.2460319995880127
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the lounge, follow the corridor, then go into the kitchen and stop next to the cabinet. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.49597716331481934
+<|im_start|>assistant
+→↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.2741427421569824
+<|im_start|>assistant
+←←↑←<|im_end|>
+promt you can see <image>
+generate: 0.155839204788208
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15453338623046875
+<|im_start|>assistant
+←↑→→<|im_end|>
+promt you can see <image>
+generate: 0.23675918579101562
+<|im_start|>assistant
+→↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.22661042213439941
+<|im_start|>assistant
+←←←←<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the kitchen, follow the corridor, then go into the lab room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.28439784049987793
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15502381324768066
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15657663345336914
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.15372920036315918
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.15391254425048828
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15692639350891113
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15408563613891602
+<|im_start|>assistant
+→↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15150094032287598
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the kitchen, follow the corridor, then go into the lab room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33812832832336426
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15839481353759766
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15663862228393555
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1580207347869873
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15547466278076172
+<|im_start|>assistant
+↑↑←←<|im_end|>
+promt you can see <image>
+generate: 0.1587212085723877
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.16007566452026367
+<|im_start|>assistant
+←↑→→<|im_end|>
+promt you can see <image>
+generate: 0.15598416328430176
+<|im_start|>assistant
+→↑←↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Leave the kitchen, follow the corridor, then go into the lab room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33252406120300293
+<|im_start|>assistant
+←←↑←<|im_end|>
+promt you can see <image>
+generate: 0.15621685981750488
+<|im_start|>assistant
+←←↑←<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the copy room, follow the corridor, then go into the storage room and stop next to the cabinet. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16328883171081543
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15469622611999512
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15408873558044434
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15249872207641602
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.15131020545959473
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15210962295532227
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15259003639221191
+<|im_start|>assistant
+←↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15205788612365723
+<|im_start|>assistant
+↑←↑→<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the copy room, follow the corridor, then go into the storage room and stop next to the cabinet. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33335447311401367
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.15377092361450195
+<|im_start|>assistant
+↑←↑←<|im_end|>
+promt you can see <image>
+generate: 0.15217089653015137
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15423798561096191
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.1547253131866455
+<|im_start|>assistant
+↑←←←<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the lab room, follow the corridor, then go to the server room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.1625072956085205
+<|im_start|>assistant
+←←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.152998685836792
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15270280838012695
+<|im_start|>assistant
+↑→→↑<|im_end|>
+promt you can see <image>
+generate: 0.15618228912353516
+<|im_start|>assistant
+↑→↑→<|im_end|>
+promt you can see <image>
+generate: 0.15347838401794434
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.155853271484375
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15457916259765625
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15337896347045898
+<|im_start|>assistant
+→↑←↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the lab room, follow the corridor, then go to the server room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.30010247230529785
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16164016723632812
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15446043014526367
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15588903427124023
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15331029891967773
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15837883949279785
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 1.184413194656372
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15155386924743652
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.1529378890991211
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the storage room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33361339569091797
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15584182739257812
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15638065338134766
+<|im_start|>assistant
+↑←↑→<|im_end|>
+promt you can see <image>
+generate: 0.15440654754638672
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.10568904876708984
+<|im_start|>assistant
+STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the copy room and stop next to the cabinet. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.1622176170349121
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15239429473876953
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15603423118591309
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.1533808708190918
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1525585651397705
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15300846099853516
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15427041053771973
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15322279930114746
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the copy room and stop next to the cabinet. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33350586891174316
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15421390533447266
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.1546788215637207
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15282130241394043
+<|im_start|>assistant
+↑←↑←<|im_end|>
+promt you can see <image>
+generate: 0.12203598022460938
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the kitchen and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.1623377799987793
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15327000617980957
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15389084815979004
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15351271629333496
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15221095085144043
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15526723861694336
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.15215206146240234
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.1523444652557373
+<|im_start|>assistant
+←←←↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the kitchen and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3329508304595947
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15375232696533203
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15394115447998047
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15462541580200195
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.15539073944091797
+<|im_start|>assistant
+←←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15653347969055176
+<|im_start|>assistant
+→↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15720510482788086
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.1654798984527588
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the kitchen and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3918921947479248
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the lab room, follow the corridor, then go to the server room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16704440116882324
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15221786499023438
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15647292137145996
+<|im_start|>assistant
+→→→↑<|im_end|>
+promt you can see <image>
+generate: 0.15373682975769043
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1542375087738037
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15198922157287598
+<|im_start|>assistant
+→→→→<|im_end|>
+promt you can see <image>
+generate: 0.15285134315490723
+<|im_start|>assistant
+→→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1531989574432373
+<|im_start|>assistant
+↑→↑←<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the lab room, follow the corridor, then go to the server room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3351449966430664
+<|im_start|>assistant
+←←↑←<|im_end|>
+promt you can see <image>
+generate: 0.1546628475189209
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15433359146118164
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15352702140808105
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15415215492248535
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15597248077392578
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15480566024780273
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15566492080688477
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Leave the lab room, follow the corridor, then go to the server room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3343212604522705
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15217804908752441
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15605974197387695
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1535487174987793
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the open office and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16165757179260254
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15135836601257324
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15204238891601562
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1526808738708496
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15253639221191406
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15159130096435547
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15470075607299805
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15402436256408691
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the open office and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33162713050842285
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1531543731689453
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15312600135803223
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.155595064163208
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.154160737991333
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15516114234924316
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.1574862003326416
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1232290267944336
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the lab room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.1603565216064453
+<|im_start|>assistant
+→→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1508188247680664
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1519150733947754
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15200543403625488
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15301299095153809
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15265178680419922
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.153822660446167
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15464282035827637
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the lab room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33404016494750977
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15462374687194824
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.15407133102416992
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.15539288520812988
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.1569509506225586
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.15541458129882812
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15909028053283691
+<|im_start|>assistant
+↑↑↑→<|im_end|>
+promt you can see <image>
+generate: 0.12569117546081543
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the open office, follow the corridor, then go to the lab room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16376566886901855
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15205121040344238
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15496015548706055
+<|im_start|>assistant
+←←←↑<|im_end|>
+promt you can see <image>
+generate: 0.15255022048950195
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15212583541870117
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15284132957458496
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.15387988090515137
+<|im_start|>assistant
+←↑←←<|im_end|>
+promt you can see <image>
+generate: 0.1539304256439209
+<|im_start|>assistant
+↑←←←<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the open office, follow the corridor, then go to the lab room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.332550048828125
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1520249843597412
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15538525581359863
+<|im_start|>assistant
+↑↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.15691351890563965
+<|im_start|>assistant
+←←↑←<|im_end|>
+promt you can see <image>
+generate: 0.15601348876953125
+<|im_start|>assistant
+↑→↑←<|im_end|>
+promt you can see <image>
+generate: 0.15834760665893555
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15476274490356445
+<|im_start|>assistant
+←↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.1566781997680664
+<|im_start|>assistant
+↑→↑←<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Leave the open office, follow the corridor, then go to the lab room and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3334357738494873
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the open office and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.16149115562438965
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1538538932800293
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15271210670471191
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15387272834777832
+<|im_start|>assistant
+←↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15254831314086914
+<|im_start|>assistant
+↑→↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15241599082946777
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15378499031066895
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15459609031677246
+<|im_start|>assistant
+→↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go to the open office and stop inside it. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3325927257537842
+<|im_start|>assistant
+↑↑←↑<|im_end|>
+promt you can see <image>
+generate: 0.1518709659576416
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.1524033546447754
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15389013290405273
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15429949760437012
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1566312313079834
+<|im_start|>assistant
+→↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15451502799987793
+<|im_start|>assistant
+←←←←<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the open office and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.15969252586364746
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1527700424194336
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15405654907226562
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15357375144958496
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15224146842956543
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1510603427886963
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15175175666809082
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.1514885425567627
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the open office and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.3324699401855469
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15264415740966797
+<|im_start|>assistant
+↑↑→↑<|im_end|>
+promt you can see <image>
+generate: 0.15229296684265137
+<|im_start|>assistant
+↑←↑↑<|im_end|>
+promt you can see <image>
+generate: 0.1525576114654541
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15473055839538574
+<|im_start|>assistant
+→↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15648198127746582
+<|im_start|>assistant
+←↑↑←<|im_end|>
+promt you can see <image>
+generate: 0.15614652633666992
+<|im_start|>assistant
+↑↑←←<|im_end|>
+promt you can see <image>
+generate: 0.15584135055541992
+<|im_start|>assistant
+↑→→↑<|im_end|>
+Reset model at Step 64
+64 You are an autonomous navigation assistant. Your task is to Walk along the corridor, then go into the open office and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.300356388092041
+<|im_start|>assistant
+↑STOP<|im_end|>
+!!!!!!!!!!!!!!!!!!!!!!!reset memory!!!!!!!!!!!!!!!!!!!!!!!
+0 You are an autonomous navigation assistant. Your task is to Leave the lab room, follow the corridor, then go into the copy room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP.
+promt you can see <image>
+generate: 0.15984296798706055
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.1521146297454834
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.1514735221862793
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15180206298828125
+<|im_start|>assistant
+↑←←←<|im_end|>
+promt you can see <image>
+generate: 0.15323996543884277
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15483403205871582
+<|im_start|>assistant
+←←←←<|im_end|>
+promt you can see <image>
+generate: 0.15235400199890137
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.15273547172546387
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+Reset model at Step 32
+32 You are an autonomous navigation assistant. Your task is to Leave the lab room, follow the corridor, then go into the copy room and stop next to the desk. Devise an action sequence to follow the instruction using the four actions: TURN LEFT (←) or TURN RIGHT (→) by 15 degrees, MOVE FORWARD (↑) by 25 centimeters, or STOP. You have visited these areas <memory>.
+promt you can see <image>
+generate: 0.33101701736450195
+<|im_start|>assistant
+↑↑↑↑<|im_end|>
+promt you can see <image>
+generate: 0.13926339149475098
+<|im_start|>assistant
+↑↑STOP<|im_end|>

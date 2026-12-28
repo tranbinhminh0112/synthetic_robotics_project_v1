@@ -1,0 +1,51 @@
+# Step 1.4: navigation episodes with simulator ground truth.
+# Ground truth comes from the geometry and A*, never from a model.
+
+seed: 0
+results_subdir: step1_4_episodes
+
+layouts_dir: layouts/generated
+out_dir: episodes
+
+# Split by layout, so a test layout is never seen during training.
+# Validation layouts are deliberately left for later.
+split:
+  train: [office_seed0, office_seed1]
+  test:  [office_seed2, office_seed3]
+  validation: []
+
+episodes_per_layout:
+  train: 10
+  test: 5
+
+occupancy:
+  resolution_m: 0.05
+  # The G1 is about 0.30 m across the torso and swings its arms, so obstacles
+  # are inflated by a little more than its half width. A path through an
+  # inflated grid is one the robot can actually walk.
+  robot_radius_m: 0.35
+  # Boxes are read from the compiled MuJoCo model, not from the XML text, so
+  # the grid matches exactly what the simulator loads.
+  margin_m: 1.0
+
+sampling:
+  # Path length measured along the A* route, not straight-line.
+  min_path_length_m: 5.0
+  max_path_length_m: 15.0
+  # A pair whose route is nearly the straight line between them tests nothing
+  # about navigation, so require some detour.
+  min_tortuosity: 1.15
+  # Goals sit inside rooms or beside furniture so they can be named.
+  goal_kinds: [room, object]
+  goal_radius_m: 0.6
+  # Keep starts and goals apart in identity, not just distance.
+  min_start_goal_room_difference: true
+  attempts: 4000
+
+plot:
+  dpi: 150
+  figsize: [12.0, 7.0]
+
+gate:
+  test_episode_count: 10
+  require_instructions: true

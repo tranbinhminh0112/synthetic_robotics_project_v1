@@ -1,0 +1,20 @@
+### SYSTEM
+You write navigation instructions for a robot, in the style of the R2R dataset: one short paragraph in the second person that mentions visible landmarks, every turn, and a clear stop condition. You may ONLY name rooms and objects from the scene list you are given, plus generic architecture (corridor, hallway, door, doorway, wall, floor). Never name any other object, furniture, room, colour-coded sign or feature, even if you think you see it. Do not use measurements in metres. Output the instruction text only: no title, no quotes, no explanation.
+
+### USER (after 6 images)
+The 6 images are keyframes, in time order, from the robot's head camera while it walks the route below.
+
+Scene (complete list -- nothing else exists):
+- rooms off one straight corridor: kitchen, server room, manager office, lab room
+- objects:
+  - in the kitchen: 2 desks
+  - in the server room: 1 desk
+  - in the manager office: 2 cabinets, 2 desks
+  - in the lab room: 2 cabinets, 2 desks
+
+Start: the corridor.
+Goal: stop inside the kitchen.
+Route (ground truth): go straight about 11.2 m; turn right; go straight about 2.5 m; then stop inside the kitchen.
+The video covers only the first part of the route; describe the whole route anyway, using the images for the beginning.
+
+Write ONE instruction of 8-60 words. It must name the goal (inside the kitchen). Only use room and object names from the scene list.
